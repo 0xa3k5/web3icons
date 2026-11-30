@@ -1,5 +1,12 @@
 # @web3icons/common
 
+## 0.11.57
+
+### Patch Changes
+
+- c4d205b: fix: token: Tether (`mono`, `branded`, `background`) now uses the official Tether mark (rounded corners, current ₮ proportions)
+  fix: token: Tether Gold (`mono`, `branded`, `background`) now uses the official Tether Gold mark: gold `#D3B25B` diamond with the ₮ as negative space, gold background square
+
 ## 0.11.56
 
 ### Patch Changes
