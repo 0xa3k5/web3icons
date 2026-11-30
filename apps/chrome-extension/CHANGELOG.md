@@ -1,5 +1,13 @@
 # @web3icons/chrome-extension
 
+## 1.0.12
+
+### Patch Changes
+
+- Updated dependencies [c4d205b]
+  - @web3icons/common@0.11.57
+  - @web3icons/core@4.0.62
+
 ## 1.0.11
 
 ### Patch Changes
