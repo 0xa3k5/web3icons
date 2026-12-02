@@ -1,7 +1,7 @@
 jump to section:
 
 - [wallets (59)](#wallets)
-- [networks (291)](#networks)
+- [networks (292)](#networks)
 - [exchanges (32)](#exchanges)
 - [tokens (1853)](#tokens)
 
@@ -364,6 +364,7 @@ jump to section:
 | edu-chain                   | EDU Chain                       | ✅      | ✅   | ✅         |
 | evmos                       | Evmos                           | ✅      | ✅   | ✅         |
 | numbers                     | Numbers Mainnet                 | ✅      | ✅   | ✅         |
+| elysium                     | Elysium                         | ✅      | ✅   | ✅         |
 
 ### Exchanges
 

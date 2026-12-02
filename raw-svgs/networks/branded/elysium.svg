@@ -1,0 +1,56 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+<circle cx="12" cy="12" r="8.613" fill="#FCFCFC"/>
+<path d="M20.24 12C20.24 7.483 16.607 3.815 12.104 3.758L11.998 3.757C7.445 3.757 3.755 7.448 3.755 12L3.755 12.107C3.812 16.574 7.423 20.186 11.891 20.242L11.998 20.243C16.514 20.243 20.183 16.61 20.24 12.107ZM20.998 12C20.998 16.971 16.968 21 11.998 21C7.027 21 2.998 16.971 2.998 12C2.998 7.029 7.027 3 11.998 3S20.998 7.029 20.998 12" fill="#04181C"/>
+<path d="M7.365 6.911L11.994 4.238L16.61 6.903L15.027 7.817L11.994 6.066L8.947 7.825Z" fill="url(#paint0_linear_elysium)"/>
+<path d="M11.987 6.836L9.621 8.202L10.172 8.52L11.987 7.472L13.815 8.528L14.366 8.21Z" fill="#04181C"/>
+<path d="M10.754 8.857L11.106 9.06L11.97 8.561L12.864 9.076L13.233 8.864L11.987 8.145Z" fill="#04181C"/>
+<path d="M6.375 6.784L6.102 6.942C5.424 7.725 4.899 8.643 4.573 9.652L6.375 8.612L9.171 10.226L10.754 9.313Z" fill="url(#paint1_linear_elysium)"/>
+<path d="M6.975 11.494L6.375 11.148L5.734 11.518L5.338 11.29L6.375 10.691L7.37 11.266Z" fill="#04181C"/>
+<path d="M4.341 10.557L6.375 9.382L8.501 10.61L7.953 10.93L6.375 10.019L4.755 10.953L4.314 10.699Q4.327 10.628 4.341 10.557" fill="#04181C"/>
+<path d="M17.625 6.784L17.898 6.942C18.576 7.725 19.101 8.643 19.427 9.652L17.625 8.612L14.829 10.226L13.246 9.313Z" fill="url(#paint2_linear_elysium)"/>
+<path d="M17.025 11.494L17.625 11.148L18.266 11.518L18.662 11.29L17.625 10.691L16.63 11.266Z" fill="#04181C"/>
+<path d="M19.659 10.557L17.625 9.382L15.499 10.61L16.047 10.93L17.625 10.019L19.244 10.953L19.686 10.699Q19.673 10.628 19.659 10.557" fill="#04181C"/>
+<path d="M11.971 9.017L7.171 11.788L8.754 12.702L11.971 10.844L15.214 12.717L16.799 11.804Z" fill="url(#paint3_linear_elysium)"/>
+<path d="M11.972 11.615L9.421 13.087L9.972 13.405L11.972 12.251L13.994 13.419L14.546 13.101Z" fill="#04181C"/>
+<path d="M11.972 12.924L10.555 13.742L10.951 13.97L11.972 13.38L13.015 13.983L13.411 13.755Z" fill="#04181C"/>
+<path d="M19.802 12L19.801 12.101A7.912 7.912 0 0 1 19.785 12.527L18.504 11.788L19.747 11.07A7.863 7.863 0 0 1 19.802 12M4.198 12L4.199 12.101Q4.201 12.315 4.215 12.527L5.496 11.788L4.253 11.07A7.863 7.863 0 0 0 4.198 12" fill="#2A748F"/>
+<path d="M4.617 14.579L6.333 13.588L9.301 15.301L10.883 14.388L6.333 11.761L4.251 12.963A7.764 7.764 0 0 0 4.617 14.579" fill="url(#paint4_linear_elysium)"/>
+<path d="M6.334 14.359L4.864 15.208A7.764 7.764 0 0 0 5.105 15.704L6.334 14.995L8.083 16.004L8.634 15.686Z" fill="#04181C"/>
+<path d="M6.334 15.668L5.398 16.208A7.863 7.863 0 0 0 5.618 16.538L6.334 16.124L7.104 16.569L7.5 16.341Z" fill="#04181C"/>
+<path d="M19.383 14.579L17.667 13.588L14.699 15.301L13.117 14.388L17.667 11.761L19.749 12.963A7.764 7.764 0 0 1 19.383 14.579" fill="url(#paint5_linear_elysium)"/>
+<path d="M17.666 14.359L19.136 15.208A7.764 7.764 0 0 1 18.895 15.704L17.666 14.995L15.917 16.004L15.366 15.686Z" fill="#04181C"/>
+<path d="M17.666 15.668L18.602 16.208A7.813 7.813 0 0 1 18.382 16.538L17.666 16.124L16.896 16.569L16.5 16.341Z" fill="#04181C"/>
+<path d="M11.971 14.167L6.37 17.401A7.843 7.843 0 0 0 7.659 18.484L11.971 15.994L16.314 18.502A7.838 7.838 0 0 0 17.61 17.423Z" fill="url(#paint6_linear_elysium)"/>
+<path d="M8.313 18.877L11.972 16.765L15.658 18.893A7.764 7.764 0 0 1 15.055 19.181L11.972 17.401L8.912 19.167A7.764 7.764 0 0 1 8.313 18.877" fill="#04181C"/>
+<path d="M9.619 19.432L11.972 18.074L14.344 19.444A7.764 7.764 0 0 1 13.809 19.591L11.972 18.53L10.151 19.582A7.714 7.714 0 0 1 9.619 19.432" fill="#04181C"/>
+<defs>
+<linearGradient id="paint0_linear_elysium" x1="11.987" y1="4.238" x2="11.987" y2="8.267" gradientUnits="userSpaceOnUse">
+<stop stop-color="#2B8FB6"/>
+<stop offset="1" stop-color="#08181D"/>
+</linearGradient>
+<linearGradient id="paint1_linear_elysium" x1="7.663" y1="6.784" x2="7.663" y2="10.226" gradientUnits="userSpaceOnUse">
+<stop stop-color="#2B8FB6"/>
+<stop offset="1" stop-color="#123949"/>
+</linearGradient>
+<linearGradient id="paint2_linear_elysium" x1="16.337" y1="6.784" x2="16.337" y2="10.226" gradientUnits="userSpaceOnUse">
+<stop stop-color="#2B8FB6"/>
+<stop offset="1" stop-color="#123949"/>
+</linearGradient>
+<linearGradient id="paint3_linear_elysium" x1="11.985" y1="9.017" x2="11.985" y2="16.337" gradientUnits="userSpaceOnUse">
+<stop stop-color="#46BAD1"/>
+<stop offset=".65" stop-color="#24566B"/>
+</linearGradient>
+<linearGradient id="paint4_linear_elysium" x1="7.567" y1="11.761" x2="7.567" y2="15.301" gradientUnits="userSpaceOnUse">
+<stop stop-color="#46BAD1"/>
+<stop offset="1" stop-color="#338399"/>
+</linearGradient>
+<linearGradient id="paint5_linear_elysium" x1="16.433" y1="11.761" x2="16.433" y2="15.301" gradientUnits="userSpaceOnUse">
+<stop stop-color="#46BAD1"/>
+<stop offset="1" stop-color="#338399"/>
+</linearGradient>
+<linearGradient id="paint6_linear_elysium" x1="11.99" y1="14.167" x2="11.99" y2="18.502" gradientUnits="userSpaceOnUse">
+<stop offset=".04" stop-color="#4ECAD8"/>
+<stop offset="1" stop-color="#37859E"/>
+</linearGradient>
+</defs>
+</svg>
