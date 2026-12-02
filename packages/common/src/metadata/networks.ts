@@ -2781,4 +2781,14 @@ export const networks: INetworkMetadata[] = [
     nativeCoinId: 'numbers-protocol',
     variants: ['branded', 'mono', 'background'],
   },
+  {
+    id: 'elysium',
+    filePath: 'network:elysium',
+    chainId: 99901,
+    caip2id: 'eip155:99901',
+    name: 'Elysium',
+    shortName: 'Elysium',
+    nativeCoinId: 'HYPE',
+    variants: ['background', 'branded', 'mono'],
+  },
 ]

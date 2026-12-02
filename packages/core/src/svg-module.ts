@@ -6044,6 +6044,9 @@ import * as NBackgroundEvmos from './svgs/tokens/background/EVMOS.svg'
 import * as NBrandedNumbers from './svgs/tokens/branded/NUM.svg'
 import * as NMonoNumbers from './svgs/tokens/mono/NUM.svg'
 import * as NBackgroundNumbers from './svgs/tokens/background/NUM.svg'
+import * as NBrandedElysium from './svgs/networks/branded/elysium.svg'
+import * as NMonoElysium from './svgs/networks/mono/elysium.svg'
+import * as NBackgroundElysium from './svgs/networks/background/elysium.svg'
 import * as WBrandedAlbedo from './svgs/wallets/branded/albedo.svg'
 import * as WMonoAlbedo from './svgs/wallets/mono/albedo.svg'
 import * as WBackgroundAlbedo from './svgs/wallets/background/albedo.svg'
@@ -11795,6 +11798,7 @@ export const svgs = {
       'edu-chain': NBrandedEduChain,
       evmos: NBrandedEvmos,
       numbers: NBrandedNumbers,
+      elysium: NBrandedElysium,
     },
     mono: {
       zksync: NMonoZksync,
@@ -12080,6 +12084,7 @@ export const svgs = {
       'edu-chain': NMonoEduChain,
       evmos: NMonoEvmos,
       numbers: NMonoNumbers,
+      elysium: NMonoElysium,
     },
     background: {
       zksync: NBackgroundZksync,
@@ -12373,6 +12378,7 @@ export const svgs = {
       'edu-chain': NBackgroundEduChain,
       evmos: NBackgroundEvmos,
       numbers: NBackgroundNumbers,
+      elysium: NBackgroundElysium,
     },
   },
   wallets: {

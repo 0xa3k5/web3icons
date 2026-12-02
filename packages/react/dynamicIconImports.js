@@ -129,6 +129,7 @@ const dynamicIconImports = {
   NetworkElastos: () => import('./dist/icons/networks/NetworkElastos.js'),
   NetworkElectroneum: () =>
     import('./dist/icons/networks/NetworkElectroneum.js'),
+  NetworkElysium: () => import('./dist/icons/networks/NetworkElysium.js'),
   NetworkEnergyWeb: () => import('./dist/icons/networks/NetworkEnergyWeb.js'),
   NetworkEnuls: () => import('./dist/icons/networks/NetworkEnuls.js'),
   NetworkEos: () => import('./dist/icons/networks/NetworkEos.js'),

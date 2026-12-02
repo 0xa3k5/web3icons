@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24" class="web3icons">
+    <circle cx="12" cy="12" r="8.613" fill="#FCFCFC"/>
+    <path fill="#04181C" d="M20.24 12a8.243 8.243 0 0 0-8.136-8.242l-.106-.001A8.243 8.243 0 0 0 3.755 12v.107a8.243 8.243 0 0 0 8.136 8.135l.107.001a8.243 8.243 0 0 0 8.242-8.136Zm.758 0a9 9 0 1 1-18 0 9 9 0 0 1 18 0"/>
+    <path fill="url(#elysium__a)" d="m7.365 6.911 4.629-2.673 4.616 2.665-1.583.914-3.033-1.751-3.047 1.759Z"/>
+    <path fill="#04181C" d="M11.987 6.836 9.621 8.202l.551.318 1.815-1.048 1.828 1.056.551-.318Z"/>
+    <path fill="#04181C" d="m10.754 8.857.352.203.864-.499.894.515.369-.212-1.246-.719Z"/>
+    <path fill="url(#elysium__b)" d="m6.375 6.784-.273.158a7.8 7.8 0 0 0-1.529 2.71l1.802-1.04 2.796 1.614 1.583-.913Z"/>
+    <path fill="#04181C" d="m6.975 11.494-.6-.346-.641.37-.396-.228 1.037-.599.995.575Z"/>
+    <path fill="#04181C" d="m4.341 10.557 2.034-1.175 2.126 1.228-.548.32-1.578-.911-1.62.934-.441-.254z"/>
+    <path fill="url(#elysium__c)" d="m17.625 6.784.273.158a7.8 7.8 0 0 1 1.529 2.71l-1.802-1.04-2.796 1.614-1.583-.913Z"/>
+    <path fill="#04181C" d="m17.025 11.494.6-.346.641.37.396-.228-1.037-.599-.995.575Z"/>
+    <path fill="#04181C" d="m19.659 10.557-2.034-1.175-2.126 1.228.548.32 1.578-.911 1.619.934.442-.254z"/>
+    <path fill="url(#elysium__d)" d="m11.971 9.017-4.8 2.771 1.583.914 3.217-1.858 3.243 1.873 1.585-.913Z"/>
+    <path fill="#04181C" d="m11.972 11.615-2.551 1.472.551.318 2-1.154 2.022 1.168.552-.318Z"/>
+    <path fill="#04181C" d="m11.972 12.924-1.417.818.396.228 1.021-.59 1.043.603.396-.228Z"/>
+    <path fill="#2A748F" d="m19.802 12-.001.101a8 8 0 0 1-.016.426l-1.281-.739 1.243-.718a8 8 0 0 1 .055.93M4.198 12l.001.101q.002.214.016.426l1.281-.739-1.243-.718a8 8 0 0 0-.055.93"/>
+    <path fill="url(#elysium__e)" d="m4.617 14.579 1.716-.991 2.968 1.713 1.582-.913-4.55-2.627-2.082 1.202a7.8 7.8 0 0 0 .366 1.616"/>
+    <path fill="#04181C" d="m6.334 14.359-1.47.849a8 8 0 0 0 .241.496l1.229-.709 1.749 1.009.551-.318Z"/>
+    <path fill="#04181C" d="m6.334 15.668-.936.54a8 8 0 0 0 .22.33l.716-.414.77.445.396-.228Z"/>
+    <path fill="url(#elysium__f)" d="m19.383 14.579-1.716-.991-2.968 1.713-1.582-.913 4.55-2.627 2.082 1.202a7.8 7.8 0 0 1-.366 1.616"/>
+    <path fill="#04181C" d="m17.666 14.359 1.47.849a8 8 0 0 1-.241.496l-1.229-.709-1.749 1.009-.551-.318Z"/>
+    <path fill="#04181C" d="m17.666 15.668.936.54a8 8 0 0 1-.22.33l-.716-.414-.77.445-.396-.228Z"/>
+    <path fill="url(#elysium__g)" d="M11.971 14.167 6.37 17.401a8 8 0 0 0 1.289 1.083l4.312-2.49 4.343 2.508a8 8 0 0 0 1.296-1.079Z"/>
+    <path fill="#04181C" d="m8.313 18.877 3.659-2.112 3.686 2.128a8 8 0 0 1-.603.288l-3.083-1.78-3.06 1.766a8 8 0 0 1-.599-.29"/>
+    <path fill="#04181C" d="m9.619 19.432 2.353-1.358 2.372 1.37a8 8 0 0 1-.535.147l-1.837-1.061-1.821 1.052a8 8 0 0 1-.532-.15"/>
+    <defs>
+        <linearGradient id="elysium__a" x1="11.987" x2="11.987" y1="4.238" y2="8.267" gradientUnits="userSpaceOnUse">
+            <stop stop-color="#2B8FB6"/>
+            <stop offset="1" stop-color="#08181D"/>
+        </linearGradient>
+        <linearGradient id="elysium__b" x1="7.663" x2="7.663" y1="6.784" y2="10.226" gradientUnits="userSpaceOnUse">
+            <stop stop-color="#2B8FB6"/>
+            <stop offset="1" stop-color="#123949"/>
+        </linearGradient>
+        <linearGradient id="elysium__c" x1="16.337" x2="16.337" y1="6.784" y2="10.226" gradientUnits="userSpaceOnUse">
+            <stop stop-color="#2B8FB6"/>
+            <stop offset="1" stop-color="#123949"/>
+        </linearGradient>
+        <linearGradient id="elysium__d" x1="11.985" x2="11.985" y1="9.017" y2="16.337" gradientUnits="userSpaceOnUse">
+            <stop stop-color="#46BAD1"/>
+            <stop offset=".65" stop-color="#24566B"/>
+        </linearGradient>
+        <linearGradient id="elysium__e" x1="7.567" x2="7.567" y1="11.761" y2="15.301" gradientUnits="userSpaceOnUse">
+            <stop stop-color="#46BAD1"/>
+            <stop offset="1" stop-color="#338399"/>
+        </linearGradient>
+        <linearGradient id="elysium__f" x1="16.433" x2="16.433" y1="11.761" y2="15.301" gradientUnits="userSpaceOnUse">
+            <stop stop-color="#46BAD1"/>
+            <stop offset="1" stop-color="#338399"/>
+        </linearGradient>
+        <linearGradient id="elysium__g" x1="11.99" x2="11.99" y1="14.167" y2="18.502" gradientUnits="userSpaceOnUse">
+            <stop offset=".04" stop-color="#4ECAD8"/>
+            <stop offset="1" stop-color="#37859E"/>
+        </linearGradient>
+    </defs>
+</svg>
