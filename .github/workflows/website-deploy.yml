@@ -9,6 +9,12 @@ on:
       - packages/**
       - bun.lock
       - .github/workflows/website-deploy.yml
+  pull_request:
+    paths:
+      - apps/website/**
+      - packages/**
+      - bun.lock
+      - .github/workflows/website-deploy.yml
   workflow_dispatch:
 
 concurrency:
@@ -41,6 +47,7 @@ jobs:
         run: bun run build:website
 
       - name: Deploy
+        if: github.event_name != 'pull_request'
         working-directory: apps/website
         run: bunx wrangler deploy
         env:

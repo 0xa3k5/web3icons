@@ -31,3 +31,16 @@ export function iconPath(type: TType, metadata: TMetadata) {
       : metadata.id
   return `/${type}s/${id}`
 }
+
+export interface IconMatch {
+  type: TType
+  metadata: TMetadata
+}
+
+export function iconFromPath(pathname: string): IconMatch | undefined {
+  const [types, id] = pathname.split('/').filter(Boolean)
+  if (!types || !id) return undefined
+  const type = types.slice(0, -1) as TType
+  const metadata = findMetadata(type, id)
+  return metadata && { type, metadata }
+}
