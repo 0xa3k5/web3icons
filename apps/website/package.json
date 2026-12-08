@@ -18,7 +18,6 @@
     "@types/node": "20.11.25",
     "@types/react": "^18.2.66",
     "@types/react-dom": "^18.2.22",
-    "@vercel/analytics": "^1.2.2",
     "@vercel/og": "^0.8.5",
     "@web3icons/common": "0.11.57",
     "@web3icons/core": "4.0.62",
@@ -43,6 +42,7 @@
     "@types/file-saver": "^2.0.7",
     "@web3icons/eslint-config": "0.0.2",
     "classnames": "^2.5.1",
-    "shiki": "^1.12.1"
+    "shiki": "^1.12.1",
+    "wrangler": "^4.171.0"
   }
 }

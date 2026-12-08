@@ -26,9 +26,9 @@ export default function PrivacyPage() {
         analytics, or communicate with any server.
       </p>
       <p>
-        The website uses Vercel Analytics for anonymous, aggregated page view
-        statistics. No cookies are used for tracking. No personal information is
-        collected or stored.
+        The website uses Cloudflare Web Analytics for anonymous, aggregated page
+        view statistics. No cookies are used for tracking. No personal
+        information is collected or stored.
       </p>
 
       <h2>Permissions</h2>

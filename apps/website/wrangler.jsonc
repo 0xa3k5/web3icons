@@ -1,0 +1,15 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "web3icons",
+  "compatibility_date": "2026-12-07",
+  "routes": [
+    { "pattern": "web3icons.io", "custom_domain": true },
+    { "pattern": "www.web3icons.io", "custom_domain": true },
+  ],
+  "workers_dev": false,
+  "assets": {
+    "directory": "./out",
+    "html_handling": "auto-trailing-slash",
+    "not_found_handling": "404-page",
+  },
+}

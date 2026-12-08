@@ -9,6 +9,7 @@ dist
 .fleet
 .vscode
 out/
+.wrangler/
 .DS_Store
 *.d.ts
 !packages/core/src/svg.d.ts

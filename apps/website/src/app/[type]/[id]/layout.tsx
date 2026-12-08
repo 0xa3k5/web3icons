@@ -3,30 +3,11 @@ import {
   networks,
   wallets,
   exchanges,
-  TMetadata,
   ITokenMetadata,
   TType,
 } from '@web3icons/common'
 import { generateTypeDescription } from '../../../utils/generate-type-description'
-
-const metadataMap: Record<TType, TMetadata[]> = {
-  token: tokens,
-  network: networks,
-  wallet: wallets,
-  exchange: exchanges,
-}
-
-function findMetadata(type: TType, id: string): TMetadata | undefined {
-  const list = metadataMap[type]
-  if (!list) return undefined
-
-  return list.find((item) => {
-    if (type === 'token') {
-      return (item as ITokenMetadata).symbol?.toUpperCase() === id.toUpperCase()
-    }
-    return item.id === id.toLowerCase()
-  })
-}
+import { findMetadata } from '../../../utils/icon-route'
 
 export async function generateStaticParams() {
   const params: { type: string; id: string }[] = []
@@ -84,11 +65,13 @@ export async function generateMetadata({
       description,
       url: `https://web3icons.io/${type}/${id}`,
       type: 'website',
+      images: ['/og-image.png'],
     },
     twitter: {
       card: 'summary_large_image',
       title,
       description,
+      images: ['/og-image.png'],
     },
   }
 }
