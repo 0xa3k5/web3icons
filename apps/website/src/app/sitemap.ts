@@ -2,6 +2,8 @@ import { MetadataRoute } from 'next'
 import { tokens, networks, wallets, exchanges } from '@web3icons/common'
 import { getAllPosts } from './blog/lib/blog'
 
+export const dynamic = 'force-static'
+
 export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = 'https://web3icons.io'
   const routes: MetadataRoute.Sitemap = [

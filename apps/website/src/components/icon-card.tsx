@@ -1,8 +1,8 @@
 'use client'
 import React, { memo } from 'react'
 import cx from 'classnames'
-import Link from 'next/link'
 import { useAppContext } from '../hooks'
+import { iconPath } from '../utils/icon-route'
 import { Web3Icon } from './web3-icon'
 import { TMetadata, ITokenMetadata, TType, TVariant } from '@web3icons/common'
 
@@ -11,7 +11,7 @@ interface Props {
   metadata: TMetadata
   type?: TType
   variant?: TVariant
-  forceFullPage?: boolean
+  onOpen?: (type: TType, metadata: TMetadata) => void
 }
 
 export const IconCard = memo(
@@ -20,7 +20,7 @@ export const IconCard = memo(
     metadata,
     type: passedType,
     variant: passedVariant,
-    forceFullPage = false,
+    onOpen,
   }: Props) => {
     const {
       variant: contextVariant,
@@ -36,18 +36,17 @@ export const IconCard = memo(
         ? (metadata as ITokenMetadata).symbol?.toUpperCase()
         : metadata.name
 
-    const iconId =
-      type === 'token'
-        ? (metadata as ITokenMetadata).symbol?.toUpperCase() || metadata.id
-        : metadata.id
-
-    const href = `/${type}s/${iconId}`
-    const LinkOrAnchor = forceFullPage ? 'a' : Link
+    const handleClick = (e: React.MouseEvent) => {
+      if (!onOpen || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return
+      e.preventDefault()
+      onOpen(type, metadata)
+    }
 
     return (
-      <LinkOrAnchor
-        href={href}
+      <a
+        href={iconPath(type, metadata)}
         id={metadata.id}
+        onClick={handleClick}
         className={cx(
           'group/card relative flex flex-col items-center justify-center gap-4 pb-4 pt-8 duration-150',
           'hover:bg-gray',
@@ -64,7 +63,7 @@ export const IconCard = memo(
         <span className="text-center text-white/40 group-hover/card:text-white">
           <span className="text-xs">{_label}</span>
         </span>
-      </LinkOrAnchor>
+      </a>
     )
   },
 )

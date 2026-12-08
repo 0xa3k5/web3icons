@@ -11,8 +11,7 @@
         "tsup.config.ts",
         "package.json"
       ],
-      "outputs": [".next/**", "!.next/cache/**", "dist/**"],
-      "env": ["NEXT_PUBLIC_SHOW_PRODUCT_HUNT_BADGE"],
+      "outputs": [".next/**", "!.next/cache/**", "dist/**", "out/**"],
       "cache": true
     },
     "@web3icons/react#build": {
