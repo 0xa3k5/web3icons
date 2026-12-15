@@ -9,8 +9,8 @@ Web3 Icons is the most comprehensive and up-to-date source for tokens, coins, ne
 Any icon as a plain SVG file, no install needed:
 
 ```
-https://cdn.jsdelivr.net/npm/@web3icons/core/dist/svgs/{type}/{variant}/{name}.svg
-https://cdn.jsdelivr.net/npm/@web3icons/core/dist/svgs/tokens/branded/BTC.svg
+https://cdn.jsdelivr.net/npm/@web3icons/core@4/dist/svgs/{type}/{variant}/{name}.svg
+https://cdn.jsdelivr.net/npm/@web3icons/core@4/dist/svgs/tokens/branded/BTC.svg
 ```
 
 Names are case-sensitive: tokens use the uppercase ticker (`BTC`), everything else is kebab-case (`arbitrum-one`). See [`@web3icons/core`](https://github.com/0xa3k5/web3icons/tree/main/packages/core) for the rules.

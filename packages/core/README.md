@@ -3,8 +3,8 @@
 Any icon as a plain SVG file:
 
 ```
-https://cdn.jsdelivr.net/npm/@web3icons/core/dist/svgs/{type}/{variant}/{name}.svg
-https://cdn.jsdelivr.net/npm/@web3icons/core/dist/svgs/tokens/branded/BTC.svg
+https://cdn.jsdelivr.net/npm/@web3icons/core@4/dist/svgs/{type}/{variant}/{name}.svg
+https://cdn.jsdelivr.net/npm/@web3icons/core@4/dist/svgs/tokens/branded/BTC.svg
 ```
 
 - `type` is `tokens`, `networks`, `wallets` or `exchanges`.

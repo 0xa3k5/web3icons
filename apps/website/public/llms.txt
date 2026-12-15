@@ -6,9 +6,9 @@
 
 Every icon is a file on jsDelivr:
 
-https://cdn.jsdelivr.net/npm/@web3icons/core/dist/svgs/{type}/{variant}/{name}.svg
+https://cdn.jsdelivr.net/npm/@web3icons/core@4/dist/svgs/{type}/{variant}/{name}.svg
 
-Example: https://cdn.jsdelivr.net/npm/@web3icons/core/dist/svgs/tokens/branded/BTC.svg
+Example: https://cdn.jsdelivr.net/npm/@web3icons/core@4/dist/svgs/tokens/branded/BTC.svg
 
 - type: tokens, networks, wallets, exchanges
 - variant: branded (brand colours), mono (white, for dark backgrounds), background (the mark on a filled square)
