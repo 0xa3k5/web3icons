@@ -1,6 +1,18 @@
 # `@web3icons/core`
 
-For projects that don't use React, icons are also available as `*.svg` files in the `dist/svgs` folder. Which contains folders for types (`tokens`, `networks`, `wallets`, `exchanges`) and variants (`branded`, `mono`, and `background`) svg icons.
+Any icon as a plain SVG file:
+
+```
+https://cdn.jsdelivr.net/npm/@web3icons/core/dist/svgs/{type}/{variant}/{name}.svg
+https://cdn.jsdelivr.net/npm/@web3icons/core/dist/svgs/tokens/branded/BTC.svg
+```
+
+- `type` is `tokens`, `networks`, `wallets` or `exchanges`.
+- `variant` is `branded` (brand colours), `mono` (white, for dark backgrounds) or `background` (the mark on a filled square).
+- `name` is case-sensitive. Tokens use the uppercase ticker (`BTC.svg`, `ARB.svg`). Networks, wallets and exchanges use kebab-case (`arbitrum-one.svg`, `metamask.svg`).
+- To check that an icon exists, look it up in [`tokens.json`](https://raw.githubusercontent.com/0xa3k5/web3icons/main/packages/common/src/metadata/tokens.json), [`networks.json`](https://raw.githubusercontent.com/0xa3k5/web3icons/main/packages/common/src/metadata/networks.json), [`wallets.json`](https://raw.githubusercontent.com/0xa3k5/web3icons/main/packages/common/src/metadata/wallets.json) or [`exchanges.json`](https://raw.githubusercontent.com/0xa3k5/web3icons/main/packages/common/src/metadata/exchanges.json). Each entry lists its `variants`.
+
+The same files are in the package's `dist/svgs` folder after install.
 
 ## Installation
 
