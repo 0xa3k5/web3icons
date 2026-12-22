@@ -6044,6 +6044,9 @@ import * as NBackgroundEvmos from './svgs/tokens/background/EVMOS.svg'
 import * as NBrandedNumbers from './svgs/tokens/branded/NUM.svg'
 import * as NMonoNumbers from './svgs/tokens/mono/NUM.svg'
 import * as NBackgroundNumbers from './svgs/tokens/background/NUM.svg'
+import * as NBrandedNano from './svgs/tokens/branded/XNO.svg'
+import * as NMonoNano from './svgs/tokens/mono/XNO.svg'
+import * as NBackgroundNano from './svgs/tokens/background/XNO.svg'
 import * as WBrandedAlbedo from './svgs/wallets/branded/albedo.svg'
 import * as WMonoAlbedo from './svgs/wallets/mono/albedo.svg'
 import * as WBackgroundAlbedo from './svgs/wallets/background/albedo.svg'
@@ -11795,6 +11798,7 @@ export const svgs = {
       'edu-chain': NBrandedEduChain,
       evmos: NBrandedEvmos,
       numbers: NBrandedNumbers,
+      nano: NBrandedNano,
     },
     mono: {
       zksync: NMonoZksync,
@@ -12080,6 +12084,7 @@ export const svgs = {
       'edu-chain': NMonoEduChain,
       evmos: NMonoEvmos,
       numbers: NMonoNumbers,
+      nano: NMonoNano,
     },
     background: {
       zksync: NBackgroundZksync,
@@ -12373,6 +12378,7 @@ export const svgs = {
       'edu-chain': NBackgroundEduChain,
       evmos: NBackgroundEvmos,
       numbers: NBackgroundNumbers,
+      nano: NBackgroundNano,
     },
   },
   wallets: {

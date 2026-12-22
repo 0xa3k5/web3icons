@@ -252,6 +252,7 @@ const dynamicIconImports = {
   NetworkMovement: () => import('./dist/icons/networks/NetworkMovement.js'),
   NetworkMultiversx: () => import('./dist/icons/networks/NetworkMultiversx.js'),
   NetworkNahmii: () => import('./dist/icons/networks/NetworkNahmii.js'),
+  NetworkNano: () => import('./dist/icons/networks/NetworkNano.js'),
   NetworkNearProtocol: () =>
     import('./dist/icons/networks/NetworkNearProtocol.js'),
   NetworkNeo: () => import('./dist/icons/networks/NetworkNeo.js'),
