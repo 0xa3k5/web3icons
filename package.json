@@ -21,6 +21,8 @@
     "check-missing": "bun ./scripts/cli/check-missing-metadata.ts",
     "generate-icons-md": "bun ./scripts/maintenance/generate-icons-md.ts",
     "cdn:sync": "bun ./scripts/sync-to-r2.ts",
+    "verify": "bun install --cwd scripts/verify --frozen-lockfile --silent && node ./scripts/verify/index.ts",
+    "verify:self-test": "bun install --cwd scripts/verify --frozen-lockfile --silent && node ./scripts/verify/self-test.ts",
     "validate-svgs": "bun ./scripts/maintenance/validate-svgs.ts",
     "validate-filenames": "bun ./scripts/cli/validate-filenames.ts",
     "trace-to-svg": "bun ./scripts/cli/trace-png-to-svg.ts",
