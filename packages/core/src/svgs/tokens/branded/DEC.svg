@@ -1,10 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24" class="web3icons">
-    <path fill="url(#DEC__a)" d="M16.5 4.059h-9l4.5 7.944z"/>
-    <path fill="url(#DEC__b)" d="M16.5 4.059 12 12.003l4.5 7.938 4.5-7.938z"/>
-    <path fill="url(#DEC__c)" d="M7.5 4.059 3 12.003l4.5 7.938 4.5-7.938z"/>
+    <path fill="url(#tbDEC__a)" d="M16.5 4.059h-9l4.5 7.944z"/>
+    <path fill="url(#tbDEC__b)" d="M16.5 4.059 12 12.003l4.5 7.938 4.5-7.938z"/>
+    <path fill="url(#tbDEC__c)" d="M7.5 4.059 3 12.003l4.5 7.938 4.5-7.938z"/>
     <path fill="#74C5EE" d="m12 12.002-4.5 7.94h9z"/>
     <defs>
-        <linearGradient id="DEC__a" x1="12.001" x2="12.001" y1="20.185" y2="3.326" gradientUnits="userSpaceOnUse">
+        <linearGradient id="tbDEC__a" x1="12.001" x2="12.001" y1="20.185" y2="3.326" gradientUnits="userSpaceOnUse">
             <stop stop-color="#74C5EE"/>
             <stop offset=".32" stop-color="#73C2EF"/>
             <stop offset=".53" stop-color="#6EB9F1"/>
@@ -12,11 +12,11 @@
             <stop offset=".88" stop-color="#5A95FA"/>
             <stop offset="1" stop-color="#4F80FF"/>
         </linearGradient>
-        <linearGradient id="DEC__b" x1="2.981" x2="21.239" y1="12.003" y2="12.003" gradientUnits="userSpaceOnUse">
+        <linearGradient id="tbDEC__b" x1="2.981" x2="21.239" y1="12.003" y2="12.003" gradientUnits="userSpaceOnUse">
             <stop stop-color="#96D4C8"/>
             <stop offset="1" stop-color="#42C0C6"/>
         </linearGradient>
-        <linearGradient id="DEC__c" x1="3" x2="21" y1="12.003" y2="12.003" gradientUnits="userSpaceOnUse">
+        <linearGradient id="tbDEC__c" x1="3" x2="21" y1="12.003" y2="12.003" gradientUnits="userSpaceOnUse">
             <stop stop-color="#4F80FF"/>
             <stop offset=".28" stop-color="#4E7FFC"/>
             <stop offset=".48" stop-color="#4A7CF3"/>

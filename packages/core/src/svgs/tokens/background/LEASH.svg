@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24" class="web3icons">
-    <g clip-path="url(#LEASH__a)">
+    <g clip-path="url(#tgLEASH__a)">
         <path fill="#fff" d="M24 0H0v24h24z"/>
         <path fill="#E53925" d="M12 19.543A7.772 7.772 0 1 0 12 4a7.772 7.772 0 0 0 0 15.543"/>
         <path fill="#EB4D38" d="M12 18.172a6.4 6.4 0 1 0 0-12.8 6.4 6.4 0 0 0 0 12.8"/>
@@ -31,7 +31,7 @@
         <path fill="#000" fill-rule="evenodd" d="M16.303 13.33c.082-.078.132-.21.132-.416V10.4h-1.097v2.514c0 .206.05.338.133.416.077.082.21.133.416.133.205 0 .338-.05.416-.133m-1.102-.416q0 .686.686.686.685 0 .685-.686V10.4h-1.371z" clip-rule="evenodd"/>
     </g>
     <defs>
-        <clipPath id="LEASH__a">
+        <clipPath id="tgLEASH__a">
             <path fill="#fff" d="M0 0h24v24H0z"/>
         </clipPath>
     </defs>

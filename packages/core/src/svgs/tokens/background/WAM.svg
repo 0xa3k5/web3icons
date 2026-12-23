@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24" class="web3icons">
-    <g clip-path="url(#WAM__a)">
+    <g clip-path="url(#tgWAM__a)">
         <path fill="#fff" d="M24 0H0v24h24z"/>
         <path fill="#FFCD00" d="M11.999 19.502a7.5 7.5 0 1 0 0-15 7.5 7.5 0 0 0 0 15"/>
         <path fill="#FCB501" d="M10.634 18.637a8 8 0 0 0 8-8c0-1.95-.97-3.75-2.135-5.135 1.75 1.465 3.135 3.67 3.135 6.135a8 8 0 0 1-8 8c-2.465 0-4.67-1.385-6.135-3.135 1.39 1.165 3.18 2.135 5.135 2.135"/>
@@ -8,7 +8,7 @@
         <path fill="#2E2720" d="M7.649 6.514a.526.526 0 0 0 .125-.7.475.475 0 0 0-.69-.125q-.653.508-1.19 1.14a.475.475 0 0 0 .035.645c.215.215.57.185.77-.05.285-.33.605-.635.95-.91"/>
     </g>
     <defs>
-        <clipPath id="WAM__a">
+        <clipPath id="tgWAM__a">
             <path fill="#fff" d="M0 0h24v24H0z"/>
         </clipPath>
     </defs>

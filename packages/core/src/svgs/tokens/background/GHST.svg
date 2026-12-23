@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24" class="web3icons">
-    <g clip-path="url(#GHST__a)">
+    <g clip-path="url(#tgGHST__a)">
         <path fill="#fff" d="M24 0H0v24h24z"/>
         <path fill="#F934F3" d="M7 7h10v4.5H7z"/>
         <path fill="#fff" d="M7.5 10.5h2v.5h-2z"/>
@@ -34,7 +34,7 @@
         <path fill="#fff" d="M8 11.75h1.5v.5H8zm2.25 0h1.25v.5h-1.25zm4.5-1.25H17v.5h-2.25zm-2 0h1.75v.5l-1.75-.001zm0 1.25H14v.5h-1.25zm-.5 1.25H14v.5h-1.75zM7.5 13H9v.5H7.5z"/>
     </g>
     <defs>
-        <clipPath id="GHST__a">
+        <clipPath id="tgGHST__a">
             <path fill="#fff" d="M0 0h24v24H0z"/>
         </clipPath>
     </defs>

@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24" class="web3icons">
-    <g clip-path="url(#LCD__a)">
+    <g clip-path="url(#tgLCD__a)">
         <path fill="#fff" d="M24 0H0v24h24z"/>
         <path fill="#4747F3" d="M12 20a8 8 0 1 0 0-16 8 8 0 0 0 0 16"/>
         <path fill="#7C7CF4" d="M12 19.698a7.699 7.699 0 1 0 0-15.397 7.699 7.699 0 0 0 0 15.397"/>
@@ -10,7 +10,7 @@
         <path fill="#2A28F5" d="M9.647 12.108v3.186h4.706v-1.412h-2.824v-1.247a8.8 8.8 0 0 1-1.882-.527m0-1.285a19 19 0 0 0 1.882.603v-3.19H9.647z"/>
     </g>
     <defs>
-        <clipPath id="LCD__a">
+        <clipPath id="tgLCD__a">
             <path fill="#fff" d="M0 0h24v24H0z"/>
         </clipPath>
     </defs>

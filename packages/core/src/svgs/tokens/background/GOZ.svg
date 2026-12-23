@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24" class="web3icons">
-    <g clip-path="url(#GOZ__a)">
+    <g clip-path="url(#tgGOZ__a)">
         <path fill="#fff" d="M24 0H0v24h24z"/>
         <path fill="#FFED00" d="M12 20a8 8 0 1 0 0-16 8 8 0 0 0 0 16"/>
         <path fill="#E42313" fill-rule="evenodd" d="M12 19.058a7.059 7.059 0 1 0 0-14.117 7.059 7.059 0 0 0 0 14.117m0 .471a7.53 7.53 0 1 0 0-15.058 7.53 7.53 0 0 0 0 15.058" clip-rule="evenodd"/>
@@ -17,7 +17,7 @@
         <path fill="#FFED00" d="M11.463 13.03c0-.098.071-.202.226-.202h.744c.155 0 .226.104.226.202 0 .1-.07.203-.226.203h-.744c-.155 0-.226-.104-.226-.203"/>
     </g>
     <defs>
-        <clipPath id="GOZ__a">
+        <clipPath id="tgGOZ__a">
             <path fill="#fff" d="M0 0h24v24H0z"/>
         </clipPath>
     </defs>

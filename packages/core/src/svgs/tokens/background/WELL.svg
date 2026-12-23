@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24" class="web3icons">
-    <g clip-path="url(#WELL__a)">
+    <g clip-path="url(#tgWELL__a)">
         <path fill="#FFCE6C" d="M24 0H0v24h24z"/>
         <path fill="#fff" d="M10.668 17.877A7.208 7.208 0 0 0 13.408 4 8.067 8.067 0 1 1 4 13.408a7.21 7.21 0 0 0 6.668 4.469"/>
         <path fill="#fff" d="M17.876 10.669A7.209 7.209 0 0 1 6.46 16.518a7.207 7.207 0 1 0 9.763-10.443 7.18 7.18 0 0 1 1.65 4.599z"/>
@@ -9,7 +9,7 @@
         <path fill="#fff" d="M8.974 9.078a9.2 9.2 0 0 1 1.83 2.484c.27-.555 1.009-1.834 1.799-2.484-.245-.635-.94-2.11-1.8-2.934-.885.814-1.59 2.299-1.83 2.934"/>
     </g>
     <defs>
-        <clipPath id="WELL__a">
+        <clipPath id="tgWELL__a">
             <path fill="#fff" d="M0 0h24v24H0z"/>
         </clipPath>
     </defs>

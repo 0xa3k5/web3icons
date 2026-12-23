@@ -25,6 +25,12 @@ import {
   isIncrementalEnabled,
 } from '../../utils/build-cache'
 
+const VARIANT_LETTERS: Record<TVariant, string> = {
+  branded: 'b',
+  mono: 'm',
+  background: 'g',
+}
+
 export async function optimizeSVGs() {
   console.log('Optimizing SVGs...')
   const startTime = performance.now()
@@ -79,7 +85,11 @@ export async function optimizeSVGs() {
     }
 
     const svgContent = await fs.promises.readFile(svgFilePath, 'utf-8')
-    const optimizedSVG = optimizeSvg(svgContent, baseName)
+    // An id counts for the whole page, so icons that share a file name across
+    // types or variants need different ones. `tbBTC` is the branded token.
+    const typeLetter = path.basename(sourceDir)[0]
+    const idPrefix = `${typeLetter}${VARIANT_LETTERS[variant]}${baseName}`
+    const optimizedSVG = optimizeSvg(svgContent, idPrefix)
     const finalSVG = addWeb3IconsClass(optimizedSVG)
     await fs.promises.writeFile(outputPath, finalSVG)
 

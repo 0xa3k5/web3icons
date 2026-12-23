@@ -374,7 +374,7 @@ SVG optimization is handled by `scripts/build-scripts/core/core-optimize-svgs.ts
 **Configuration** (`scripts/utils/svg-optimization.ts`):
 
 - `removeViewBox: false` - Preserves viewBox for proper scaling
-- `prefixIds: true` - Prefixes IDs with icon name to prevent conflicts
+- `prefixIds` - Prefixes IDs with a letter for the type, a letter for the variant (`b`, `m`, or `g` for background) and the file name, such as `tbBTC__a`, so every SVG has its own
 - `multipass: true` - Multiple optimization passes for better compression
 - `js2svg: { pretty: true }` - Pretty-printed output
 

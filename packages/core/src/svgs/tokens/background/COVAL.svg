@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24" class="web3icons">
-    <g clip-path="url(#COVAL__a)">
+    <g clip-path="url(#tgCOVAL__a)">
         <path fill="#fff" d="M24 0H0v24h24z"/>
         <path fill="#444340" d="m4.903 6.793 5.772-2.774.573.328-4.745 2.3 5.709 2.983v1.1z"/>
         <path fill="#FDFDFC" d="m18.902 6.618-5.63-2.589-.77.247 5.11 2.342-5.4 3.013v.74z"/>
@@ -51,7 +51,7 @@
         <path fill="#6C6B65" d="m17.946 14.192-2.434-1.39-.177.093 2.611 1.447zM18 13.183l-1.687-.982-.061.037 1.741 1.023z"/>
     </g>
     <defs>
-        <clipPath id="COVAL__a">
+        <clipPath id="tgCOVAL__a">
             <path fill="#fff" d="M0 0h24v24H0z"/>
         </clipPath>
     </defs>

@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24" class="web3icons">
-    <g clip-path="url(#POOLX__a)">
+    <g clip-path="url(#tgPOOLX__a)">
         <path fill="#181B1E" d="M24 0H0v24h24z"/>
         <path fill="#fff" d="m5.85 16.025 9.09-11.75.79.615-9.085 11.75-.79-.615z"/>
         <path fill="#fff" d="m19.525 10.32-9.99 2.2L4.3 10.3l.39-.92 4.935 2.1 9.68-2.13.215.975z"/>
@@ -8,7 +8,7 @@
         <path fill="#fff" d="M17.61 16.725 8.275 4.9l.785-.62 9.335 11.82-.785.62z"/>
     </g>
     <defs>
-        <clipPath id="POOLX__a">
+        <clipPath id="tgPOOLX__a">
             <path fill="#fff" d="M0 0h24v24H0z"/>
         </clipPath>
     </defs>

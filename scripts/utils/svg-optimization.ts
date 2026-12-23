@@ -5,10 +5,10 @@ import { toCamelCase } from './naming-conventions'
  * Optimize SVG and return as string.
  *
  * @param {string} svg - The SVG content to be optimized.
- * @param {string} name - The name to be used as a prefix for IDs within the SVG.
+ * @param {string} idPrefix - Prefix for the IDs within the SVG. No other SVG may use the same one.
  * @returns {string} The optimized SVG data.
  */
-export const optimizeSvg = (svg: string, name: string) => {
+export const optimizeSvg = (svg: string, idPrefix: string) => {
   return optimize(svg, {
     plugins: [
       {
@@ -19,7 +19,7 @@ export const optimizeSvg = (svg: string, name: string) => {
           },
         },
       },
-      { name: 'prefixIds', params: { prefix: name } },
+      { name: 'prefixIds', params: { prefix: idPrefix } },
     ],
     multipass: true,
     js2svg: { pretty: true },

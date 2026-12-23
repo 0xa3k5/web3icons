@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24" class="web3icons">
-    <g clip-path="url(#OSAK__a)">
+    <g clip-path="url(#tgOSAK__a)">
         <path fill="#fff" d="M24 0H0v24h24z"/>
         <path fill="#DE1010" d="M12 19.53a7.53 7.53 0 1 0 0-15.06 7.53 7.53 0 0 0 0 15.06"/>
         <path fill="#101010" fill-rule="evenodd" d="M12 19.53a7.53 7.53 0 1 0 0-15.06 7.53 7.53 0 0 0 0 15.058m0 .47a8 8 0 1 0 0-16 8 8 0 0 0 0 16" clip-rule="evenodd"/>
@@ -9,7 +9,7 @@
         <path fill="#AC221C" fill-opacity=".9" d="M11.906 16.72c.315-.085.536.165.56.475 0 .047-.01.094-.033.127a.2.2 0 0 1-.104.076c-.268.08-.72.07-.795-.288a.1.1 0 0 1 .028-.094c.104-.094.207-.259.348-.296z"/>
     </g>
     <defs>
-        <clipPath id="OSAK__a">
+        <clipPath id="tgOSAK__a">
             <path fill="#fff" d="M0 0h24v24H0z"/>
         </clipPath>
     </defs>

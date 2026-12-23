@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24" class="web3icons">
-    <g clip-path="url(#UNIBOT__a)">
+    <g clip-path="url(#tgUNIBOT__a)">
         <path fill="#A057A5" d="M24 0H0v24h24z"/>
         <path fill="#fff" d="m13.5 18.499-.5 1.25-.5-3.235z"/>
         <path fill="#fff" d="m12.75 16 .751 2.5-1-2L9 12l.75.5H10zm-8-4.75L4.5 15l3-8z"/>
@@ -18,7 +18,7 @@
         <path fill="#fff" d="m10.5 8.25 9-4.25-9.75 6.25z"/>
     </g>
     <defs>
-        <clipPath id="UNIBOT__a">
+        <clipPath id="tgUNIBOT__a">
             <path fill="#fff" d="M0 0h24v24H0z"/>
         </clipPath>
     </defs>

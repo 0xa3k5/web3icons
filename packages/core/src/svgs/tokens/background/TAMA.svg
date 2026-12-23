@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24" class="web3icons">
-    <g clip-path="url(#TAMA__a)">
+    <g clip-path="url(#tgTAMA__a)">
         <path fill="#fff" d="M24 0H0v24h24z"/>
         <path fill="#FFD643" d="M19.555 12a7.556 7.556 0 1 1-15.11 0 7.556 7.556 0 0 1 15.11 0"/>
         <path fill="#A31B3F" d="M10.063 13.777h-.285v.69l.97.644h2.515l.96-.645v-.689h-.303l-.422.69h-1.053v-.245h-.889v.244h-1.08z"/>
@@ -10,15 +10,15 @@
         <path fill="#FFD643" d="M10.667 10.667h.444v-.444h-.445zm2.222-.444v.444h.444v-.444zm2.244-1.965-.706.703v.817h.422v.445h.284l.587-.68v-1.29h-.587zm-6.098.027.743.707v.786h-.445v.445h-.302l-.587-.65V8.286z"/>
         <path fill="#A31B3F" d="M10.755 11.11h-.533V12h.444v.444h.445v-.925zm2.489 0h.533V12h-.444v.444h-.445v-.925z"/>
         <path fill="#FF9B37" fill-rule="evenodd" d="M18.666 12a6.666 6.666 0 1 1-13.333 0 6.666 6.666 0 0 1 13.333 0m-.444 0a6.222 6.222 0 1 1-12.444 0 6.222 6.222 0 0 1 12.444 0" clip-rule="evenodd"/>
-        <path fill="url(#TAMA__b)" fill-rule="evenodd" d="M12 19.778a7.778 7.778 0 1 0 0-15.555 7.778 7.778 0 0 0 0 15.555M19.778 12a7.778 7.778 0 1 1-15.555 0 7.778 7.778 0 0 1 15.555 0M20 12a7.999 7.999 0 1 1-15.998 0A7.999 7.999 0 0 1 20 12m-.445 0a7.556 7.556 0 1 1-15.111 0 7.556 7.556 0 0 1 15.112 0" clip-rule="evenodd"/>
+        <path fill="url(#tgTAMA__b)" fill-rule="evenodd" d="M12 19.778a7.778 7.778 0 1 0 0-15.555 7.778 7.778 0 0 0 0 15.555M19.778 12a7.778 7.778 0 1 1-15.555 0 7.778 7.778 0 0 1 15.555 0M20 12a7.999 7.999 0 1 1-15.998 0A7.999 7.999 0 0 1 20 12m-.445 0a7.556 7.556 0 1 1-15.111 0 7.556 7.556 0 0 1 15.112 0" clip-rule="evenodd"/>
         <path fill="#A31B3F" d="M11.111 12.658v.462l.267.213h1.244l.267-.213v-.462l-.267-.214h-1.244z"/>
     </g>
     <defs>
-        <linearGradient id="TAMA__b" x1="4.658" x2="19.178" y1="15.062" y2="16.671" gradientUnits="userSpaceOnUse">
+        <linearGradient id="tgTAMA__b" x1="4.658" x2="19.178" y1="15.062" y2="16.671" gradientUnits="userSpaceOnUse">
             <stop offset=".47" stop-color="#FFFF74"/>
             <stop offset=".48" stop-color="#A31B3F"/>
         </linearGradient>
-        <clipPath id="TAMA__a">
+        <clipPath id="tgTAMA__a">
             <path fill="#fff" d="M0 0h24v24H0z"/>
         </clipPath>
     </defs>

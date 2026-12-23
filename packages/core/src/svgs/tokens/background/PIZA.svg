@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24" class="web3icons">
-    <g clip-path="url(#PIZA__a)">
+    <g clip-path="url(#tgPIZA__a)">
         <path fill="#fff" d="M24 0H0v24h24z"/>
         <path fill="#FFDFE1" d="M19.097 13.547c.172.472.32 1.208.374 1.516l.175-.026a10.5 10.5 0 0 0-.381-1.548z"/>
         <path fill="#F7C590" d="M9.847 15.565c-.568-.057-3.255-.076-4.562-.076l.11-2.744 2.859-2.287 2.222 3.777c.11.145.297.53.152.907-.137.381-.58.442-.781.423"/>
@@ -28,7 +28,7 @@
         <path fill="#A24138" fill-rule="evenodd" d="M11.299 13.767c.126.217.408.29.629.168a.448.448 0 0 0-.114-.828.47.47 0 0 0-.481.16.45.45 0 0 0-.034.5m-.084.05a.57.57 0 0 0 .762.198.54.54 0 0 0 .202-.744.568.568 0 0 0-.925-.06.53.53 0 0 0-.04.605" clip-rule="evenodd"/>
     </g>
     <defs>
-        <clipPath id="PIZA__a">
+        <clipPath id="tgPIZA__a">
             <path fill="#fff" d="M0 0h24v24H0z"/>
         </clipPath>
     </defs>

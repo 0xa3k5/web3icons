@@ -1,12 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24" class="web3icons">
-    <g clip-path="url(#POLA__a)">
+    <g clip-path="url(#tgPOLA__a)">
         <path fill="#1B7EFF" d="M24 0H0v24h24z"/>
         <path fill="#fff" d="m13.882 19.53-.847-1.412 2.024-3.765L12 9.177h1.573l3.133 5.176z"/>
         <path fill="#fff" d="M5.647 12.94H4l3.957 6.583 5.925.006-.832-1.412H8.706zm4.471-8.47.846 1.412-2.023 3.765L12 14.823h-1.573L7.294 9.647z"/>
         <path fill="#fff" d="M18.353 11.058H20l-3.957-6.582-5.925-.006.833 1.412h4.343z"/>
     </g>
     <defs>
-        <clipPath id="POLA__a">
+        <clipPath id="tgPOLA__a">
             <path fill="#fff" d="M0 0h24v24H0z"/>
         </clipPath>
     </defs>

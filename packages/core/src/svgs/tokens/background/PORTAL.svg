@@ -1,14 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24" class="web3icons">
-    <g clip-path="url(#PORTAL__a)">
-        <path fill="url(#PORTAL__b)" d="M24 0H0v24h24z"/>
+    <g clip-path="url(#tgPORTAL__a)">
+        <path fill="url(#tgPORTAL__b)" d="M24 0H0v24h24z"/>
         <path fill="#fff" fill-rule="evenodd" d="M18.667 8 12 4 5.334 8v8L12 20l6.667-4zm-9.333-.593v9.231l2.222-1.029v-5.223l1.333-1.087v4.384l-1.305.99 3.528 1.965V10.48l-2.223-1.184v.003z" clip-rule="evenodd"/>
     </g>
     <defs>
-        <linearGradient id="PORTAL__b" x1="8.107" x2="19.609" y1="13.394" y2="16.688" gradientUnits="userSpaceOnUse">
+        <linearGradient id="tgPORTAL__b" x1="8.107" x2="19.609" y1="13.394" y2="16.688" gradientUnits="userSpaceOnUse">
             <stop stop-color="#064FAB"/>
             <stop offset="1" stop-color="#180043"/>
         </linearGradient>
-        <clipPath id="PORTAL__a">
+        <clipPath id="tgPORTAL__a">
             <path fill="#fff" d="M0 0h24v24H0z"/>
         </clipPath>
     </defs>

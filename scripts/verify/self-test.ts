@@ -189,16 +189,39 @@ const BREAKS: Record<'render' | 'api' | 'props' | 'lookups' | 'ids', Break[]> =
     ],
     ids: [
       {
-        name: 'a duplicate id',
+        name: 'an id that names something else in another icon',
         file: 'core/dist/svgs/tokens/background/BTC.svg.js',
-        replace: ['id="BTC__a"', 'id="ETH__a"'],
-        expected: /BTC and tokens\/background\/ETH share 1 ids, 0 before/,
+        replace: ['id="BTC__a"', 'id="SOL__c"'],
+        expected:
+          /^core: SOL__c is shared by different drawings: .*tokens\/background\/BTC/,
       },
       {
-        name: 'a duplicate id in single quotes after a line break',
+        name: 'the same in single quotes after a line break',
         file: 'core/dist/svgs/tokens/background/ADA.svg.js',
-        replace: [' id="ADA__a"', `\\nid=\\'ETH__a\\'`],
-        expected: /ADA and tokens\/background\/ETH share 1 ids, 0 before/,
+        replace: [' id="ADA__a"', `\\nid=\\'SOL__c\\'`],
+        expected:
+          /^core: SOL__c is shared by different drawings: .*tokens\/background\/ADA/,
+      },
+      {
+        name: 'the same in a React icon',
+        file: 'react/dist/icons/tokens/TokenADA.js',
+        replace: [/(\bid: ['"])ADA__a/, '$1SOL__c'],
+        expected:
+          /^react: SOL__c is shared by different drawings: .*TokenADA background/,
+      },
+      {
+        name: 'an id that names the same content in another icon',
+        file: 'core/dist/svgs/tokens/background/OSMO.svg.js',
+        replace: [/OSMO__a/g, 'ETH__a'],
+        expected:
+          /^core: ETH__a is shared by different drawings: .*tokens\/background\/OSMO/,
+      },
+      {
+        name: 'a pair of icons that shares more ids than before',
+        file: 'core/dist/svgs/networks/background/apechain.svg.js',
+        replace: [/apechain__a/g, 'ETH__a'],
+        expected:
+          /^core: networks\/background\/apechain and tokens\/background\/ETH share 1 ids, 0 before/,
       },
     ],
   }

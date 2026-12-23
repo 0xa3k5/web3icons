@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24" class="web3icons">
-    <g clip-path="url(#NEXO__a)">
+    <g clip-path="url(#tgNEXO__a)">
         <path fill="#fff" d="M24 0H0v24h24z"/>
         <path fill="#3CA9E5" d="m8.152 5.336 7.837 4.41v4.5L4 7.5l3.844-2.16a.33.33 0 0 1 .308 0z"/>
         <path fill="#2853C3" d="m15.995 5.244-3.998 2.25 3.998 2.25z"/>
@@ -9,7 +9,7 @@
         <path fill="#3CA9E5" d="m7.999 18.75 3.999-2.25-3.999-2.256z"/>
     </g>
     <defs>
-        <clipPath id="NEXO__a">
+        <clipPath id="tgNEXO__a">
             <path fill="#fff" d="M0 0h24v24H0z"/>
         </clipPath>
     </defs>

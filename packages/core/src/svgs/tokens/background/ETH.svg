@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24" class="web3icons">
-    <g clip-path="url(#ETH__a)">
+    <g clip-path="url(#tgETH__a)">
         <path fill="#000" d="M24 0H0v24h24z"/>
         <path fill="#8FFCF3" d="M12 4v5.912l5 2.236z"/>
         <path fill="#CABCF8" d="m12 4-5 8.148 5-2.236z"/>
@@ -11,7 +11,7 @@
         <path fill="#202699" fill-rule="evenodd" d="m12 15.916-5-2.84L12 20l5-6.924zm-4.44-2.34 4.36 2.48v3.56zm4.52 2.48v3.56l4.36-6.04z" clip-rule="evenodd"/>
     </g>
     <defs>
-        <clipPath id="ETH__a">
+        <clipPath id="tgETH__a">
             <path fill="#fff" d="M0 0h24v24H0z"/>
         </clipPath>
     </defs>

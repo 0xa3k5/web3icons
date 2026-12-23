@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24" class="web3icons">
-    <g clip-path="url(#LAKE__a)">
+    <g clip-path="url(#tgLAKE__a)">
         <path fill="#fff" d="M24 0H0v24h24z"/>
         <path fill="#fff" d="M20 4H4v16h16z"/>
         <path fill="#1F1F1F" d="M4 4h16v16H4z"/>
@@ -7,7 +7,7 @@
         <path fill="#BDBEC0" d="M13.143 12h-1.428A4.293 4.293 0 0 0 16 16.286v-1.429A2.847 2.847 0 0 1 13.144 12"/>
     </g>
     <defs>
-        <clipPath id="LAKE__a">
+        <clipPath id="tgLAKE__a">
             <path fill="#fff" d="M0 0h24v24H0z"/>
         </clipPath>
     </defs>

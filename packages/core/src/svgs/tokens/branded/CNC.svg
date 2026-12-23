@@ -1,64 +1,64 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24" class="web3icons">
-    <path fill="url(#CNC__a)" d="m12.291 3.09.112.219 6.882 12.987a3.63 3.63 0 0 0-.304-1.934L12.392 3.225l-.045-.074-.056-.056z"/>
-    <path fill="url(#CNC__b)" d="m12.24 3.056.147.332 6.482 14.224c.214-.416.36-.855.41-1.31L12.41 3.304l-.112-.214z"/>
-    <path fill="url(#CNC__c)" d="m12.168 3.021.157.45 5.386 15.596a5 5 0 0 0 1.17-1.462l-2.699-5.92-3.795-8.299-.146-.337s-.045-.011-.073-.028"/>
-    <path fill="url(#CNC__d)" d="m12.095 3.01.118.535 3.62 16.692a7.4 7.4 0 0 0 1.878-1.164L12.325 3.472l-.157-.45-.068-.017v.006z"/>
-    <path fill="url(#CNC__e)" d="m12.032 3 1.53 17.873a9 9 0 0 0 2.276-.647L12.212 3.551l-.113-.534h-.073l.006-.011z"/>
-    <path fill="url(#CNC__f)" d="M10.425 20.878a10.2 10.2 0 0 0 3.137 0L12.078 3.585 12.033 3h-.085l-.056.585z"/>
-    <path fill="url(#CNC__g)" d="M8.147 20.22a9 9 0 0 0 2.277.647l.866-10.08.608-7.202.05-.585-.073.006-.113.534-3.626 16.68z"/>
-    <path fill="url(#CNC__h)" d="M6.27 19.057c.523.46 1.164.86 1.878 1.163l3.62-16.68.113-.535-.061.017-.158.45z"/>
-    <path fill="url(#CNC__i)" d="M5.112 17.588a5 5 0 0 0 1.164 1.462l2.698-7.826 2.688-7.753.151-.45-.067.034-.146.331-3.8 8.304-2.688 5.904z"/>
-    <path fill="url(#CNC__j)" d="M4.708 16.274c.056.461.185.9.399 1.316l6.488-14.202.146-.337-.056.04-.113.219-4.734 8.956z"/>
-    <path fill="url(#CNC__k)" d="M4.69 15.874c0 .135.006.265.017.4L11.57 3.309l.113-.22-.056.057-.034.056L5.42 13.648l-.338.574v.022a3.6 3.6 0 0 0-.393 1.63"/>
+    <path fill="url(#tbCNC__a)" d="m12.291 3.09.112.219 6.882 12.987a3.63 3.63 0 0 0-.304-1.934L12.392 3.225l-.045-.074-.056-.056z"/>
+    <path fill="url(#tbCNC__b)" d="m12.24 3.056.147.332 6.482 14.224c.214-.416.36-.855.41-1.31L12.41 3.304l-.112-.214z"/>
+    <path fill="url(#tbCNC__c)" d="m12.168 3.021.157.45 5.386 15.596a5 5 0 0 0 1.17-1.462l-2.699-5.92-3.795-8.299-.146-.337s-.045-.011-.073-.028"/>
+    <path fill="url(#tbCNC__d)" d="m12.095 3.01.118.535 3.62 16.692a7.4 7.4 0 0 0 1.878-1.164L12.325 3.472l-.157-.45-.068-.017v.006z"/>
+    <path fill="url(#tbCNC__e)" d="m12.032 3 1.53 17.873a9 9 0 0 0 2.276-.647L12.212 3.551l-.113-.534h-.073l.006-.011z"/>
+    <path fill="url(#tbCNC__f)" d="M10.425 20.878a10.2 10.2 0 0 0 3.137 0L12.078 3.585 12.033 3h-.085l-.056.585z"/>
+    <path fill="url(#tbCNC__g)" d="M8.147 20.22a9 9 0 0 0 2.277.647l.866-10.08.608-7.202.05-.585-.073.006-.113.534-3.626 16.68z"/>
+    <path fill="url(#tbCNC__h)" d="M6.27 19.057c.523.46 1.164.86 1.878 1.163l3.62-16.68.113-.535-.061.017-.158.45z"/>
+    <path fill="url(#tbCNC__i)" d="M5.112 17.588a5 5 0 0 0 1.164 1.462l2.698-7.826 2.688-7.753.151-.45-.067.034-.146.331-3.8 8.304-2.688 5.904z"/>
+    <path fill="url(#tbCNC__j)" d="M4.708 16.274c.056.461.185.9.399 1.316l6.488-14.202.146-.337-.056.04-.113.219-4.734 8.956z"/>
+    <path fill="url(#tbCNC__k)" d="M4.69 15.874c0 .135.006.265.017.4L11.57 3.309l.113-.22-.056.057-.034.056L5.42 13.648l-.338.574v.022a3.6 3.6 0 0 0-.393 1.63"/>
     <defs>
-        <linearGradient id="CNC__a" x1="21.682" x2="5.946" y1="23.015" y2="-22.454" gradientUnits="userSpaceOnUse">
+        <linearGradient id="tbCNC__a" x1="21.682" x2="5.946" y1="23.015" y2="-22.454" gradientUnits="userSpaceOnUse">
             <stop stop-color="#3A3A3A"/>
             <stop offset=".5" stop-color="#1682FE"/>
         </linearGradient>
-        <linearGradient id="CNC__b" x1="20.35" x2="5.918" y1="22.537" y2="-33.904" gradientUnits="userSpaceOnUse">
+        <linearGradient id="tbCNC__b" x1="20.35" x2="5.918" y1="22.537" y2="-33.904" gradientUnits="userSpaceOnUse">
             <stop stop-color="#3A3A3A"/>
             <stop offset=".5" stop-color="#1682FE"/>
         </linearGradient>
-        <linearGradient id="CNC__c" x1="24.196" x2="10.188" y1="27.98" y2="-40.182" gradientUnits="userSpaceOnUse">
+        <linearGradient id="tbCNC__c" x1="24.196" x2="10.188" y1="27.98" y2="-40.182" gradientUnits="userSpaceOnUse">
             <stop stop-color="#3A3A3A"/>
             <stop offset=".5" stop-color="#1682FE"/>
         </linearGradient>
-        <linearGradient id="CNC__d" x1="25.486" x2="18.746" y1="31.212" y2="-22.442" gradientUnits="userSpaceOnUse">
+        <linearGradient id="tbCNC__d" x1="25.486" x2="18.746" y1="31.212" y2="-22.442" gradientUnits="userSpaceOnUse">
             <stop stop-color="#3A3A3A"/>
             <stop offset=".5" stop-color="#1682FE"/>
             <stop offset="1" stop-color="#2DBDE1"/>
         </linearGradient>
-        <linearGradient id="CNC__e" x1="26.232" x2="22.067" y1="27.942" y2="-25.207" gradientUnits="userSpaceOnUse">
+        <linearGradient id="tbCNC__e" x1="26.232" x2="22.067" y1="27.942" y2="-25.207" gradientUnits="userSpaceOnUse">
             <stop stop-color="#3A3A3A"/>
             <stop offset=".22" stop-color="#1682FE"/>
             <stop offset=".5" stop-color="#57F7AE"/>
         </linearGradient>
-        <linearGradient id="CNC__f" x1="28.926" x2="26.465" y1="28.53" y2="-15.603" gradientUnits="userSpaceOnUse">
+        <linearGradient id="tbCNC__f" x1="28.926" x2="26.465" y1="28.53" y2="-15.603" gradientUnits="userSpaceOnUse">
             <stop stop-color="#3A3A3A"/>
             <stop offset=".22" stop-color="#1682FE"/>
             <stop offset=".5" stop-color="#57F7AE"/>
             <stop offset="1" stop-color="#FED55A"/>
         </linearGradient>
-        <linearGradient id="CNC__g" x1="16.852" x2="16.159" y1="30.708" y2="-9.587" gradientUnits="userSpaceOnUse">
+        <linearGradient id="tbCNC__g" x1="16.852" x2="16.159" y1="30.708" y2="-9.587" gradientUnits="userSpaceOnUse">
             <stop offset=".22" stop-color="#1682FE"/>
             <stop offset=".5" stop-color="#57F7AE"/>
             <stop offset="1" stop-color="#FED55A"/>
         </linearGradient>
-        <linearGradient id="CNC__h" x1="19.091" x2="17.814" y1="33.298" y2="8.285" gradientUnits="userSpaceOnUse">
+        <linearGradient id="tbCNC__h" x1="19.091" x2="17.814" y1="33.298" y2="8.285" gradientUnits="userSpaceOnUse">
             <stop offset=".4" stop-color="#1682FE"/>
             <stop offset=".7" stop-color="#57F7AE"/>
             <stop offset="1" stop-color="#FED55A"/>
         </linearGradient>
-        <linearGradient id="CNC__i" x1="14.134" x2="13.617" y1="36.353" y2="13.012" gradientUnits="userSpaceOnUse">
+        <linearGradient id="tbCNC__i" x1="14.134" x2="13.617" y1="36.353" y2="13.012" gradientUnits="userSpaceOnUse">
             <stop offset=".4" stop-color="#1682FE"/>
             <stop offset=".7" stop-color="#57F7AE"/>
             <stop offset="1" stop-color="#FED55A"/>
         </linearGradient>
-        <linearGradient id="CNC__j" x1="6.175" x2="10.477" y1="29.409" y2="-9.208" gradientUnits="userSpaceOnUse">
+        <linearGradient id="tbCNC__j" x1="6.175" x2="10.477" y1="29.409" y2="-9.208" gradientUnits="userSpaceOnUse">
             <stop offset=".21" stop-color="#FCA75B"/>
             <stop offset=".52" stop-color="#FF5A5A"/>
         </linearGradient>
-        <linearGradient id="CNC__k" x1="4.875" x2="10.779" y1="21.969" y2="-1.155" gradientUnits="userSpaceOnUse">
+        <linearGradient id="tbCNC__k" x1="4.875" x2="10.779" y1="21.969" y2="-1.155" gradientUnits="userSpaceOnUse">
             <stop offset=".21" stop-color="#FCA75B"/>
             <stop offset=".52" stop-color="#FF5A5A"/>
         </linearGradient>

@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24" class="web3icons">
-    <g clip-path="url(#PRY__a)">
+    <g clip-path="url(#tgPRY__a)">
         <path fill="#fff" d="M24 0H0v24h24z"/>
         <path fill="#000" d="M4 17.111h16v.445H4zm0-.889h16v.445H4zm13.031-6.666a5 5 0 0 0-.244-.445h-.343v-.489a5 5 0 0 0-.444-.51v1.444z"/>
         <path fill="#000" d="M15.112 7.378c.155.107.302.214.444.33V10l1.676.004q.086.213.15.44h-2.27z"/>
@@ -12,7 +12,7 @@
         <path fill="#000" d="M7.556 8.622c.138-.177.284-.35.444-.51v1.444H6.97q.112-.228.244-.445h.342zM6.734 14a5 5 0 0 1-.147-.444h10.827a5 5 0 0 1-.147.444zm.422.89a4 4 0 0 1-.236-.445h10.16a5 5 0 0 1-.235.444zm.644.888a6 6 0 0 1-.355-.444h9.11a6 6 0 0 1-.355.444z"/>
     </g>
     <defs>
-        <clipPath id="PRY__a">
+        <clipPath id="tgPRY__a">
             <path fill="#fff" d="M0 0h24v24H0z"/>
         </clipPath>
     </defs>

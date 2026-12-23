@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24" class="web3icons">
-    <g clip-path="url(#RBX__a)">
+    <g clip-path="url(#tgRBX__a)">
         <path fill="#fff" d="M24 0H0v24h24z"/>
         <path fill="#00309D" d="M7.109 5.545 4 13.655l5.13 5.66 8.191-.385L20 10.734l-4.727-6.048z"/>
         <path fill="#062682" d="m7.314 5.806-2.976 7.78 4.92 5.436 7.862-.37 2.565-7.868L15.15 4.98z"/>
@@ -12,7 +12,7 @@
         <path fill="#E1FFFE" d="m13.075 11.132 2.24-6.377-.128-.046-2.93 8.338-8.152.563.01.137 8.16-.567 4.996 5.815.1-.087-4.991-5.81.64-1.829 6.962-.448-.01-.137-6.902.448z"/>
     </g>
     <defs>
-        <clipPath id="RBX__a">
+        <clipPath id="tgRBX__a">
             <path fill="#fff" d="M0 0h24v24H0z"/>
         </clipPath>
     </defs>

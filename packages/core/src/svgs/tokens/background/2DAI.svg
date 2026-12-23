@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24" class="web3icons">
-    <g clip-path="url(#2DAI__a)">
+    <g clip-path="url(#tg2DAI__a)">
         <path fill="#F15A38" d="M24 0H0v24h24z"/>
         <path fill="#fff" d="M18.884 9.953H20v5.582h-1.116zm-.744 2.977-2.791-4.464-2.79 4.465h1.294l1.496-2.393 1.496 2.393z"/>
         <path fill="#fff" d="m13.705 15.534.978-1.92h1.332l.979 1.92 1.518-2.976h-6.325z"/>
@@ -7,7 +7,7 @@
         <path fill="#fff" fill-rule="evenodd" d="M9.582 10.325H7.349v4.465h2.233a2.233 2.233 0 0 0 0-4.465m0 .372h-1.86v3.72h1.86a1.861 1.861 0 0 0 0-3.72" clip-rule="evenodd"/>
     </g>
     <defs>
-        <clipPath id="2DAI__a">
+        <clipPath id="tg2DAI__a">
             <path fill="#fff" d="M0 0h24v24H0z"/>
         </clipPath>
     </defs>

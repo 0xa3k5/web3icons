@@ -5,9 +5,9 @@
     <path fill="#2BBDF7" d="M19.875 4.322 17.625 3v5.906l2.25 1.125zm-11.25-.27L6.375 3v15.547l2.25 1.052z"/>
     <path fill="#2B6DEF" d="m6.375 18.187-2.25 1.407L6.369 21l2.256-1.406zm11.25-9.562-2.25 1.406 2.25 1.406 2.25-1.406z"/>
     <path fill="#2891F9" d="M6.375 9.446 17.625 3v2.773L6.375 12z"/>
-    <path fill="url(#KOM__a)" d="m6.375 11.999 13.5 7.594v-6.469l-2.25-1.125v3.937l-9.017-5.191z"/>
+    <path fill="url(#tbKOM__a)" d="m6.375 11.999 13.5 7.594v-6.469l-2.25-1.125v3.937l-9.017-5.191z"/>
     <defs>
-        <linearGradient id="KOM__a" x1="7.775" x2="20.049" y1="13.585" y2="13.585" gradientUnits="userSpaceOnUse">
+        <linearGradient id="tbKOM__a" x1="7.775" x2="20.049" y1="13.585" y2="13.585" gradientUnits="userSpaceOnUse">
             <stop offset=".35" stop-color="#2B6DEF"/>
             <stop offset=".76" stop-color="#2BBCF7"/>
         </linearGradient>

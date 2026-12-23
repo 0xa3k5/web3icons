@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24" class="web3icons">
-    <g clip-path="url(#MEME__a)">
+    <g clip-path="url(#tgMEME__a)">
         <path fill="#090909" d="M24 0H0v24h24z"/>
         <path fill="#451834" d="M8.923 4h-1.23v1.23h1.23zm1.231 0h-1.23v1.23h1.23zm1.231 0h-1.231v1.23h1.23zm1.231 0h-1.231v1.23h1.23zm1.23 0h-1.23v1.23h1.23zm1.231 0h-1.23v1.23h1.23z"/>
         <path fill="#451834" d="M16.307 4h-1.23v1.23h1.23zM7.692 5.231h-1.23v1.23h1.23z"/>
@@ -88,7 +88,7 @@
         <path fill="#451834" d="M16.307 18.769h-1.23v1.23h1.23z"/>
     </g>
     <defs>
-        <clipPath id="MEME__a">
+        <clipPath id="tgMEME__a">
             <path fill="#fff" d="M0 0h24v24H0z"/>
         </clipPath>
     </defs>

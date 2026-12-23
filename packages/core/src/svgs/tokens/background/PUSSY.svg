@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24" class="web3icons">
-    <g clip-path="url(#PUSSY__a)">
+    <g clip-path="url(#tgPUSSY__a)">
         <path fill="#fff" d="M24 0H0v24h24z"/>
-        <path fill="url(#PUSSY__b)" fill-rule="evenodd" d="M12 19.53a7.53 7.53 0 1 0 0-15.06 7.53 7.53 0 0 0 0 15.058m0 .47a8 8 0 1 0 0-16 8 8 0 0 0 0 16" clip-rule="evenodd"/>
-        <path fill="url(#PUSSY__c)" fill-rule="evenodd" d="M12 18.352a6.353 6.353 0 1 0 0-12.706 6.353 6.353 0 0 0 0 12.706m0 .236A6.588 6.588 0 1 0 12 5.41a6.588 6.588 0 0 0 0 13.177" clip-rule="evenodd"/>
-        <path fill="url(#PUSSY__d)" fill-rule="evenodd" d="M12 17.882a5.882 5.882 0 1 0 0-11.765 5.882 5.882 0 0 0 0 11.765m0 .235a6.119 6.119 0 1 0-.001-12.237 6.119 6.119 0 0 0 0 12.237" clip-rule="evenodd"/>
+        <path fill="url(#tgPUSSY__b)" fill-rule="evenodd" d="M12 19.53a7.53 7.53 0 1 0 0-15.06 7.53 7.53 0 0 0 0 15.058m0 .47a8 8 0 1 0 0-16 8 8 0 0 0 0 16" clip-rule="evenodd"/>
+        <path fill="url(#tgPUSSY__c)" fill-rule="evenodd" d="M12 18.352a6.353 6.353 0 1 0 0-12.706 6.353 6.353 0 0 0 0 12.706m0 .236A6.588 6.588 0 1 0 12 5.41a6.588 6.588 0 0 0 0 13.177" clip-rule="evenodd"/>
+        <path fill="url(#tgPUSSY__d)" fill-rule="evenodd" d="M12 17.882a5.882 5.882 0 1 0 0-11.765 5.882 5.882 0 0 0 0 11.765m0 .235a6.119 6.119 0 1 0-.001-12.237 6.119 6.119 0 0 0 0 12.237" clip-rule="evenodd"/>
         <path fill="#EF9819" d="M8.038 7.812v.014l-.066.07h-.01v-.004h-.004v-.005h-.005v-.005h-.005l-.019-.01-.47-.324h-.005c0 .174.019.33.061.485a1 1 0 0 0 .076.179.4.4 0 0 0-.071.065l-.005.005h-.004v-.005H7.5a1.7 1.7 0 0 1-.15-.494 5 5 0 0 1-.052-.49c.235.18.485.354.739.519"/>
         <path fill="#FFC47A" d="M7.93 7.873c.098.07.202.14.31.202.367.202.744.395 1.115.588.066.038.127.08.189.141a.1.1 0 0 0-.033.024H9.5v.01l-.004.004h-.01v.01l-.005.004-.023.024h-.01v.014h-.014v.014l-.037.033h-.005l-.005.004v.01l-.037.038h-.01v.004l-.004.005-.033.038h-.01l-.005.004c0 .005 0 .01-.009.014v.005a.5.5 0 0 0-.108-.099l-.108-.075a1 1 0 0 1-.18-.188 4 4 0 0 0-.357-.24l-.113-.066c-.179-.108-.348-.212-.532-.306a1 1 0 0 0-.14-.061.3.3 0 0 0-.08-.019l.084.118c.01.094.047.16.113.211l.165.118q.222.154.456.292a.47.47 0 0 1 .155.268l.014.104v.089a.26.26 0 0 1-.084.132c-.061.047-.047.188-.038.268.01.047.047.085.085.113 0 .01 0 .014-.01.014l-.004.005-.005.01h-.01v.013l-.023.02h-.005l-.004.009c0 .004 0 .009-.01.004l-.004.005c0 .01 0 .014-.01.01l-.005.004-.004.01h-.014a.8.8 0 0 1-.255-.542l-.004-.094a.8.8 0 0 0-.137-.362 2.6 2.6 0 0 1-.517-.612.8.8 0 0 1-.076-.188 1.8 1.8 0 0 1-.06-.48l.47.33z"/>
         <path fill="#E9852D" d="M8.038 7.812c.132.084.273.169.414.24q.458.229.908.47.198.113.34.254h-.015v.005a.3.3 0 0 0-.075.08L9.544 8.8a1 1 0 0 0-.188-.137c-.372-.193-.749-.386-1.116-.588a4 4 0 0 1-.31-.202s.01 0 .014.01h.01q0 .006 0 0v.004h.004l.005.01h.009l.066-.071z"/>
@@ -84,22 +84,22 @@
         <path fill="#CB2EA2" d="m11.943 16.362.127.01c.09.01.18.028.255.08l.084.047a.45.45 0 0 0 .282.033q.15-.014.297-.033l-.085.084H12.9v.01a.03.03 0 0 0-.02.014h-.004v.014q-.328.048-.659.08c.024-.019.118-.127.057-.155l-.07-.024a2 2 0 0 0-.594-.066h-.005v-.004c.005 0 .01 0 .01-.01v-.005h.005l.009-.004c0-.01 0-.014.01-.019h.009v-.005l.004-.01h.01c0-.009 0-.013.01-.013h.004v-.005l-.01-.01q.142-.014.283-.009z"/>
     </g>
     <defs>
-        <linearGradient id="PUSSY__b" x1="12" x2="12" y1="4" y2="20" gradientUnits="userSpaceOnUse">
+        <linearGradient id="tgPUSSY__b" x1="12" x2="12" y1="4" y2="20" gradientUnits="userSpaceOnUse">
             <stop stop-color="#12030F"/>
             <stop offset=".15" stop-color="#9486D7"/>
             <stop offset=".49" stop-color="#080106"/>
             <stop offset=".76" stop-color="#6FAEE2"/>
             <stop offset="1" stop-color="#000508"/>
         </linearGradient>
-        <linearGradient id="PUSSY__c" x1="12" x2="12" y1="3.999" y2="19.999" gradientUnits="userSpaceOnUse">
+        <linearGradient id="tgPUSSY__c" x1="12" x2="12" y1="3.999" y2="19.999" gradientUnits="userSpaceOnUse">
             <stop stop-color="#864985"/>
             <stop offset="1" stop-color="#202847"/>
         </linearGradient>
-        <linearGradient id="PUSSY__d" x1="11.999" x2="11.999" y1="3.999" y2="20" gradientUnits="userSpaceOnUse">
+        <linearGradient id="tgPUSSY__d" x1="11.999" x2="11.999" y1="3.999" y2="20" gradientUnits="userSpaceOnUse">
             <stop stop-color="#73105F"/>
             <stop offset="1" stop-color="#B8A3D4"/>
         </linearGradient>
-        <clipPath id="PUSSY__a">
+        <clipPath id="tgPUSSY__a">
             <path fill="#fff" d="M0 0h24v24H0z"/>
         </clipPath>
     </defs>

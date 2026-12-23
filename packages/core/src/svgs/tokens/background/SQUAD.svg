@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24" class="web3icons">
-    <g clip-path="url(#SQUAD__a)">
+    <g clip-path="url(#tgSQUAD__a)">
         <path fill="#fff" d="M24 0H0v24h24z"/>
         <path fill="#F9D993" d="M5.144 15.805V7.919l.457.242v7.36z"/>
         <path fill="#000" d="M19.314 16.37 12.046 20l-6.967-3.456-.393-.613V7.328L7.822 4h8.338l3.154 3.328z"/>
@@ -8,7 +8,7 @@
         <path fill="#F5BC42" d="m6.551 8.672-1.371-.75.1.567 1.157.713.535-.224-.42-.229z"/>
         <path fill="#E17402" d="M6.515 9.165v5.555l.457-.16V8.969z"/>
         <path fill="#F9C352" d="m11.086 16.662-4.114-2.117-.503.187 4.206 2.126z"/>
-        <path fill="url(#SQUAD__b)" d="m5.962 15.382.535-.68 4.196 2.162-4.082-1.952z"/>
+        <path fill="url(#tgSQUAD__b)" d="m5.962 15.382.535-.68 4.196 2.162-4.082-1.952z"/>
         <path fill="#EE7B02" d="m10.629 18.088-5.102-2.57-.352.275 5.91 2.912v-2.048l-.457.228z"/>
         <path fill="#F9EDE3" d="m13.372 16.923-.457-.22 4.297-2.08.361.302z"/>
         <path fill="#FDD16C" d="M17.03 14.634V9.075h.456l-.059 5.875-.398-.32z"/>
@@ -31,11 +31,11 @@
         <path fill="#670000" d="m6.972 7.848-1.371-.74v.64l1.371.767zm10.057 0 1.372-.74v.64l-1.372.767zm-5.486 10.78v-1.83h.915v1.83z"/>
     </g>
     <defs>
-        <linearGradient id="SQUAD__b" x1="5.662" x2="12.928" y1="5.894" y2="9.002" gradientUnits="userSpaceOnUse">
+        <linearGradient id="tgSQUAD__b" x1="5.662" x2="12.928" y1="5.894" y2="9.002" gradientUnits="userSpaceOnUse">
             <stop stop-color="#FCEABF"/>
             <stop offset="1" stop-color="#FCEABF" stop-opacity="0"/>
         </linearGradient>
-        <clipPath id="SQUAD__a">
+        <clipPath id="tgSQUAD__a">
             <path fill="#fff" d="M0 0h24v24H0z"/>
         </clipPath>
     </defs>

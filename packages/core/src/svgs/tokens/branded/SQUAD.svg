@@ -6,7 +6,7 @@
     <path fill="#F5BC42" d="m5.87 8.256-1.543-.844.113.638 1.301.802.602-.252-.473-.257z"/>
     <path fill="#E17402" d="M5.83 8.811v6.249l.513-.18V8.59z"/>
     <path fill="#F9C352" d="m10.972 17.245-4.629-2.382-.566.211 4.732 2.392z"/>
-    <path fill="url(#SQUAD__a)" d="m5.208 15.805.601-.766 4.721 2.433-4.592-2.196z"/>
+    <path fill="url(#tbSQUAD__a)" d="m5.208 15.805.601-.766 4.721 2.433-4.592-2.196z"/>
     <path fill="#EE7B02" d="m10.457 18.848-5.74-2.89-.395.309 6.65 3.276v-2.305l-.515.258z"/>
     <path fill="#F9EDE3" d="m13.544 17.538-.514-.247 4.834-2.34.406.34z"/>
     <path fill="#FDD16C" d="M17.658 14.964V8.71h.515l-.067 6.609-.448-.36z"/>
@@ -28,7 +28,7 @@
     <path fill="#fff" d="m7.886 6.6 1.028.798v1.687l4.115 3.497v.704h-2.572v-1.013L8.565 10.86l-.335 3.975h6.856V12.34l-4.114-3.25v-.957h3.6V6.601zm7.2 0v2.094l1.028.992V6.601z"/>
     <path fill="#670000" d="M6.344 7.33 4.8 6.495v.72l1.543.864zm11.314 0 1.543-.834v.72l-1.543.864zm-6.172 12.126V17.4h1.03v2.057z"/>
     <defs>
-        <linearGradient id="SQUAD__a" x1="4.87" x2="13.045" y1="5.131" y2="8.627" gradientUnits="userSpaceOnUse">
+        <linearGradient id="tbSQUAD__a" x1="4.87" x2="13.045" y1="5.131" y2="8.627" gradientUnits="userSpaceOnUse">
             <stop stop-color="#FCEABF"/>
             <stop offset="1" stop-color="#FCEABF" stop-opacity="0"/>
         </linearGradient>

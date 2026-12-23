@@ -35,7 +35,7 @@ A failing check exits with code 1. It prints the first 20 differences and writes
 - Builds run in a temporary copy, because the caches in a checkout don't notice changes to the build scripts.
 - `render` draws the strings from `core` at 24, 48, 256 and 1024 px, and the React components at 24 and 256 px. It also compares the attributes of the `svg` element. It sets `color`, so a `mono` icon that lost `currentColor` fails.
 - `render` follows every way to import an icon: the package root, the `svgs` object, the grouped exports, the direct paths and `dynamicIconImports`. It draws identical markup once and reports a difference under every name it has.
-- `ids` counts the ids each pair of icons has in common. Renaming ids is fine, sharing more of them is not.
+- `ids` fails when two different drawings share an id, even if it names the same content in both: if the first icon on a page is hidden, some browsers draw the second one without its gradient. This rule looks at the candidate alone, because `main` fails it. Icons that use one SVG file, such as a testnet and its mainnet, may share ids, but no pair may share more than on `main`.
 - `api` ignores source maps in `core`, although the `./svgs/*` exports make them importable. New entry points are listed and don't fail.
 - `api` compares the metadata values of every `common` entry point, and the `package.json` fields a bundler or package manager reads.
 - `api` accepts a type that is written differently, as long as the old and the new type can be assigned to each other.

@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24" class="web3icons">
-    <g clip-path="url(#IBIT__a)">
+    <g clip-path="url(#tgIBIT__a)">
         <path fill="#4A9EDC" d="M24 0H0v24h24z"/>
         <path fill="#fff" d="M7.2 8.343a1.371 1.371 0 1 0 0-2.742 1.371 1.371 0 0 0 0 2.742"/>
         <path fill="#fff" d="M7.2 7.67a.7.7 0 1 0 0-1.4.7.7 0 0 0 0 1.4m11.427 6.158a.914.914 0 1 0 0-1.828.914.914 0 0 0 0 1.828"/>
@@ -10,7 +10,7 @@
         <path fill="#fff" d="M15.793 15.587c.65-.243 1.824-.604 2.555-.549.896.064 1.234.79 1.18 1.723 1.124-1.129.05-2.34-1.225-2.454-1.052-.092-2.423.548-2.972.873l.458.406z"/>
     </g>
     <defs>
-        <clipPath id="IBIT__a">
+        <clipPath id="tgIBIT__a">
             <path fill="#fff" d="M0 0h24v24H0z"/>
         </clipPath>
     </defs>

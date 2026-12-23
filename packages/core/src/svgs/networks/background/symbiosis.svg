@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24" class="web3icons">
-    <g clip-path="url(#symbiosis__a)">
+    <g clip-path="url(#ngsymbiosis__a)">
         <path fill="#75FB6E" d="M24 0H0v24h24z"/>
         <path fill="#000" d="M9.91 5.122v-.028l.129-.115h1.987V4H10.04l-.297.291v.406l-.14.115h-.021c.116.098.217.208.329.31"/>
         <path fill="#000" d="M9.635 4.8h-.393l-.268.291v.39l.268.292h.393l.281-.291v-.39zm1.302 5.765h-.393l-.268.292v1.018l.268.291h.393l.281-.29v-1.019zm-1.312 1.623h-.392l-.268.29v.391l.268.292h.392l.282-.292v-.39zm5.127 0h-.393l-.266.29v.391l.266.292h.393l.283-.292v-.39z"/>
@@ -16,7 +16,7 @@
         <path fill="#000" d="m15.896 18.91.122.121h1.96l.116-.12v-.406l.276-.286h.393l.268.286v.406l-.268.275h-.393l-.125.131v.407l-.267.276h-1.96l-.276-.276v-.407l-.127-.13h-.004z"/>
     </g>
     <defs>
-        <clipPath id="symbiosis__a">
+        <clipPath id="ngsymbiosis__a">
             <path fill="#fff" d="M0 0h24v24H0z"/>
         </clipPath>
     </defs>

@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24" class="web3icons">
-    <g clip-path="url(#MIM__a)">
+    <g clip-path="url(#tgMIM__a)">
         <path fill="#fff" d="M24 0H0v24h24z"/>
         <path fill="#5552FD" d="M9.647 4.234h4.706v1.412H9.647z"/>
         <path fill="#9695F8" d="M9.647 16.942h4.706v1.412H9.647z"/>
@@ -24,7 +24,7 @@
         <path fill="#5552FD" d="M11.059 11.295h1.882v1.412h-1.882z"/>
     </g>
     <defs>
-        <clipPath id="MIM__a">
+        <clipPath id="tgMIM__a">
             <path fill="#fff" d="M0 0h24v24H0z"/>
         </clipPath>
     </defs>

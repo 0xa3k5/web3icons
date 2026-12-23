@@ -8,10 +8,10 @@
     <path fill="#FFD643" d="M10.5 10.501h.5v-.5h-.5zm2.5-.5v.5h.5v-.5zm2.525-2.21-.795.79v.92h.475v.5h.32l.66-.765v-1.45h-.66zm-6.86.03.835.795v.885H9v.5h-.34L8 9.271v-1.45z"/>
     <path fill="#A31B3F" d="M10.6 11H10v1h.5v.5h.5v-1.04zm2.8 0h.6v1h-.5v.5H13v-1.04z"/>
     <path fill="#FF9B37" fill-rule="evenodd" d="M19.5 12a7.5 7.5 0 1 1-15 0 7.5 7.5 0 0 1 15 0m-.5 0a7 7 0 1 1-14.001 0 7 7 0 0 1 14 0" clip-rule="evenodd"/>
-    <path fill="url(#TAMA__a)" fill-rule="evenodd" d="M12 20.75a8.75 8.75 0 1 0 0-17.498 8.75 8.75 0 0 0 0 17.498M20.75 12a8.75 8.75 0 1 1-17.499 0 8.75 8.75 0 0 1 17.499 0m.25 0a8.998 8.998 0 0 1-12.444 8.315A9 9 0 1 1 21 12m-.5 0a8.5 8.5 0 1 1-17 0 8.5 8.5 0 0 1 17 0" clip-rule="evenodd"/>
+    <path fill="url(#tbTAMA__a)" fill-rule="evenodd" d="M12 20.75a8.75 8.75 0 1 0 0-17.498 8.75 8.75 0 0 0 0 17.498M20.75 12a8.75 8.75 0 1 1-17.499 0 8.75 8.75 0 0 1 17.499 0m.25 0a8.998 8.998 0 0 1-12.444 8.315A9 9 0 1 1 21 12m-.5 0a8.5 8.5 0 1 1-17 0 8.5 8.5 0 0 1 17 0" clip-rule="evenodd"/>
     <path fill="#A31B3F" d="M11 12.74v.52l.3.24h1.4l.3-.24v-.52l-.3-.24h-1.4z"/>
     <defs>
-        <linearGradient id="TAMA__a" x1="3.74" x2="20.075" y1="15.445" y2="17.255" gradientUnits="userSpaceOnUse">
+        <linearGradient id="tbTAMA__a" x1="3.74" x2="20.075" y1="15.445" y2="17.255" gradientUnits="userSpaceOnUse">
             <stop offset=".47" stop-color="#FFFF74"/>
             <stop offset=".48" stop-color="#A31B3F"/>
         </linearGradient>

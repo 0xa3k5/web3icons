@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24" class="web3icons">
-    <g clip-path="url(#HAIR__a)">
+    <g clip-path="url(#tgHAIR__a)">
         <path fill="#000" d="M24 0H0v24h24z"/>
         <path fill="#fff" fill-rule="evenodd" d="M12 19.53a7.53 7.53 0 1 0 0-15.06 7.53 7.53 0 0 0 0 15.06m0 .47a8 8 0 1 0 0-16 8 8 0 0 0 0 16" clip-rule="evenodd"/>
         <path fill="#fff" d="M11.53 8.705H9.647l.471.47v5.177l-.47.47h1.882l-.47-.47V9.175z"/>
@@ -7,7 +7,7 @@
         <path fill="#fff" d="M14.353 8.705h-1.882l.47.47v5.177l-.47.47h1.882l-.47-.47V9.175z"/>
     </g>
     <defs>
-        <clipPath id="HAIR__a">
+        <clipPath id="tgHAIR__a">
             <path fill="#fff" d="M0 0h24v24H0z"/>
         </clipPath>
     </defs>

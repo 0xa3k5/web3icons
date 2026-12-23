@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24" class="web3icons">
-    <g clip-path="url(#XMON__a)">
+    <g clip-path="url(#tgXMON__a)">
         <path fill="#fff" d="M24 0H0v24h24z"/>
         <path fill="#62BAA5" d="M8.75 16v.5h.5v2H10v.5h1v-.5h.5v-.845h-1V16.5h.57l.05-1.5H9.25v1z"/>
         <path fill="#62BAA5" d="M8 14h1.5v1.5H8v1H6.315V16H5v-1.5h1.5v.75H8zm-2 4h1.5v-1h1.25v1.75H7.5v.75H6z"/>
@@ -12,7 +12,7 @@
         <path fill="#17614F" d="M19 13.5h-1.5v.5H19zm0 2.5h.5v-2H19zm-.5.5h.5V16h-.5zm0 0h-.75V18H16.5v.5H18v-.25h.5v1.25h.5v-2h-.5zm-1-2V14H17v.5zm0 0v.75h1v-.75zm-2.25-.5H16v.5h.5v.75h.985V16h-1v-.75H16v-.5h-.75zm-.5.75H13.5v1.75H13v.5h.5v-.5h.485v.5H13.5v.5H13V17h-.75v.75H13V18h1v-1h.735v-1H14v-.75h.75z"/>
         <path fill="#36937D" fill-rule="evenodd" d="M14.75 14.5h.75v.75h.5V16h.5v.5h1V16h1v.5h-.75v.5H16.5v.5h1.25v.75H16.5v-.75H16V17h-.75v-.5H16V16h-.75v-.75h-.5zm1.735 2v.5H16v-.5zm-.75 2.25h.765v.75h.985v.5h-1v-.5h-.75zm2.765-.25H18v.5h.5z" clip-rule="evenodd"/>
         <path fill="#93E6D2" d="M17.501 14h1.5v.5h-1.5zm.5 4h.5v.5h-.5zm-3.265-1h-.75v1h.75zm-3-.5h.5v1.25h-.5z"/>
-        <path fill="url(#XMON__b)" d="M8 12.5h-.5V9H8V8h.5v-.5h.75v-1H10v-.75h.5V5h.5v-.5h.75V4h.5v.5H13V5h.5v.75h.5v.75h.75v1h.75V8h.5v1h.5v3.5H16v.5h-.5v.5h-.75v1H14v1h-4v-1h-.75v-1H8.5V13H8z"/>
+        <path fill="url(#tgXMON__b)" d="M8 12.5h-.5V9H8V8h.5v-.5h.75v-1H10v-.75h.5V5h.5v-.5h.75V4h.5v.5H13V5h.5v.75h.5v.75h.75v1h.75V8h.5v1h.5v3.5H16v.5h-.5v.5h-.75v1H14v1h-4v-1h-.75v-1H8.5V13H8z"/>
         <path fill="#93E6D2" d="M11 5v1h2V5h-.75v-.5h-.5V5z"/>
         <path fill="#62BAA5" d="M8 8.5V12h.5v.75h.75v.75H11v.5h2v-.5h1.75v-.75h.75V12h.5V8.5h-.5V8h-.73v-.5H14V6.2h-.5v-.7h-1V5h-1v.5h-1v.7H10v1.3h-.775V8H8.5v.5z"/>
         <path fill="#93E6D2" d="M9.34 8.75v.725l1.15 1.785h1.2V10H11v-.69h-.5v-.56z"/>
@@ -26,11 +26,11 @@
         <path fill="#93E6D2" d="M10 13.5h.5v.5H10zm3.5 0h.5v.5h-.5zm-.5.5h-.5v.5h.5zm-2 0h.5v.5H11z"/>
     </g>
     <defs>
-        <linearGradient id="XMON__b" x1="12" x2="12" y1="4" y2="20" gradientUnits="userSpaceOnUse">
+        <linearGradient id="tgXMON__b" x1="12" x2="12" y1="4" y2="20" gradientUnits="userSpaceOnUse">
             <stop offset=".73" stop-color="#17614F"/>
             <stop offset=".77" stop-color="#36937D"/>
         </linearGradient>
-        <clipPath id="XMON__a">
+        <clipPath id="tgXMON__a">
             <path fill="#fff" d="M0 0h24v24H0z"/>
         </clipPath>
     </defs>

@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24" class="web3icons">
-    <g clip-path="url(#canton__a)">
+    <g clip-path="url(#ngcanton__a)">
         <path fill="#1B1B1B" d="M24 0H0v24h24z"/>
         <path fill="#030206" d="m16.91 5.79-2.059 2.06 2.06 2.058 2.058-2.059z"/>
         <path fill="#F3FF97" d="m16.89 5.842 2.007 2.007-2.007 2.008-2.007-2.008zm0-.103-2.11 2.11 2.11 2.11L19 7.85z"/>
@@ -207,7 +207,7 @@
         <path fill="#F3FF97" d="m16.89 14.141 2.007 2.007-2.007 2.008-2.007-2.008zm0-.1-2.11 2.11 2.11 2.11L19 16.15z"/>
     </g>
     <defs>
-        <clipPath id="canton__a">
+        <clipPath id="ngcanton__a">
             <path fill="#fff" d="M0 0h24v24H0z"/>
         </clipPath>
     </defs>

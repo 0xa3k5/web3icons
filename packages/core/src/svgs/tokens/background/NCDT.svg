@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24" class="web3icons">
-    <g clip-path="url(#NCDT__a)">
+    <g clip-path="url(#tgNCDT__a)">
         <path fill="#0C7BFE" d="M24 0H0v24h24z"/>
         <path fill="#fff" d="M4.34 11.835h.34v.34h-.34zm-.34-.34h.34v.34H4zm.34-.341h.34v.34h-.34zm.34.34h.341v.34h-.34zm0-.68h.341v.34h-.34zm.341-.341h.34v.34h-.34zm.681 0h.34v.34h-.34zm.34-.34h.341v.34h-.34zm.341-.341h.34v.34h-.34zm11.187 3.745a.73.73 0 0 1-.732-.729v-.803h.34v.834a.39.39 0 0 0 .78 0v-.834h.34v.803a.73.73 0 0 1-.728.729"/>
         <path fill="#fff" fill-rule="evenodd" d="M15.983 13.536a.77.77 0 0 0 .713-1.061.77.77 0 0 0-.716-.471.77.77 0 0 0-.713 1.06.77.77 0 0 0 .713.472zm0-.344a.424.424 0 1 0-.004-.848.424.424 0 0 0-.428.423c0 .234.194.428.432.428z" clip-rule="evenodd"/>
@@ -8,7 +8,7 @@
         <path fill="#fff" d="M5.362 12.173v.34H4.68v-.34zm9.389-.68h.34v2.042h-.34zm5.25 0h-.341v.51h-.436a.77.77 0 0 0-.713 1.06.77.77 0 0 0 .713.472.77.77 0 0 0 .773-.715H20zm-.341 1.293a.44.44 0 0 1-.878-.003c0-.239.2-.433.442-.433h.436z"/>
     </g>
     <defs>
-        <clipPath id="NCDT__a">
+        <clipPath id="tgNCDT__a">
             <path fill="#fff" d="M0 0h24v24H0z"/>
         </clipPath>
     </defs>

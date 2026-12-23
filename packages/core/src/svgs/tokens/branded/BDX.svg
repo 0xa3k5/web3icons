@@ -1,33 +1,33 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24" class="web3icons">
     <path fill="#35AF3B" fill-rule="evenodd" d="M12 20.5a8.5 8.5 0 1 0 0-17 8.5 8.5 0 0 0 0 17m0 .5a8.997 8.997 0 0 0 9-9 9 9 0 0 0-9-9 9 9 0 0 0 0 18" clip-rule="evenodd"/>
-    <path fill="url(#BDX__a)" fill-rule="evenodd" d="M17 5.75v8.75a1 1 0 0 1-1 1h-5.5a1 1 0 0 1-1-1V9c0-.55.45-1 1-1h5.19zm-5.5 4.75a.5.5 0 0 1 .5-.5h2.5a.5.5 0 0 1 .5.5V13a.5.5 0 0 1-.5.5H12a.5.5 0 0 1-.5-.5z" clip-rule="evenodd"/>
-    <path fill="url(#BDX__b)" d="M15 13a.5.5 0 0 1-.5.5h-3.53c-.47 0-1.04-.034-1.47-.75v1.75c0 .55.45 1 1 1H14c.62 0 1-.5 1-1z"/>
-    <path fill="url(#BDX__c)" d="M13 8h-2.5a1 1 0 0 0-1 1v3.75c.43.714 1 .75 1.47.75H12a.5.5 0 0 1-.5-.5v-2.5a.5.5 0 0 1 .5-.5h1z"/>
-    <path fill="url(#BDX__d)" fill-rule="evenodd" d="M6.5 8.25V17c0 .55.45 1 1 1H13a1 1 0 0 0 1-1v-5.5a1 1 0 0 0-1-1H7.81zM12 13a.5.5 0 0 0-.5-.5H9a.5.5 0 0 0-.5.5v2.5a.5.5 0 0 0 .5.5h2.5a.5.5 0 0 0 .5-.5z" clip-rule="evenodd"/>
-    <path fill="url(#BDX__e)" d="M6.5 15.25V17c0 .55.45 1 1 1H11c.6 0 1-.25 1-1v-1.5a.5.5 0 0 1-.5.5H7.75c-.5 0-.955-.16-1.25-.75"/>
-    <path fill="url(#BDX__f)" d="M10.5 10.5H7.81L6.5 8.25v7c.295.59.75.75 1.25.75H9a.5.5 0 0 1-.5-.5V13a.5.5 0 0 1 .5-.5h1.5z"/>
+    <path fill="url(#tbBDX__a)" fill-rule="evenodd" d="M17 5.75v8.75a1 1 0 0 1-1 1h-5.5a1 1 0 0 1-1-1V9c0-.55.45-1 1-1h5.19zm-5.5 4.75a.5.5 0 0 1 .5-.5h2.5a.5.5 0 0 1 .5.5V13a.5.5 0 0 1-.5.5H12a.5.5 0 0 1-.5-.5z" clip-rule="evenodd"/>
+    <path fill="url(#tbBDX__b)" d="M15 13a.5.5 0 0 1-.5.5h-3.53c-.47 0-1.04-.034-1.47-.75v1.75c0 .55.45 1 1 1H14c.62 0 1-.5 1-1z"/>
+    <path fill="url(#tbBDX__c)" d="M13 8h-2.5a1 1 0 0 0-1 1v3.75c.43.714 1 .75 1.47.75H12a.5.5 0 0 1-.5-.5v-2.5a.5.5 0 0 1 .5-.5h1z"/>
+    <path fill="url(#tbBDX__d)" fill-rule="evenodd" d="M6.5 8.25V17c0 .55.45 1 1 1H13a1 1 0 0 0 1-1v-5.5a1 1 0 0 0-1-1H7.81zM12 13a.5.5 0 0 0-.5-.5H9a.5.5 0 0 0-.5.5v2.5a.5.5 0 0 0 .5.5h2.5a.5.5 0 0 0 .5-.5z" clip-rule="evenodd"/>
+    <path fill="url(#tbBDX__e)" d="M6.5 15.25V17c0 .55.45 1 1 1H11c.6 0 1-.25 1-1v-1.5a.5.5 0 0 1-.5.5H7.75c-.5 0-.955-.16-1.25-.75"/>
+    <path fill="url(#tbBDX__f)" d="M10.5 10.5H7.81L6.5 8.25v7c.295.59.75.75 1.25.75H9a.5.5 0 0 1-.5-.5V13a.5.5 0 0 1 .5-.5h1.5z"/>
     <defs>
-        <linearGradient id="BDX__a" x1="18" x2="18" y1="4.384" y2="18.692" gradientUnits="userSpaceOnUse">
+        <linearGradient id="tbBDX__a" x1="18" x2="18" y1="4.384" y2="18.692" gradientUnits="userSpaceOnUse">
             <stop stop-color="#72A8CF"/>
             <stop offset="1" stop-color="#1071AB"/>
         </linearGradient>
-        <linearGradient id="BDX__b" x1="21" x2="5.454" y1="14.455" y2="14.455" gradientUnits="userSpaceOnUse">
+        <linearGradient id="tbBDX__b" x1="21" x2="5.454" y1="14.455" y2="14.455" gradientUnits="userSpaceOnUse">
             <stop stop-color="#0F6192"/>
             <stop offset="1" stop-color="#1473AD"/>
         </linearGradient>
-        <linearGradient id="BDX__c" x1="8.142" x2="7.621" y1=".545" y2="21.019" gradientUnits="userSpaceOnUse">
+        <linearGradient id="tbBDX__c" x1="8.142" x2="7.621" y1=".545" y2="21.019" gradientUnits="userSpaceOnUse">
             <stop stop-color="#72A8CF"/>
             <stop offset="1" stop-color="#116394"/>
         </linearGradient>
-        <linearGradient id="BDX__d" x1="12" x2="12" y1="3.001" y2="21" gradientUnits="userSpaceOnUse">
+        <linearGradient id="tbBDX__d" x1="12" x2="12" y1="3.001" y2="21" gradientUnits="userSpaceOnUse">
             <stop stop-color="#36DD21"/>
             <stop offset="1" stop-color="#34B238"/>
         </linearGradient>
-        <linearGradient id="BDX__e" x1="21" x2="3" y1="12.818" y2="12.818" gradientUnits="userSpaceOnUse">
+        <linearGradient id="tbBDX__e" x1="21" x2="3" y1="12.818" y2="12.818" gradientUnits="userSpaceOnUse">
             <stop stop-color="#34A93A"/>
             <stop offset="1" stop-color="#34B537"/>
         </linearGradient>
-        <linearGradient id="BDX__f" x1="7" x2="7" y1="9.751" y2="16.001" gradientUnits="userSpaceOnUse">
+        <linearGradient id="tbBDX__f" x1="7" x2="7" y1="9.751" y2="16.001" gradientUnits="userSpaceOnUse">
             <stop stop-color="#35E11D"/>
             <stop offset="1" stop-color="#31A137"/>
         </linearGradient>

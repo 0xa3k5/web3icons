@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24" class="web3icons">
-    <g clip-path="url(#POWR__a)">
+    <g clip-path="url(#tgPOWR__a)">
         <path fill="#45DAE2" d="M24 0H0v24h24z"/>
         <path fill="#fff" d="M11.958 4 14.6 6.644l-2.643 2.648-2.65-2.642z" opacity=".9"/>
         <path fill="#fff" d="m7.971 5.106 3.633.891-.892 3.638-3.632-.89.891-3.645z" opacity=".85"/>
@@ -15,7 +15,7 @@
         <path fill="#fff" d="m5.042 7.95 3.62-.897.903 3.632-3.633.903-.903-3.632z" opacity=".75"/>
     </g>
     <defs>
-        <clipPath id="POWR__a">
+        <clipPath id="tgPOWR__a">
             <path fill="#fff" d="M0 0h24v24H0z"/>
         </clipPath>
     </defs>

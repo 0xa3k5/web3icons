@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24" class="web3icons">
-    <g clip-path="url(#POLYDOGE__a)">
+    <g clip-path="url(#tgPOLYDOGE__a)">
         <path fill="#fff" d="M24 0H0v24h24z"/>
         <path fill="#FBF9DC" d="m6.738 9.614-.217.942 1-.242z"/>
         <path fill="#FCF6BB" d="m6.5 11.832.54 1.574.563-1.51v-.345l-1.081-.995z"/>
@@ -95,7 +95,7 @@
         <path fill="#37321D" d="M8.484 11.758h-.432v.532z"/>
     </g>
     <defs>
-        <clipPath id="POLYDOGE__a">
+        <clipPath id="tgPOLYDOGE__a">
             <path fill="#fff" d="M0 0h24v24H0z"/>
         </clipPath>
     </defs>
