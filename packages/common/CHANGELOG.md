@@ -1,5 +1,12 @@
 # @web3icons/common
 
+## 0.12.1
+
+### Patch Changes
+
+- 1d19d71: network: Elysium (`mono`, `branded`, `background`)
+- 7151378: network: Nano (`mono`, `branded`, `background`)
+
 ## 0.12.0
 
 ### Minor Changes

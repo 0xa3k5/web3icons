@@ -1,5 +1,15 @@
 # @web3icons/core
 
+## 4.1.1
+
+### Patch Changes
+
+- 1d19d71: network: Elysium (`mono`, `branded`, `background`)
+- 7151378: network: Nano (`mono`, `branded`, `background`)
+- Updated dependencies [1d19d71]
+- Updated dependencies [7151378]
+  - @web3icons/common@0.12.1
+
 ## 4.1.0
 
 ### Minor Changes
