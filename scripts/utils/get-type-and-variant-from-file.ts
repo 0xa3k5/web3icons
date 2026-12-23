@@ -26,6 +26,6 @@ export const getTypeAndVariantFromFile = (
   if (type !== undefined && variant !== undefined) {
     return { type, variant }
   } else {
-    throw new Error('cant get type and variant')
+    throw new Error(`cant get type and variant of ${filePath}`)
   }
 }

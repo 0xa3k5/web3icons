@@ -284,6 +284,8 @@ After making changes:
    - `packages/react/src/icons/`
 3. Run `bun format` before committing
 
+`.github/workflows/checks.yml` runs `bun validate-svgs`, `bun check-missing --ci`, `bun validate-filenames`, `bun check-types` and `bun run test` on every pull request. `bun verify` is not part of it.
+
 ### Important Notes
 
 - Always add icons to `raw-svgs/` first, never directly to package src folders
