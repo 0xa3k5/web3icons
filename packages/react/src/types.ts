@@ -28,7 +28,7 @@ export interface BaseIconProps extends SVGProps<SVGSVGElement> {
  * @property {string} [symbol] - The symbol of the token.
  * @property {string} [address] - The contract address of the token.
  * @property {string} [network] - The network of the address.
- * @property {(number | string)} [chainId] - The chain ID of the address, instead of its network.
+ * @property {(number | string)} [chainId] - The chain ID of the address in decimal or hex, instead of its network.
  * @property {string} [id] - The ID of the token.
  * @property {string} [name] - The name of the token.
  */
@@ -84,7 +84,7 @@ export type TokenIconProps = IconComponentProps &
  * @property {string} [color] - The color of the icon.
  * @property {string} [className] - Additional CSS classes for the icon.
  * @property {string} [name] - The name of the network.
- * @property {(number | string)} [chainId] - The chain ID of the network.
+ * @property {(number | string)} [chainId] - The chain ID of the network in decimal or hex.
  * @property {string} [caip2id] - The CAIP-2 ID of the network.
  * @property {string} [id] - The ID of the network.
  * @property {(string | ReactNode)} [fallback] - Fallback content to display if the icon fails to load.

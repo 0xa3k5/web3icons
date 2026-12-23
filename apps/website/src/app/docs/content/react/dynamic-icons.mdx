@@ -40,7 +40,7 @@ An address needs the network it is on, as a `network` name or a `chainId`:
 ```
 
 - `network` takes an `id` from [`networks.json`](https://github.com/0xa3k5/web3icons/blob/main/packages/common/src/metadata/networks.json), such as `polygon`, or the name that the token has in [`tokens.json`](https://github.com/0xa3k5/web3icons/blob/main/packages/common/src/metadata/tokens.json), such as `polygon-pos`.
-- `chainId` takes a number or a string.
+- `chainId` takes a number or a string, also in hex, such as the `'0x89'` that wallets return from `eth_chainId`.
 - Addresses that start with `0x` match in any letter case. Others, such as Solana addresses, have to match exactly.
 
 `id` and `name` are the ones in `tokens.json`, in any letter case:
@@ -52,7 +52,7 @@ An address needs the network it is on, as a `network` name or a `chainId`:
 
 ## NetworkIcon
 
-Look up blockchain networks by name, chain ID, or CAIP-2 identifier. `chainId` takes a number or a string.
+Look up blockchain networks by name, chain ID, or CAIP-2 identifier. `chainId` takes a number or a string, also in hex, such as the `'0x89'` that wallets return from `eth_chainId`.
 
 <DynamicNetworkLookup />
 

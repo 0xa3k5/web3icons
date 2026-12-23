@@ -16,7 +16,7 @@ const findToken = (
   name?: string,
 ): IconQuery | undefined => {
   if (symbol) return findByKey('token', tokenTable, `${symbol}`.toLowerCase())
-  const chain = network || chainId
+  const chain = network || Number(chainId)
   if (address && chain) {
     const key = normalizeAddress(address)
     const query = findByKey(`${chain} address`, addressTable, key, tokenTable)
