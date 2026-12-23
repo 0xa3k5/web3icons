@@ -403,7 +403,7 @@ After SVGO, the build removes what has no effect from every icon: `clip-rule` ou
 
 - Tracks file hashes to skip unchanged SVGs
 - Dramatically speeds up rebuilds (only processes modified icons)
-- Cache stored in `node_modules/.cache/web3icons/`
+- Cache stored in `scripts/build-scripts/core/.build-cache/`
 - Enable with env var or automatically enabled by default
 
 ### Icon Sharing System (filePath)
@@ -576,5 +576,5 @@ Requires `potrace` (auto-installed via Homebrew if missing) and `sharp` (auto-in
 **Slow builds**:
 
 - Incremental cache should be enabled automatically
-- Clear cache: `rm -rf node_modules/.cache/web3icons/`
+- Clear cache: `rm -rf scripts/build-scripts/core/.build-cache/`
 - Check if processing all SVGs vs. only changed ones in build output
