@@ -16,8 +16,7 @@ const findNetwork = (
     return { ...query, keys: [...query.keys, `short:${query.text}`] }
   }
   if (chainId) {
-    // JSON keeps 1 and '1' apart. Only the number finds a network.
-    return findByKey('network', table, `chain:${JSON.stringify(chainId)}`)
+    return findByKey('network', table, `chain:${chainId}`)
   }
   if (caip2id) {
     return findByKey('network', table, `caip2:${caip2id}`.toLowerCase())
@@ -37,30 +36,9 @@ const findNetwork = (
  * @returns {JSX.Element} Element for the NetworkIcon component.
  */
 export const NetworkIcon = forwardRef<SVGSVGElement, NetworkIconProps>(
-  (
-    {
-      name,
-      chainId,
-      caip2id,
-      id,
-      size,
-      className,
-      variant = 'mono',
-      color,
-      fallback,
-    },
-    ref,
-  ) => {
+  ({ name, chainId, caip2id, id, ...props }, ref) => {
     const query = findNetwork(name, chainId, caip2id, id)
-    return createElement(DynamicIcon, {
-      query,
-      className,
-      color,
-      fallback,
-      ref,
-      size,
-      variant,
-    })
+    return createElement(DynamicIcon, { ...props, query, ref })
   },
 )
 

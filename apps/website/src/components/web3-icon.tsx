@@ -6,15 +6,7 @@ import {
   WalletIcon,
   ExchangeIcon,
 } from '@web3icons/react/dynamic'
-import {
-  TMetadata,
-  TVariant,
-  INetworkMetadata,
-  IWalletMetadata,
-  ITokenMetadata,
-  IExchangeMetadata,
-  TType,
-} from '@web3icons/common'
+import { TMetadata, TVariant, ITokenMetadata, TType } from '@web3icons/common'
 
 interface Props {
   metadata: TMetadata
@@ -25,29 +17,19 @@ interface Props {
   color?: string
 }
 
-export const Web3Icon = memo((props: Props): JSX.Element => {
-  switch (props.type) {
-    case 'network':
-      return (
-        <NetworkIcon id={(props.metadata as INetworkMetadata)?.id} {...props} />
-      )
-    case 'wallet':
-      return (
-        <WalletIcon id={(props.metadata as IWalletMetadata)?.id} {...props} />
-      )
-    case 'exchange':
-      return (
-        <ExchangeIcon
-          id={(props.metadata as IExchangeMetadata)?.id}
-          {...props}
-        />
-      )
-    default:
-      return (
-        <TokenIcon
-          symbol={(props.metadata as ITokenMetadata)?.symbol}
-          {...props}
-        />
-      )
-  }
-})
+export const Web3Icon = memo(
+  ({ metadata, type, ...props }: Props): JSX.Element => {
+    switch (type) {
+      case 'network':
+        return <NetworkIcon id={metadata?.id} {...props} />
+      case 'wallet':
+        return <WalletIcon id={metadata?.id} {...props} />
+      case 'exchange':
+        return <ExchangeIcon id={metadata?.id} {...props} />
+      default:
+        return (
+          <TokenIcon symbol={(metadata as ITokenMetadata)?.symbol} {...props} />
+        )
+    }
+  },
+)

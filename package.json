@@ -14,6 +14,7 @@
     "build:figma": "turbo build --filter=@web3icons/figma-plugin",
     "post-build": "bun generate-icons-md && bun format",
     "dev": "turbo dev",
+    "test": "turbo test --filter=@web3icons/react",
     "format": "prettier --write \"**/*.{ts,tsx,js,jsx,md,mdx,json}\" --log-level error",
     "add-icons": "bun ./scripts/cli/add-icons.ts",
     "add-metadata": "bun ./scripts/cli/add-icons.ts --metadata-only",

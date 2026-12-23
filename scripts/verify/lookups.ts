@@ -61,7 +61,6 @@ const STYLED = {
   size: 40,
   color: 'red',
   className: 'icon',
-  // The dynamic components accept these and drop them.
   style: { opacity: 0.5 },
   'aria-label': 'label',
 }
@@ -78,7 +77,6 @@ const createCases = (metadata: Metadata): LookupCase[] => {
 
   for (const { symbol, id, name, addresses } of tokens) {
     addText('TokenIcon', 'symbol', symbol)
-    // TypeScript allows these two, and `TokenIcon` ignores them.
     add('TokenIcon', { id })
     add('TokenIcon', { name })
     for (const [network, address] of Object.entries(addresses)) {
@@ -197,27 +195,40 @@ const createCases = (metadata: Metadata): LookupCase[] => {
 }
 
 /**
- * Replaces each icon with an element that shows which icon it is. A stub takes
- * a moment to load, because React skips states that end before it can draw them.
+ * Replaces each icon with an element that shows which icon it is. Like the icon,
+ * it renders nothing for a variant it doesn't have. A stub takes a moment to
+ * load, because React skips states that end before it can draw them.
  */
 const stubIcons: Plugin = {
   name: 'stub-icons',
   setup: ({ onLoad }) =>
-    onLoad({ filter: /\/dist\/icons\/\w+\/[A-Z][^/]*\.js$/ }, (args) => ({
-      resolveDir: path.dirname(args.path),
-      contents: `
+    onLoad(
+      { filter: /\/dist\/icons\/\w+\/[A-Z][^/]*\.js$/ },
+      async ({ path: file }) => {
+        const { __iconNode } = await import(file)
+        const variants = Object.keys(__iconNode)
+        return {
+          resolveDir: path.dirname(file),
+          contents: `
         import { createElement, forwardRef } from 'react'
         window.loading = (window.loading ?? 0) + 1
         await new Promise((resolve) => setTimeout(resolve, 20))
         window.loading--
+        export const __iconNode = ${JSON.stringify(
+          Object.fromEntries(variants.map((variant) => [variant, []])),
+        )}
         export default forwardRef(({ children, fallback, ...props }, ref) =>
-          createElement('i', {
-            ref,
-            'data-icon': '${path.basename(args.path, '.js')}',
-            'data-props': JSON.stringify(
-              Object.fromEntries(Object.entries(props).sort())),
-          }))`,
-    })),
+          __iconNode[props.variant ?? '${variants[0]}']
+            ? createElement('i', {
+                ref,
+                'data-icon': '${path.basename(file, '.js')}',
+                'data-props': JSON.stringify(
+                  Object.fromEntries(Object.entries(props).sort())),
+              })
+            : null)`,
+        }
+      },
+    ),
 }
 
 /** Whether `states` skips some of the `allowed` states but adds none. */

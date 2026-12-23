@@ -1,8 +1,20 @@
+import type { TIconVariants } from '@web3icons/common'
 import type { IconComponent } from '../types.js'
 
-type IconEntry = [key: string, load: () => Promise<{ default: IconComponent }>]
+export interface IconModule {
+  default: IconComponent
+  __iconNode: TIconVariants
+}
+
+type IconEntry = [key: string, load: () => Promise<IconModule>]
 /** Points to the `IconEntry` at `index` in a part of the query's `iconTable`. */
-type LinkEntry = [key: string, part: number, index: number]
+type LinkEntry = [
+  key: string,
+  part: number,
+  index: number,
+  /** The names and chain IDs that go with the key, if it is an address. */
+  networks?: string[],
+]
 
 /**
  * The generated lookup tables are split into parts, so finding one icon loads
@@ -22,9 +34,15 @@ export interface IconQuery {
   text: string
   /** The first entry of the part with one of these keys wins. */
   keys: string[]
+  /** The name or chain ID of the network, if the keys are addresses. */
+  network?: string
 }
 
 export const toSlug = (text: string) => text.toLowerCase().replaceAll(' ', '-')
+
+/** Hex addresses mean the same in any letter case. Others, such as Solana's, don't. */
+export const normalizeAddress = (address: string) =>
+  /^0x/i.test(address) ? address.toLowerCase() : address
 
 /** Works on the slug, because `Arbitrum One` can match a name or the id `arbitrum-one`. */
 export const partIndex = (text: string, partCount: number) => {
@@ -54,7 +72,7 @@ export const findByName = (
 }
 
 /** Holds `null` for an icon that failed to load. */
-const loadedIcons = new Map<string, IconComponent | null>()
+const loadedIcons = new Map<string, IconModule | null>()
 
 export const queryId = ({ kind, keys }: IconQuery) => `${kind} ${keys}`
 
@@ -62,17 +80,20 @@ export const getLoadedIcon = (query: IconQuery) =>
   loadedIcons.get(queryId(query))
 
 export const loadIcon = async (query: IconQuery) => {
-  const { table, iconTable, text, keys } = query
+  const { table, iconTable, text, keys, network } = query
   const id = queryId(query)
   if (loadedIcons.has(id)) return
   try {
     const part = await table[partIndex(text, table.length)]!()
-    let entry = part.default.find(([key]) => keys.includes(key))
-    if (entry?.length === 3) {
+    let entry = part.default.find(
+      ([key, , , networks]) =>
+        keys.includes(key) && (!networks || networks.includes(network!)),
+    )
+    if (entry && entry.length !== 2) {
       const [, iconPart, index] = entry
       entry = (await iconTable[iconPart]!()).default[index] as IconEntry
     }
-    if (entry) loadedIcons.set(id, (await entry[1]()).default)
+    if (entry) loadedIcons.set(id, await entry[1]())
   } catch (error) {
     console.warn(`Failed to load icon: ${id}`, error)
     loadedIcons.set(id, null)

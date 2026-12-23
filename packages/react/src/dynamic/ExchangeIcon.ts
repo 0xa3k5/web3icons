@@ -17,18 +17,10 @@ import { findByName } from './lookup.js'
  * @returns {JSX.Element} Element for the ExchangeIcon component.
  */
 export const ExchangeIcon = forwardRef<SVGSVGElement, ExchangeIconProps>(
-  ({ name, id, size, className, variant = 'mono', color, fallback }, ref) => {
+  ({ name, id, ...props }, ref) => {
     const text = name || id
     const query = text ? findByName('exchange', table, text) : undefined
-    return createElement(DynamicIcon, {
-      query,
-      className,
-      color,
-      fallback,
-      ref,
-      size,
-      variant,
-    })
+    return createElement(DynamicIcon, { ...props, query, ref })
   },
 )
 
