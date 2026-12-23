@@ -13,7 +13,8 @@ const findToken = (
 ): IconQuery | undefined => {
   if (symbol) return findByKey('token', tokenTable, `${symbol}`.toLowerCase())
   if (address && network) {
-    return findByKey('token', addressTable, `${network}:${address}`)
+    const key = `${network}:${address}`
+    return findByKey('address', addressTable, key, tokenTable)
   }
 }
 

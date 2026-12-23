@@ -85,7 +85,13 @@ const networkEntries = (network: INetworkMetadata): Entry[] => {
   return entries
 }
 
-const writeTable = (name: string, all: Entry[]) => {
+interface Table {
+  parts: Entry[][]
+  /** The entry of each icon that holds its `import()`. */
+  iconEntries: Map<string, Entry>
+}
+
+const createTable = (all: Entry[]): Table => {
   // The first entry wins, so a later one with the same key is never found.
   const keys = new Set<string>()
   const entries = all.filter(
@@ -98,14 +104,32 @@ const writeTable = (name: string, all: Entry[]) => {
   for (const entry of entries) {
     parts[partIndex(entry.text, parts.length)]!.push(entry)
   }
+  const iconEntries = new Map<string, Entry>()
+  for (const entry of entries) {
+    if (!iconEntries.has(entry.icon)) iconEntries.set(entry.icon, entry)
+  }
+  return { parts, iconEntries }
+}
 
+/** The part and the index of the entry that `entry` links to, if it doesn't hold the `import()`. */
+const findLink = (entry: Entry, { parts, iconEntries }: Table) => {
+  const target = iconEntries.get(entry.icon)
+  if (!target || target === entry) return
+  const part = partIndex(target.text, parts.length)
+  return [part, parts[part]!.indexOf(target)]
+}
+
+const writeTable = (name: string, table: Table, iconTable = table) => {
+  const { parts } = table
   const dir = path.join(LOOKUP_TABLES_OUT_DIR, name)
   fs.mkdirSync(dir, { recursive: true })
   parts.forEach((part, i) => {
-    const lines = part.map(
-      ({ key, icon }) =>
-        `  [${JSON.stringify(key)}, () => import('../../../icons/${icon}.js')],`,
-    )
+    const lines = part.map((entry) => {
+      const value =
+        findLink(entry, iconTable)?.join(', ') ??
+        `() => import('../../../icons/${entry.icon}.js')`
+      return `  [${JSON.stringify(entry.key)}, ${value}],`
+    })
     fs.writeFileSync(
       path.join(dir, `${i}.ts`),
       `import type { LookupPart } from '../../lookup.js'
@@ -130,7 +154,7 @@ export default table
 `,
   )
   console.log(
-    `✓ Generated: ${name} lookup table, ${entries.length} entries in ${parts.length} parts`,
+    `✓ Generated: ${name} lookup table, ${parts.flat().length} entries in ${parts.length} parts`,
   )
 }
 
@@ -141,9 +165,14 @@ export const generateLookupTables = () => {
   const exchanges = readMetadata(EXCHANGES_METADATA_PATH)
 
   fs.rmSync(LOOKUP_TABLES_OUT_DIR, { recursive: true, force: true })
-  writeTable('tokens', tokens.map(symbolEntry))
-  writeTable('addresses', tokens.flatMap(addressEntries))
-  writeTable('networks', networks.flatMap(networkEntries))
-  writeTable('wallets', wallets.flatMap(nameEntries))
-  writeTable('exchanges', exchanges.flatMap(nameEntries))
+  const symbolTable = createTable(tokens.map(symbolEntry))
+  writeTable('tokens', symbolTable)
+  writeTable(
+    'addresses',
+    createTable(tokens.flatMap(addressEntries)),
+    symbolTable,
+  )
+  writeTable('networks', createTable(networks.flatMap(networkEntries)))
+  writeTable('wallets', createTable(wallets.flatMap(nameEntries)))
+  writeTable('exchanges', createTable(exchanges.flatMap(nameEntries)))
 }

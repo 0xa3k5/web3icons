@@ -337,7 +337,7 @@ import { TokenIcon } from '@web3icons/react/dynamic'
 1. If `symbol` provided: Case-insensitive match on symbol field
 2. If `address` + `network`: Exact match on both
 
-The components don't import the metadata. The build turns it into tables that lead from a key, such as a symbol, to the `import()` of the icon. Each table is split into parts of about 100 entries, and a hash of the key decides the part. So a component loads one part and one icon.
+The components don't import the metadata. The build turns it into tables that lead from a key, such as a symbol, to the `import()` of the icon. Each table is split into parts of about 100 entries, and a hash of the key decides the part. So a component loads one part and one icon. Each icon has one `import()`, in the entry of its symbol or of its first id. Every other key, such as an address or a chain ID, holds the position of that entry, so it can take one more part. Don't give each key its own `import()`: `next dev` with webpack walks the whole package once per `import()` after every edit.
 
 #### NetworkIcon Component
 

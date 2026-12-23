@@ -15,6 +15,8 @@ export interface LookupCase {
   component: DynamicName
   /** The props it mounts with, then the props it changes to. */
   steps: Record<string, unknown>[]
+  /** Mounts a new component for every step instead of changing the props. */
+  remount?: boolean
 }
 
 export interface Step {
@@ -91,7 +93,9 @@ export const lookUp = async (
     states = []
     flushSync(() =>
       root.render(
-        createElements(step).map((element, i) => <div key={i}>{element}</div>),
+        createElements(step).map((element, i) => (
+          <div key={cases[i]!.remount ? `${i} ${step}` : i}>{element}</div>
+        )),
       ),
     )
     recordStates()

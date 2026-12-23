@@ -183,6 +183,16 @@ const createCases = (metadata: Metadata): LookupCase[] => {
     add(component, unknown, a, unknown)
     add(component, a, { ...a, ...STYLED }, { ...b, ...STYLED }, b)
   }
+  // The symbol must not find the icon that the address before it loaded.
+  const usdt = '0xdac17f958d2ee523a2206206994597c13d831ec7'
+  cases.set('symbol like a loaded address', {
+    component: 'TokenIcon',
+    steps: [
+      { address: usdt, network: 'ethereum' },
+      { symbol: `ethereum:${usdt}` },
+    ],
+    remount: true,
+  })
   return [...cases.values()]
 }
 
