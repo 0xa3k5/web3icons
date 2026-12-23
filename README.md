@@ -203,21 +203,26 @@ All of the Dynamic Components are designed to provide ease of use, they accept v
 
 ### Shared Props Overview
 
-- **`variant?`**: Determines the style of the icon. Options: `'mono'`, `'branded'`, or `'background'`. Defaults to `'mono'`.
+- **`variant?`**: Determines the style of the icon. Options: `'mono'`, `'branded'`, or `'background'`. Defaults to `'mono'`, or to `'branded'` if the icon has no `mono`. Use the `background` variant when you don't know the color of the page, because some brand marks are white or black.
 - **`size?`**: Specifies the size of the icon. It can be a string or a number.
 - **`color?`**: Specifies the color of the icon. Accepts any valid CSS color value.
 - **`className?`**: Adds a custom CSS class to the icon for additional styling.
-- **`fallback?`**: Fallback content to display if the icon cannot be found. Can be a string (URL) or a ReactNode.
+- **`fallback?`**: Fallback content to display if the icon cannot be found, or doesn't have the `variant` you ask for. Can be a string (URL) or a ReactNode.
+
+`className`, `style`, `role`, `aria-label`, `onClick` and other SVG props go to the icon, and to the image if the `fallback` is a URL. A ReactNode `fallback` doesn't get them.
 
 ## `<TokenIcon />`
 
 ### Props
 
-These properties are used specifically for token icons. You must provide either the `symbol` prop or both `address` and `network` props together.
+These properties are used specifically for token icons. Provide one of `symbol`, `id`, `name`, or `address` with its `network` or `chainId`.
 
-- **`symbol`**: The ticker symbol of the token (e.g., `'ETH'`, `'BTC'`). _If `symbol` is provided, `address` and `network` should not be provided._
-- **`address`**: The contract address of the token. _Must be used with the `network` prop._
-- **`network`**: The blockchain network where the token is deployed (e.g., `'ethereum'`, `'bsc'`). _Must be used with the `address` prop._
+- **`symbol`**: The ticker symbol of the token (e.g., `'ETH'`, `'BTC'`).
+- **`id`**: The id of the token in [`tokens.json`](https://github.com/0xa3k5/web3icons/blob/main/packages/common/src/metadata/tokens.json) (e.g., `'bitcoin'`).
+- **`name`**: The name of the token (e.g., `'Bitcoin'`). If two tokens share a name, the first one in `tokens.json` wins.
+- **`address`**: The contract address of the token. Addresses that start with `0x` match in any letter case. _Must be used with the `network` or `chainId` prop._
+- **`network`**: The blockchain network where the token is deployed, as an id from [`networks.json`](https://github.com/0xa3k5/web3icons/blob/main/packages/common/src/metadata/networks.json) (e.g., `'ethereum'`, `'polygon'`) or as the name in `tokens.json` (e.g., `'polygon-pos'`). _Must be used with the `address` prop._
+- **`chainId`**: The chain ID of that network as a number or a string, instead of `network`. _Must be used with the `address` prop._
 
 ### Example Usage
 
@@ -228,16 +233,26 @@ import { TokenIcon } from '@web3icons/react/dynamic'
 <TokenIcon symbol="eth" size={32} color="#000" />
 
 // Renders GRT icon in branded variant
-<TokenIcon address="0xc944e90c64b2c07662a292be6244bdf05cda44a7" network="ethereum" size="2rem" />
+<TokenIcon address="0xc944e90c64b2c07662a292be6244bdf05cda44a7" network="ethereum" variant="branded" size="2rem" />
+
+// The same icon by chain ID, id, and name
+<TokenIcon address="0xc944e90c64b2c07662a292be6244bdf05cda44a7" chainId={1} />
+<TokenIcon id="the-graph" />
+<TokenIcon name="The Graph" />
 ```
 
 ## `<NetworkIcon />`
 
-`<NetworkIcon />` tries to find a match comparing the passed `network` value with the `id` or `name` or `shortName` from the [`networks.json`](https://github.com/0xa3k5/web3icons/blob/main/packages/common/src/metadata/networks.json)
+`<NetworkIcon />` tries to find a match comparing the passed `name` value with the `id` or `name` or `shortName` from the [`networks.json`](https://github.com/0xa3k5/web3icons/blob/main/packages/common/src/metadata/networks.json)
 
 ### Props
 
-- **`network`**: The blockchain network (e.g., `'ethereum'`, `'bsc'`).
+Provide one of these.
+
+- **`name`**: The name, short name or id of the network (e.g., `'ethereum'`, `'bsc'`).
+- **`chainId`**: The chain ID as a number or a string (e.g., `56`, `'56'`).
+- **`caip2id`**: The CAIP-2 ID (e.g., `'eip155:56'`).
+- **`id`**: The id of the network (e.g., `'binance-smart-chain'`).
 
 ### Example Usage
 
@@ -253,9 +268,10 @@ import { NetworkIcon } from '@web3icons/react/dynamic'
 // "variants": ["branded", "mono", "background"]
 // }
 
-<NetworkIcon network="bsc" size={32} variant="branded" /> // matches the shortname
-<NetworkIcon network="binance-smart-chain" size={32} variant="branded" /> // matches the id
-<NetworkIcon network="bnb smart chain" size={32} variant="branded" /> // matches the name
+<NetworkIcon name="bsc" size={32} variant="branded" /> // matches the shortname
+<NetworkIcon name="binance-smart-chain" size={32} variant="branded" /> // matches the id
+<NetworkIcon name="bnb smart chain" size={32} variant="branded" /> // matches the name
+<NetworkIcon chainId={56} size={32} variant="branded" />
 ```
 
 ## `<WalletIcon />`

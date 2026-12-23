@@ -277,7 +277,7 @@ Metadata files are the source of truth stored as JSON in `packages/common/src/me
 
 After making changes:
 
-1. Run `bun build:packages` to rebuild affected packages
+1. Run `bun build:packages` to rebuild affected packages, and `bun run test` to test the dynamic React components
 2. Check generated files:
    - `packages/common/src/metadata/*.ts`
    - `packages/core/src/svgs/`
@@ -315,6 +315,13 @@ import { TokenIcon } from '@web3icons/react/dynamic'
   size={32}
 />
 
+// By contract address + chain ID
+<TokenIcon address="0xc944e90c64b2c07662a292be6244bdf05cda44a7" chainId={1} />
+
+// By id or name in tokens.json
+<TokenIcon id="the-graph" />
+<TokenIcon name="The Graph" />
+
 // With fallback
 <TokenIcon
   symbol="UNKNOWN"
@@ -325,9 +332,13 @@ import { TokenIcon } from '@web3icons/react/dynamic'
 **Lookup logic** (`packages/react/src/dynamic/`):
 
 1. If `symbol` provided: Case-insensitive match on symbol field
-2. If `address` + `network`: Exact match on both
+2. If `address` + `network` or `chainId`: Exact match on both, but `0x` addresses match in any letter case. `network` is the name in `tokens.json` or our id in `networks.json`. Where they differ, `NETWORK_IDS` in `react-generate-lookup-tables.ts` maps one to the other
+3. If `id`: Case-insensitive match on id
+4. If `name`: Case-insensitive match on name, the first token wins
 
-The components don't import the metadata. The build turns it into tables that lead from a key, such as a symbol, to the `import()` of the icon. Each table is split into parts of about 100 entries, and a hash of the key decides the part. So a component loads one part and one icon. Each icon has one `import()`, in the entry of its symbol or of its first id. Every other key, such as an address or a chain ID, holds the position of that entry, so it can take one more part. Don't give each key its own `import()`: `next dev` with webpack walks the whole package once per `import()` after every edit.
+Without a `variant`, the dynamic components show `mono`, or `branded` if the icon has no `mono`. They show the `fallback` for a variant that was asked for and is missing.
+
+The components don't import the metadata. The build turns it into tables that lead from a key, such as a symbol, to the `import()` of the icon. Each table is split into parts of about 100 entries, and a hash of the key decides the part. So a component loads one part and one icon. Each icon has one `import()`, in the entry of its symbol or, for the other types, of its first id. Every other key, such as an address, a token id or a chain ID, holds the position of that entry, so it can take one more part. Don't give each key its own `import()`: `next dev` with webpack walks the whole package once per `import()` after every edit.
 
 #### NetworkIcon Component
 
@@ -348,7 +359,7 @@ import { NetworkIcon } from '@web3icons/react/dynamic'
 **Lookup logic**:
 
 1. If `name`: Matches against `id` (kebab-case), `name`, or `shortName` (case-insensitive)
-2. If `chainId`: Exact match on chainId field
+2. If `chainId`: Exact match on chainId field, as a number or a string
 3. If `caip2id`: Exact match on caip2id field
 4. If `id`: Matches id or name
 
@@ -392,7 +403,7 @@ After SVGO, the build removes what has no effect from every icon: `clip-rule` ou
 
 - Tracks file hashes to skip unchanged SVGs
 - Dramatically speeds up rebuilds (only processes modified icons)
-- Cache stored in `node_modules/.cache/web3icons/`
+- Cache stored in `scripts/build-scripts/core/.build-cache/`
 - Enable with env var or automatically enabled by default
 
 ### Icon Sharing System (filePath)
@@ -565,5 +576,5 @@ Requires `potrace` (auto-installed via Homebrew if missing) and `sharp` (auto-in
 **Slow builds**:
 
 - Incremental cache should be enabled automatically
-- Clear cache: `rm -rf node_modules/.cache/web3icons/`
+- Clear cache: `rm -rf scripts/build-scripts/core/.build-cache/`
 - Check if processing all SVGs vs. only changed ones in build output

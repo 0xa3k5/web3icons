@@ -19,12 +19,17 @@
       "inputs": [
         "src/**",
         "../core/src/svgs/**",
+        "../../scripts/build-scripts/react/**",
         "tsconfig.json",
         "tsup.config.ts",
         "package.json"
       ],
       "outputs": ["dist/**"],
       "cache": true
+    },
+    "test": {
+      "dependsOn": ["build"],
+      "cache": false
     },
     "lint": {
       "dependsOn": ["^lint"],

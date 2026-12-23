@@ -3,35 +3,27 @@ import {
   createElement,
   forwardRef,
   ReactElement,
-  ReactNode,
   useCallback,
   useState,
   useSyncExternalStore,
 } from 'react'
-import type { TVariant } from '@web3icons/common'
 import { BaseIcon } from '../BaseIcon.js'
-import type { IconComponent } from '../types.js'
-import { getLoadedIcon, type IconQuery, loadIcon, queryId } from './lookup.js'
+import type { IconComponentProps } from '../types.js'
+import {
+  getLoadedIcon,
+  type IconModule,
+  type IconQuery,
+  loadIcon,
+  queryId,
+} from './lookup.js'
 
 /**
  * Interface for DynamicIcon component props.
  *
  * @property {IconQuery | undefined} query - Which icon to look up.
- * @property {React.ForwardedRef<SVGSVGElement>} ref - Forwarded ref for the icon.
- * @property {(string | number)} [size] - Size of the icon.
- * @property {string} [color] - Color of the icon.
- * @property {string} [className] - Additional CSS classes for the icon.
- * @property {'mono' | 'branded'} [variant] - Variant of the icon.
- * @property {(string | ReactNode)} [fallback] - Fallback content to display if the icon fails to load.
  */
-interface IDynamicIcon {
+interface IDynamicIcon extends IconComponentProps {
   query: IconQuery | undefined
-  ref?: React.ForwardedRef<SVGSVGElement>
-  size?: string | number
-  color?: string
-  className?: string
-  variant?: TVariant
-  fallback?: string | ReactNode
 }
 
 /**
@@ -43,7 +35,7 @@ interface IDynamicIcon {
  */
 const DynamicIcon = forwardRef<SVGSVGElement, IDynamicIcon>(
   (
-    { size, color, className, variant, fallback, query }: IDynamicIcon,
+    { query, variant, fallback, ...props }: IDynamicIcon,
     ref,
   ): ReactElement | null => {
     const id = query && queryId(query)
@@ -64,28 +56,19 @@ const DynamicIcon = forwardRef<SVGSVGElement, IDynamicIcon>(
     )
 
     // Keeps the last icon while the next one loads.
-    const [Icon, setIcon] = useState<IconComponent | null>(null)
-    if (loaded !== undefined && loaded !== Icon) setIcon(loaded)
+    const [icon, setIcon] = useState<IconModule | null>(null)
+    if (loaded !== undefined && loaded !== icon) setIcon(loaded)
 
-    // Show fallback for errors or missing icons
-    if (!Icon && fallback) {
-      return createElement(BaseIcon, {
-        ref,
-        size,
-        color,
-        className,
-        fallback,
-      })
+    const variants = icon?.__iconNode
+    const shownVariant =
+      variant ?? (variants && !variants.mono ? 'branded' : 'mono')
+
+    if (fallback && !variants?.[shownVariant]) {
+      return createElement(BaseIcon, { ...props, ref, fallback })
     }
 
-    return Icon
-      ? createElement(Icon, {
-          ref,
-          size,
-          color,
-          className,
-          variant,
-        })
+    return icon
+      ? createElement(icon.default, { ...props, ref, variant: shownVariant })
       : null
   },
 )

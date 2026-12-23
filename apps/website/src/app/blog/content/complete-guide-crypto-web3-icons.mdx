@@ -101,14 +101,14 @@ function TokenRow({ symbol, network }: { symbol: string; network: string }) {
   return (
     <div className="flex items-center gap-3">
       <TokenIcon symbol={symbol} size={24} variant="branded" />
-      <NetworkIcon network={network} size={16} variant="mono" />
+      <NetworkIcon name={network} size={16} variant="mono" />
       <span>{symbol}</span>
     </div>
   )
 }
 ```
 
-Dynamic icons look up the correct icon by symbol or ID at runtime. They're slightly less performant than direct imports (the full icon set is included in the bundle), but they're essential for data-driven UIs.
+Dynamic icons look up the correct icon by symbol or ID at runtime. They're slightly slower to appear than direct imports, because each icon loads when it renders, but they're essential for data-driven UIs.
 
 ## SVG vs. PNG: Why format matters
 
