@@ -51,7 +51,7 @@ const DynamicIcon = forwardRef<SVGSVGElement, IDynamicIcon>(
     // hydrates, it has to match the server, which never has an icon.
     const loaded = useSyncExternalStore(
       subscribe,
-      () => query && getLoadedIcon(query),
+      () => (query ? getLoadedIcon(query) : null),
       () => undefined,
     )
 
