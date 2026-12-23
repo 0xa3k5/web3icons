@@ -64,13 +64,6 @@ bun validate-filenames
 bun generate-icons-md
 ```
 
-### Publishing
-
-```bash
-# Sync to CDN (R2)
-bun cdn:sync
-```
-
 ## Architecture
 
 ### Monorepo Structure
