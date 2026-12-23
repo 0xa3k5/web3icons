@@ -1,20 +1,21 @@
+import fs from 'fs'
+import path from 'path'
+import { ROOT_PROJECT, SVG_SRC_DIR } from '../constants'
 import { validateSvg } from '../utils'
 
-const main = () => {
-  const files = process.argv.slice(2)
+const getAllSvgFiles = () =>
+  fs
+    .readdirSync(SVG_SRC_DIR, { recursive: true, encoding: 'utf8' })
+    .filter((file) => file.endsWith('.svg'))
+    .map((file) => path.relative(ROOT_PROJECT, path.join(SVG_SRC_DIR, file)))
 
-  if (files === undefined || files.length === 0) {
-    console.log('No SVG files provided')
-    return
-  }
-  files[0]?.split(',').forEach(async (f) => {
-    validateSvg(f)
-  })
-}
+const files = process.argv[2]?.split(',') ?? getAllSvgFiles()
+const invalidFiles = files.filter((file) => !validateSvg(file))
 
-try {
-  main()
-} catch (error) {
-  console.error('SVG validation failed:', error)
+if (invalidFiles.length > 0) {
+  console.error(
+    `\n❌ ${invalidFiles.length} of ${files.length} SVGs are invalid`,
+  )
   process.exit(1)
 }
+console.log(`✅ All ${files.length} SVGs are valid`)

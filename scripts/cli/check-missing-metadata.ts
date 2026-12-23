@@ -2,9 +2,25 @@ import { confirm, select } from '@clack/prompts'
 import chalk from 'chalk'
 import fs from 'fs'
 import path from 'path'
-import { findExistingMetadata, addNewIcon } from '../utils'
-import { SVG_SRC_DIR } from '../constants'
-import { TType, TVariant } from '../../packages/common/src'
+import { addNewIcon } from '../utils'
+import {
+  EXCHANGES_METADATA_PATH,
+  NETWORKS_METADATA_PATH,
+  SVG_SRC_DIR,
+  TOKENS_METADATA_PATH,
+  WALLETS_METADATA_PATH,
+} from '../constants'
+import { TMetadata, TType, TVariant } from '../../packages/common/src'
+
+/** They stay because deleting them removes a component, such as `TokenINJ`. */
+const KNOWN_WITHOUT_METADATA = new Set([
+  // Their metadata uses the network icon.
+  'token:INJ',
+  'token:TON',
+  // Sophon. Its symbol SOPH belongs to SophiaVerse, and `core` can't export two
+  // tokens with the same symbol.
+  'token:SOPHEN',
+])
 
 interface MissingIcon {
   fileName: string
@@ -44,14 +60,27 @@ const getAllSvgFiles = (): MissingIcon[] => {
   return svgFiles
 }
 
+const getUsedFilePaths = (): Set<string> =>
+  new Set(
+    [
+      TOKENS_METADATA_PATH,
+      NETWORKS_METADATA_PATH,
+      WALLETS_METADATA_PATH,
+      EXCHANGES_METADATA_PATH,
+    ].flatMap((file) => {
+      const metadata: TMetadata[] = JSON.parse(fs.readFileSync(file, 'utf-8'))
+      return metadata.map(({ filePath }) => filePath)
+    }),
+  )
+
 const getMissingIcons = (): Map<string, MissingIcon[]> => {
   const allSvgFiles = getAllSvgFiles()
+  const usedFilePaths = getUsedFilePaths()
   const missingByKey = new Map<string, MissingIcon[]>()
 
   allSvgFiles.forEach((svgFile) => {
-    const metadata = findExistingMetadata(svgFile.fileName, svgFile.type)
-    if (!metadata) {
-      const key = `${svgFile.type}:${svgFile.fileName}`
+    const key = `${svgFile.type}:${svgFile.fileName}`
+    if (!usedFilePaths.has(key) && !KNOWN_WITHOUT_METADATA.has(key)) {
       if (!missingByKey.has(key)) {
         missingByKey.set(key, [])
       }

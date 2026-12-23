@@ -82,5 +82,5 @@ export const isUppercase = (filename: string): boolean =>
  * @returns boolean
  */
 export const isKebabCase = (filename: string): boolean => {
-  return /^([a-z0-9]+(-[a-z0-9]+)*)/.test(filename)
+  return /^[a-z0-9]+(-[a-z0-9]+)*$/.test(filename)
 }
