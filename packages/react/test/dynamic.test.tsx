@@ -177,6 +177,37 @@ describe('NetworkIcon by chain ID', () => {
   })
 })
 
+describe('an icon that changes to an unknown one shows the fallback', () => {
+  test.each([
+    [
+      'address',
+      <TokenIcon address={USDT} network="ethereum" />,
+      <TokenIcon address="0x0" network="ethereum" />,
+    ],
+    [
+      'an empty address',
+      <TokenIcon address={USDT} network="ethereum" />,
+      <TokenIcon address="" network="ethereum" />,
+    ],
+    ['symbol', <TokenIcon symbol="btc" />, <TokenIcon symbol="unknown" />],
+    [
+      'chain ID',
+      <NetworkIcon chainId={137} />,
+      <NetworkIcon chainId={999999999} />,
+    ],
+  ])('%s', async (_, known, unknown) => {
+    const { container, rerender } = render(known)
+    await waitFor(() => expect(container.innerHTML).toStartWith('<svg'))
+    const icon = container.innerHTML
+    rerender(cloneElement(unknown, { fallback: <b /> }))
+    await waitFor(() => expect(container.innerHTML).toBe('<b></b>'))
+    rerender(unknown)
+    expect(container.innerHTML).toBe('')
+    rerender(known)
+    expect(container.innerHTML).toBe(icon)
+  })
+})
+
 describe('missing variants', () => {
   const shiba = <TokenSHIB variant="branded" />
 

@@ -71,7 +71,7 @@ export const findByName = (
   return { kind, table, iconTable: table, text, keys }
 }
 
-/** Holds `null` for an icon that failed to load. */
+/** Holds `null` for an icon that doesn't exist or failed to load. */
 const loadedIcons = new Map<string, IconModule | null>()
 
 export const queryId = ({ kind, keys }: IconQuery) => `${kind} ${keys}`
@@ -93,7 +93,7 @@ export const loadIcon = async (query: IconQuery) => {
       const [, iconPart, index] = entry
       entry = (await iconTable[iconPart]!()).default[index] as IconEntry
     }
-    if (entry) loadedIcons.set(id, await entry[1]())
+    loadedIcons.set(id, entry ? await entry[1]() : null)
   } catch (error) {
     console.warn(`Failed to load icon: ${id}`, error)
     loadedIcons.set(id, null)
