@@ -1,7 +1,7 @@
 jump to section:
 
 - [wallets (59)](#wallets)
-- [networks (292)](#networks)
+- [networks (293)](#networks)
 - [exchanges (32)](#exchanges)
 - [tokens (1853)](#tokens)
 
@@ -365,6 +365,7 @@ jump to section:
 | evmos                       | Evmos                           | ✅      | ✅   | ✅         |
 | numbers                     | Numbers Mainnet                 | ✅      | ✅   | ✅         |
 | nano                        | Nano                            | ✅      | ✅   | ✅         |
+| elysium                     | Elysium                         | ✅      | ✅   | ✅         |
 
 ### Exchanges
 

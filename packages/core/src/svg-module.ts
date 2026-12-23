@@ -6048,6 +6048,9 @@ import * as NBackgroundNumbers from './svgs/tokens/background/NUM.svg'
 import * as NBrandedNano from './svgs/tokens/branded/XNO.svg'
 import * as NMonoNano from './svgs/tokens/mono/XNO.svg'
 import * as NBackgroundNano from './svgs/tokens/background/XNO.svg'
+import * as NBrandedElysium from './svgs/networks/branded/elysium.svg'
+import * as NMonoElysium from './svgs/networks/mono/elysium.svg'
+import * as NBackgroundElysium from './svgs/networks/background/elysium.svg'
 import * as WBrandedAlbedo from './svgs/wallets/branded/albedo.svg'
 import * as WMonoAlbedo from './svgs/wallets/mono/albedo.svg'
 import * as WBackgroundAlbedo from './svgs/wallets/background/albedo.svg'
@@ -11800,6 +11803,7 @@ export const svgs = {
       evmos: NBrandedEvmos as Svg,
       numbers: NBrandedNumbers as Svg,
       nano: NBrandedNano as Svg,
+      elysium: NBrandedElysium as Svg,
     },
     mono: {
       zksync: NMonoZksync as Svg,
@@ -12086,6 +12090,7 @@ export const svgs = {
       evmos: NMonoEvmos as Svg,
       numbers: NMonoNumbers as Svg,
       nano: NMonoNano as Svg,
+      elysium: NMonoElysium as Svg,
     },
     background: {
       zksync: NBackgroundZksync as Svg,
@@ -12380,6 +12385,7 @@ export const svgs = {
       evmos: NBackgroundEvmos as Svg,
       numbers: NBackgroundNumbers as Svg,
       nano: NBackgroundNano as Svg,
+      elysium: NBackgroundElysium as Svg,
     },
   },
   wallets: {
