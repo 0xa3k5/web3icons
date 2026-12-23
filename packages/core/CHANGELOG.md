@@ -1,5 +1,18 @@
 # @web3icons/core
 
+## 4.1.0
+
+### Minor Changes
+
+- 5a0075e: Make the packages smaller. The JavaScript is minified, source maps are gone, and the React icons no longer carry base64 previews in their comments.
+- 5a0075e: Make the SVGs smaller. Attributes, repeated gradients and line breaks that have no effect are gone, and every icon draws the same pixels as before.
+- 5a0075e: fix: give every icon variant its own SVG ids, so a page with several of them no longer draws one with the gradient or clip path of another
+
+### Patch Changes
+
+- Updated dependencies [5a0075e]
+  - @web3icons/common@0.12.0
+
 ## 4.0.62
 
 ### Patch Changes
