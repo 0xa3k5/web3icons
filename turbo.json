@@ -27,6 +27,10 @@
       "outputs": ["dist/**"],
       "cache": true
     },
+    "check-types": {
+      "dependsOn": ["build"],
+      "cache": false
+    },
     "test": {
       "dependsOn": ["build"],
       "cache": false
