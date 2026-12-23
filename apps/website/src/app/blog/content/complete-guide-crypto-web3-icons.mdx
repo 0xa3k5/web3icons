@@ -101,7 +101,7 @@ function TokenRow({ symbol, network }: { symbol: string; network: string }) {
   return (
     <div className="flex items-center gap-3">
       <TokenIcon symbol={symbol} size={24} variant="branded" />
-      <NetworkIcon network={network} size={16} variant="mono" />
+      <NetworkIcon name={network} size={16} variant="mono" />
       <span>{symbol}</span>
     </div>
   )

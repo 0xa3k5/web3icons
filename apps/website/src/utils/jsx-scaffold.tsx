@@ -79,7 +79,7 @@ const generateDynamicUsage = ({
 
   if (type === 'network') {
     return `    // By network ID
-    <NetworkIcon network="${metadata.id}" variant="${variant}" size={${size}}${colorProp} />
+    <NetworkIcon id="${metadata.id}" variant="${variant}" size={${size}}${colorProp} />
 
     // By network name
     <NetworkIcon name="${metadata.name}" variant="${variant}" size={${size}}${colorProp} />`

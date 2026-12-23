@@ -126,7 +126,7 @@ import { TokenIcon, NetworkIcon } from '@web3icons/react/dynamic'
 <TokenIcon symbol="ETH" size={24} variant="branded" />
 
 // Network icon: looks up by network ID
-<NetworkIcon network="ethereum" size={16} variant="mono" />
+<NetworkIcon name="ethereum" size={16} variant="mono" />
 ```
 
 The three variants (branded, mono, background) map to different design contexts:
@@ -182,7 +182,7 @@ function ConnectedWallet({
 }) {
   return (
     <button className="flex items-center gap-2 rounded-lg border border-white/10 px-3 py-2">
-      <WalletIcon wallet={wallet} size={20} variant="branded" />
+      <WalletIcon name={wallet} size={20} variant="branded" />
       <span className="font-mono text-sm">
         {address.slice(0, 6)}...{address.slice(-4)}
       </span>
@@ -247,7 +247,7 @@ function NetworkSelector({
             current === net.id ? 'bg-white/10' : 'hover:bg-white/5'
           }`}
         >
-          <NetworkIcon network={net.id} size={20} variant="branded" />
+          <NetworkIcon name={net.id} size={20} variant="branded" />
           <span>{net.name}</span>
         </button>
       ))}

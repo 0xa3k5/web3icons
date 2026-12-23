@@ -68,15 +68,20 @@ Runtime icon loading based on props. Use when icons are determined at runtime.
 
 > Dynamic components are client-only (`'use client'`) and include all icons in the bundle.
 
+Without a `variant`, a dynamic component shows `mono`, or `branded` if the icon has no `mono`. Use the `background` variant when you don't know the color of the page, because some brand marks are white or black.
+
 ### TokenIcon
 
-Look up token icons by symbol or contract address.
+Look up token icons by symbol, contract address, id, or name. Pass one of them.
 
 ```tsx
 interface TokenIconProps extends IconProps {
   symbol?: string // Token symbol (e.g., "BTC", "ETH")
-  address?: string // Contract address
-  network?: string // Network for address lookup
+  address?: string // Contract address, with a network or chainId
+  network?: string // Network of the address (e.g., "ethereum")
+  chainId?: number | string // Chain ID of the address, instead of network
+  id?: string // Token ID (e.g., "bitcoin")
+  name?: string // Token name (e.g., "Bitcoin")
   fallback?: React.ReactNode | string // Fallback for missing icons
 }
 ```
@@ -85,12 +90,14 @@ interface TokenIconProps extends IconProps {
 
 ### NetworkIcon
 
-Look up network icons by name, chain ID, or CAIP-2 ID.
+Look up network icons by name, chain ID, CAIP-2 ID, or id. Pass one of them.
 
 ```tsx
 interface NetworkIconProps extends IconProps {
-  network?: string // Network name or ID
-  chainId?: number | string // EVM chain ID
+  name?: string // Network name, short name, or ID
+  chainId?: number | string // Chain ID
+  caip2id?: string // CAIP-2 ID (e.g., "eip155:1")
+  id?: string // Network ID
   fallback?: React.ReactNode | string
 }
 ```
@@ -218,7 +225,7 @@ With Tailwind, you can target the `web3icons` class in your global styles:
 
 ## Error Handling
 
-Dynamic components return `null` for missing icons by default. Use the `fallback` prop to customize:
+Dynamic components return `null` for missing icons and variants by default. Use the `fallback` prop to customize:
 
 ```tsx
 // No fallback - renders nothing if not found

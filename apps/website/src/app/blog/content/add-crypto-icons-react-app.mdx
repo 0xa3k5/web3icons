@@ -144,7 +144,7 @@ Dynamic icons accept a `symbol` (for tokens) or an identifier prop instead of be
     {
       label: 'by network',
       preview: <NetworkEthereum variant="branded" size={48} />,
-      content: `import { NetworkIcon } from '@web3icons/react/dynamic'\n\n<NetworkIcon network="ethereum" size={48} variant="branded" />`,
+      content: `import { NetworkIcon } from '@web3icons/react/dynamic'\n\n<NetworkIcon name="ethereum" size={48} variant="branded" />`,
     },
   ]}
 />
@@ -156,13 +156,13 @@ Dynamic icons accept a `symbol` (for tokens) or an identifier prop instead of be
 <TokenIcon symbol="ETH" size={24} variant="branded" />
 
 // Network: look up by network ID
-<NetworkIcon network="ethereum" size={24} variant="branded" />
+<NetworkIcon name="ethereum" size={24} variant="branded" />
 
 // Wallet: look up by wallet ID
-<WalletIcon wallet="metamask" size={24} variant="branded" />
+<WalletIcon name="metamask" size={24} variant="branded" />
 
 // Exchange: look up by exchange ID
-<ExchangeIcon exchange="binance" size={24} variant="branded" />
+<ExchangeIcon name="binance" size={24} variant="branded" />
 ```
 
 ### The trade-off
