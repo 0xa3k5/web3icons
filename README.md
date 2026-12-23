@@ -222,7 +222,7 @@ These properties are used specifically for token icons. Provide one of `symbol`,
 - **`name`**: The name of the token (e.g., `'Bitcoin'`). If two tokens share a name, the first one in `tokens.json` wins.
 - **`address`**: The contract address of the token. Addresses that start with `0x` match in any letter case. _Must be used with the `network` or `chainId` prop._
 - **`network`**: The blockchain network where the token is deployed, as an id from [`networks.json`](https://github.com/0xa3k5/web3icons/blob/main/packages/common/src/metadata/networks.json) (e.g., `'ethereum'`, `'polygon'`) or as the name in `tokens.json` (e.g., `'polygon-pos'`). _Must be used with the `address` prop._
-- **`chainId`**: The chain ID of that network as a number or a string, instead of `network`. _Must be used with the `address` prop._
+- **`chainId`**: The chain ID of that network as a number or a string, instead of `network`. A string can be hex, such as the `'0x89'` that wallets return from `eth_chainId`. _Must be used with the `address` prop._
 
 ### Example Usage
 
@@ -250,7 +250,7 @@ import { TokenIcon } from '@web3icons/react/dynamic'
 Provide one of these.
 
 - **`name`**: The name, short name or id of the network (e.g., `'ethereum'`, `'bsc'`).
-- **`chainId`**: The chain ID as a number or a string (e.g., `56`, `'56'`).
+- **`chainId`**: The chain ID as a number or a string (e.g., `56`, `'56'`, or `'0x38'` as wallets return it from `eth_chainId`).
 - **`caip2id`**: The CAIP-2 ID (e.g., `'eip155:56'`).
 - **`id`**: The id of the network (e.g., `'binance-smart-chain'`).
 

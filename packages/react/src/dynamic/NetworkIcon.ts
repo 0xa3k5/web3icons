@@ -16,7 +16,8 @@ const findNetwork = (
     return { ...query, keys: [...query.keys, `short:${query.text}`] }
   }
   if (chainId) {
-    return findByKey('network', table, `chain:${chainId}`)
+    // Wallets return hex, such as `0x89` for 137, and `Number` reads both.
+    return findByKey('network', table, `chain:${Number(chainId)}`)
   }
   if (caip2id) {
     return findByKey('network', table, `caip2:${caip2id}`.toLowerCase())
