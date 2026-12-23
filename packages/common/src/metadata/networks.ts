@@ -2781,4 +2781,12 @@ export const networks: INetworkMetadata[] = [
     nativeCoinId: 'numbers-protocol',
     variants: ['branded', 'mono', 'background'],
   },
+  {
+    id: 'nano',
+    filePath: 'token:XNO',
+    name: 'Nano',
+    shortName: 'xno',
+    nativeCoinId: 'nano',
+    variants: ['branded', 'mono', 'background'],
+  },
 ]
