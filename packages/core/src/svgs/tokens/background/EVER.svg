@@ -1,15 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24" class="web3icons">
-    <g clip-path="url(#tgEVER__a)">
-        <path fill="url(#tgEVER__b)" d="M24 0H0v24h24z"/>
-        <path fill="#fff" d="M10.091 4 4 10.069h9.931V20L20 13.931V4z"/>
-    </g>
-    <defs>
-        <linearGradient id="tgEVER__b" x1="17.714" x2="4" y1="5.429" y2="20" gradientUnits="userSpaceOnUse">
-            <stop stop-color="#F96829"/>
-            <stop offset=".93" stop-color="#6347F4"/>
-        </linearGradient>
-        <clipPath id="tgEVER__a">
-            <path fill="#fff" d="M0 0h24v24H0z"/>
-        </clipPath>
-    </defs>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24" class="web3icons"><g clip-path="url(#tgEVER__a)"><path fill="url(#tgEVER__b)" d="M24 0H0v24h24z"/><path fill="#fff" d="M10.091 4 4 10.069h9.931V20L20 13.931V4z"/></g><defs><linearGradient id="tgEVER__b" x1="17.714" x2="4" y1="5.429" y2="20" gradientUnits="userSpaceOnUse"><stop stop-color="#F96829"/><stop offset=".93" stop-color="#6347F4"/></linearGradient><clipPath id="tgEVER__a"><path d="M0 0h24v24H0z"/></clipPath></defs></svg>

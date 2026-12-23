@@ -1,12 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24" class="web3icons">
-    <g clip-path="url(#tgBLD__a)">
-        <path fill="#BB2D40" d="M24 0H0v24h24z"/>
-        <path fill="#fff" d="M4 10.36h3.282v3.282H4z"/>
-        <path fill="#fff" fill-rule="evenodd" d="M20 7.077h-9.846v9.846H20zm-3.282 3.282h-3.282v3.282h3.282z" clip-rule="evenodd"/>
-    </g>
-    <defs>
-        <clipPath id="tgBLD__a">
-            <path fill="#fff" d="M0 0h24v24H0z"/>
-        </clipPath>
-    </defs>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24" class="web3icons"><g clip-path="url(#tgBLD__a)"><path fill="#BB2D40" d="M24 0H0v24h24z"/><path fill="#fff" d="M4 10.36h3.282v3.282H4z"/><path fill="#fff" fill-rule="evenodd" d="M20 7.077h-9.846v9.846H20zm-3.282 3.282h-3.282v3.282h3.282z"/></g><defs><clipPath id="tgBLD__a"><path d="M0 0h24v24H0z"/></clipPath></defs></svg>

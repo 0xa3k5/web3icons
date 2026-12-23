@@ -1,6 +1,6 @@
 import { cpus } from 'node:os'
 import * as playwright from 'playwright'
-import type { Page } from 'playwright'
+import type { BrowserContextOptions, Page } from 'playwright'
 
 export type BrowserName = 'chromium' | 'firefox' | 'webkit'
 export type Files = Record<string, string>
@@ -16,8 +16,9 @@ export const openPage = async (
   origin: string,
   files: Files,
   onRequest?: (path: string) => void,
+  options?: BrowserContextOptions,
 ) => {
-  const page = await (await browser.newContext()).newPage()
+  const page = await (await browser.newContext(options)).newPage()
   page.on('pageerror', (error) => console.error(error))
   await page.route('**/*', (route) => {
     const { pathname } = new URL(route.request().url())
@@ -38,6 +39,7 @@ export const spread = async <T, R>(
   items: T[],
   chunkSize: number,
   work: (page: Page, chunk: T[]) => Promise<R[]>,
+  options?: BrowserContextOptions,
 ): Promise<R[]> => {
   const chunks: T[][] = []
   for (let i = 0; i < items.length; i += chunkSize) {
@@ -54,6 +56,8 @@ export const spread = async <T, R>(
           browser,
           `http://worker-${worker}.test`,
           files,
+          undefined,
+          options,
         )
         while (next < chunks.length) {
           const index = next++

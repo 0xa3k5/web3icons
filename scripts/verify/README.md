@@ -21,6 +21,8 @@ bun verify:self-test        # breaks a build on purpose and expects the checks t
 
 A failing check exits with code 1. It prints the first 20 differences and writes all of them to `scripts/verify/.build-cache/reports/`. `size` and `bundle` only measure, so they never fail.
 
+`bun shrink-svgs` uses the same pixel comparison to choose how the `core` build may shorten each icon. See "SVG Optimization Details" in the `CLAUDE.md` of the repo.
+
 ## Options
 
 - `--candidate <git ref>` checks a commit instead of the working tree.
@@ -34,6 +36,7 @@ A failing check exits with code 1. It prints the first 20 differences and writes
 - The first run builds both sides, which takes about two minutes. After that, all checks together take about two minutes. Tarballs stay in `~/.cache/web3icons-verify`, one folder per commit or per state of the working tree, and are safe to delete. Let that build finish before you start a second `bun verify` in the same checkout. A change outside `scripts/verify` triggers a new build of the candidate.
 - Builds run in a temporary copy, because the caches in a checkout don't notice changes to the build scripts.
 - `render` draws the strings from `core` at 24, 48, 256 and 1024 px, and the React components at 24 and 256 px. It also compares the attributes of the `svg` element. It sets `color`, so a `mono` icon that lost `currentColor` fails.
+- `render` also puts the same markup into a page, at sizes, positions and pixel densities that fall between pixels, and compares screenshots. An image always starts on a whole pixel, which hides differences at the edges.
 - `render` follows every way to import an icon: the package root, the `svgs` object, the grouped exports, the direct paths and `dynamicIconImports`. It draws identical markup once and reports a difference under every name it has.
 - `ids` fails when two different drawings share an id, even if it names the same content in both: if the first icon on a page is hidden, some browsers draw the second one without its gradient. This rule looks at the candidate alone, because `main` fails it. Icons that use one SVG file, such as a testnet and its mainnet, may share ids, but no pair may share more than on `main`.
 - `api` ignores source maps in `core`, although the `./svgs/*` exports make them importable. New entry points are listed and don't fail.

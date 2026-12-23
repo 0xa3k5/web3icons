@@ -52,6 +52,9 @@ bun delete-icons
 # Check for missing metadata
 bun check-missing
 
+# Make new or changed icons smaller without changing a pixel
+bun shrink-svgs
+
 # Validate SVG files
 bun validate-svgs
 bun validate-filenames
@@ -390,6 +393,14 @@ SVG optimization is handled by `scripts/build-scripts/core/core-optimize-svgs.ts
 3. Merge paths where possible
 4. Prefix all IDs to avoid conflicts when multiple SVGs are on the same page
 5. Convert style strings to camelCase objects for JSX compatibility
+
+**Smaller icons with the same pixels** (`scripts/utils/svg-reduction.ts`):
+
+After SVGO, the build removes what has no effect: `clip-rule` outside clip paths, `fill` inside them, repeated gradients and line breaks. It does this for the icons listed in `scripts/build-scripts/core/reduced-svgs.json`. An icon that isn't listed, or whose raw SVG changed since, keeps the SVGO output.
+
+`bun shrink-svgs` adds the icons that are missing or changed to that file. It compares the smaller SVG with the SVGO output in Chromium, Firefox and WebKit, as an image at 12 sizes from 16 to 1024 px and inline in a page in 6 layouts, most of them between pixels. It lists the icon only if no pixel differs, then rebuilds the SVGs. After a change to the optimizer, start with an empty list, `{}`, to check every icon again.
+
+It needs the browsers from the setup in `scripts/verify/README.md`. A normal build doesn't.
 
 **Incremental Build Cache**:
 

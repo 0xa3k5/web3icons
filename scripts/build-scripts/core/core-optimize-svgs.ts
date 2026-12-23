@@ -13,8 +13,10 @@ import {
 } from '../../constants'
 import {
   ensureDirectoryExists,
-  optimizeSvg,
-  addWeb3IconsClass,
+  hashSvg,
+  loadReducedSvgs,
+  optimizeIcon,
+  reduceSvg,
 } from '../../utils'
 import { TVariant } from '@web3icons/common'
 import {
@@ -25,17 +27,12 @@ import {
   isIncrementalEnabled,
 } from '../../utils/build-cache'
 
-const VARIANT_LETTERS: Record<TVariant, string> = {
-  branded: 'b',
-  mono: 'm',
-  background: 'g',
-}
-
 export async function optimizeSVGs() {
   console.log('Optimizing SVGs...')
   const startTime = performance.now()
   const incrementalEnabled = isIncrementalEnabled()
   const cache = incrementalEnabled ? loadCache() : {}
+  const reducedSvgs = loadReducedSvgs()
 
   if (incrementalEnabled) {
     console.log('→ Incremental build enabled')
@@ -85,12 +82,12 @@ export async function optimizeSVGs() {
     }
 
     const svgContent = await fs.promises.readFile(svgFilePath, 'utf-8')
-    // An id counts for the whole page, so icons that share a file name across
-    // types or variants need different ones. `tbBTC` is the branded token.
-    const typeLetter = path.basename(sourceDir)[0]
-    const idPrefix = `${typeLetter}${VARIANT_LETTERS[variant]}${baseName}`
-    const optimizedSVG = optimizeSvg(svgContent, idPrefix)
-    const finalSVG = addWeb3IconsClass(optimizedSVG)
+    const icon = `${path.basename(sourceDir)}/${variant}/${baseName}`
+    const optimizedSVG = optimizeIcon(icon, svgContent)
+    const finalSVG =
+      reducedSvgs[icon] === hashSvg(svgContent)
+        ? reduceSvg(optimizedSVG)
+        : optimizedSVG
     await fs.promises.writeFile(outputPath, finalSVG)
 
     if (incrementalEnabled) {
@@ -159,3 +156,5 @@ export async function optimizeSVGs() {
     `✓ SVG optimization completed in ${((endTime - startTime) / 1000).toFixed(2)}s`,
   )
 }
+
+if (import.meta.main) await optimizeSVGs()

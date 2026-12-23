@@ -7,6 +7,7 @@ import type {
   RenderJob,
 } from './browser/render-page.ts'
 import { loadComponents, loadSvgs } from './icons.ts'
+import { compareInline } from './inline.ts'
 import type { Install } from './packages.ts'
 import { type Result, saveReport } from './report.ts'
 
@@ -27,7 +28,7 @@ export interface RenderOptions {
   changed?: boolean
 }
 
-export const compareRenders = async (
+const compareImages = async (
   browser: BrowserName,
   jobs: RenderJob[],
 ): Promise<RenderFailure[]> => {
@@ -41,6 +42,14 @@ export const compareRenders = async (
     page.evaluate((jobs) => window.compareAll(jobs), chunk),
   )
 }
+
+export const compareRenders = async (
+  browser: BrowserName,
+  jobs: RenderJob[],
+) => [
+  ...(await compareImages(browser, jobs)),
+  ...(await compareInline(browser, jobs)),
+]
 
 const pair = (
   reference: Map<string, string>,

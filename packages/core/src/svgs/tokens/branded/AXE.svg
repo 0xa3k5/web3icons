@@ -1,13 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24" class="web3icons">
-    <path fill="#6D47EC" d="M11.91 10.773 7.33 3l4.579 4.804L16.742 3z"/>
-    <path fill="#193FE0" d="M12.017 10.61 16.742 3l-1.716 1.71zM9.13 4.884 7.331 3l4.5 7.633z"/>
-    <path fill="#3052F1" d="M11.91 13.227 7.33 21l4.579-4.804L16.742 21z"/>
-    <path fill="#193FE0" d="M12.017 13.39 16.742 21l-1.716-1.71-3.01-5.906zM9.13 19.116 7.331 21l4.5-7.633z"/>
-    <path fill="url(#tbAXE__a)" d="M7.742 12.05 3 7.248l4.09-4.145 4.87 7.683 4.95-7.683L21 7.247l-4.742 4.804L21 16.854 16.91 21l-4.95-7.706L7.09 21 3 16.854z"/>
-    <defs>
-        <linearGradient id="tbAXE__a" x1="12" x2="12" y1="3.102" y2="21" gradientUnits="userSpaceOnUse">
-            <stop stop-color="#DD76F9"/>
-            <stop offset="1" stop-color="#00C1E3"/>
-        </linearGradient>
-    </defs>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24" class="web3icons"><path fill="#6D47EC" d="M11.91 10.773 7.33 3l4.579 4.804L16.742 3z"/><path fill="#193FE0" d="M12.017 10.61 16.742 3l-1.716 1.71zM9.13 4.884 7.331 3l4.5 7.633z"/><path fill="#3052F1" d="M11.91 13.227 7.33 21l4.579-4.804L16.742 21z"/><path fill="#193FE0" d="M12.017 13.39 16.742 21l-1.716-1.71-3.01-5.906zM9.13 19.116 7.331 21l4.5-7.633z"/><path fill="url(#tbAXE__a)" d="M7.742 12.05 3 7.248l4.09-4.145 4.87 7.683 4.95-7.683L21 7.247l-4.742 4.804L21 16.854 16.91 21l-4.95-7.706L7.09 21 3 16.854z"/><defs><linearGradient id="tbAXE__a" x1="12" x2="12" y1="3.102" y2="21" gradientUnits="userSpaceOnUse"><stop stop-color="#DD76F9"/><stop offset="1" stop-color="#00C1E3"/></linearGradient></defs></svg>

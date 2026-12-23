@@ -50,6 +50,12 @@ const BREAKS: Record<'render' | 'api' | 'props' | 'lookups' | 'ids', Break[]> =
         expected: /^TokenBrandedSOL at 24 px .* different pixels/,
       },
       {
+        name: 'a removed clip path around the whole icon',
+        file: 'core/dist/svgs/tokens/background/BTC.svg.js',
+        replace: [/ clip-path="[^"]*"/, ''],
+        expected: /^tokens\/background\/BTC .* different pixels inline/,
+      },
+      {
         name: 'an import path that returns another icon than the package root',
         file: 'react/package.json',
         replace: [
@@ -240,7 +246,7 @@ for (const { name, file, replace } of Object.values(BREAKS).flat()) {
 
 const icons = [
   ...['tokens/branded/BTC', 'tokens/mono/BTC', 'TokenBTC'],
-  ...['TokenBrandedSOL', 'TokenSOL'],
+  ...['tokens/background/BTC', 'TokenBrandedSOL', 'TokenSOL'],
 ]
 const results = {
   render: await render(reference, broken, { icons }),
