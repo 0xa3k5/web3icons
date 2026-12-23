@@ -11,11 +11,7 @@ import {
   SVG_EXCHANGES_OUT_DIR,
   SVG_EXCHANGES_SRC_DIR,
 } from '../../constants'
-import {
-  ensureDirectoryExists,
-  optimizeSvg,
-  addWeb3IconsClass,
-} from '../../utils'
+import { ensureDirectoryExists, optimizeIcon, reduceSvg } from '../../utils'
 import { TVariant } from '@web3icons/common'
 import {
   loadCache,
@@ -79,8 +75,8 @@ export async function optimizeSVGs() {
     }
 
     const svgContent = await fs.promises.readFile(svgFilePath, 'utf-8')
-    const optimizedSVG = optimizeSvg(svgContent, baseName)
-    const finalSVG = addWeb3IconsClass(optimizedSVG)
+    const icon = `${path.basename(sourceDir)}/${variant}/${baseName}`
+    const finalSVG = reduceSvg(optimizeIcon(icon, svgContent))
     await fs.promises.writeFile(outputPath, finalSVG)
 
     if (incrementalEnabled) {

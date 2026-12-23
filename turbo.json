@@ -6,7 +6,7 @@
       "dependsOn": ["^build"],
       "inputs": [
         "src/**",
-        "raw-svgs/**",
+        "$TURBO_ROOT$/raw-svgs/**",
         "tsconfig.json",
         "tsup.config.ts",
         "package.json"
@@ -19,12 +19,21 @@
       "inputs": [
         "src/**",
         "../core/src/svgs/**",
+        "../../scripts/build-scripts/react/**",
         "tsconfig.json",
         "tsup.config.ts",
         "package.json"
       ],
       "outputs": ["dist/**"],
       "cache": true
+    },
+    "check-types": {
+      "dependsOn": ["build"],
+      "cache": false
+    },
+    "test": {
+      "dependsOn": ["build"],
+      "cache": false
     },
     "lint": {
       "dependsOn": ["^lint"],

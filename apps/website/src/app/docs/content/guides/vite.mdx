@@ -148,25 +148,7 @@ function TokenList({ symbols }: { symbols: string[] }) {
 
 ### Manual Chunks
 
-Configure Vite to separate icon bundles:
-
-```typescript
-// vite.config.ts
-
-export default defineConfig({
-  plugins: [react()],
-  build: {
-    rollupOptions: {
-      output: {
-        manualChunks: {
-          web3icons: ['@web3icons/react'],
-          'web3icons-dynamic': ['@web3icons/react/dynamic'],
-        },
-      },
-    },
-  },
-})
-```
+Vite already puts each dynamic icon in its own chunk, and the browser loads only the ones you render. If you use dynamic components, keep `@web3icons/react` out of `manualChunks`, and out of a `vendor` chunk for all of `node_modules`. Otherwise Vite puts every icon in that chunk, about 11 MB, and loads it up front.
 
 ## TypeScript Configuration
 

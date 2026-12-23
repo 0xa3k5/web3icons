@@ -1,8 +1,9 @@
 'use client'
 import { createElement, forwardRef } from 'react'
 import type { WalletIconProps } from '../types.js'
-import { findWallet } from '../utils/index.js'
 import DynamicIcon from './DynamicIcon.js'
+import table from './tables/wallets/index.js'
+import { findByName } from './lookup.js'
 
 /**
  * @component @name WalletIcon
@@ -16,18 +17,10 @@ import DynamicIcon from './DynamicIcon.js'
  * @returns {JSX.Element} Element for the WalletIcon component.
  */
 export const WalletIcon = forwardRef<SVGSVGElement, WalletIconProps>(
-  ({ name, id, size, className, variant = 'mono', color, fallback }, ref) => {
-    const metadata = findWallet(name ? { name } : { id })
-    return createElement(DynamicIcon, {
-      type: 'wallet',
-      metadata,
-      className,
-      color,
-      fallback,
-      ref,
-      size,
-      variant,
-    })
+  ({ name, id, ...props }, ref) => {
+    const text = name || id
+    const query = text ? findByName('wallet', table, text) : undefined
+    return createElement(DynamicIcon, { ...props, query, ref })
   },
 )
 

@@ -26,6 +26,12 @@ export const JSX_NETWORKS_OUT_DIR = path.resolve(JSX_BASE_DIR, 'networks')
 export const JSX_WALLETS_OUT_DIR = path.resolve(JSX_BASE_DIR, 'wallets')
 export const JSX_EXCHANGES_OUT_DIR = path.resolve(JSX_BASE_DIR, 'exchanges')
 
+// lookup tables of the dynamic components
+export const LOOKUP_TABLES_OUT_DIR = path.resolve(
+  ROOT_REACT,
+  'src/dynamic/tables',
+)
+
 const METADATA_DIR = path.resolve(ROOT_COMMON, 'src/metadata')
 export const TOKENS_METADATA_PATH = path.resolve(METADATA_DIR, 'tokens.json')
 export const NETWORKS_METADATA_PATH = path.resolve(

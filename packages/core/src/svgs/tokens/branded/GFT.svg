@@ -1,9 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24" class="web3icons">
-    <path fill="#DFF8DA" d="m12 3.895 7.205 4.05v8.11l-7.2 4.05-7.21-4.05v-8.11L12 3.9z"/>
-    <path fill="#3B896A" d="m6.49 12.745-2.15-2.46 3.816-.72z"/>
-    <path fill="#4ED9AB" d="M8 17.8v-5.665l4.185-7.455 3.55 6.95z"/>
-    <path fill="#3B896A" d="m16.795 17.916-4.69-2.63 3.79-2.89z"/>
-    <path fill="#4CDAC7" d="M16.045 11.345 14.6 8.52l4.28.915z"/>
-    <path fill="#4ED9AB" d="M7.35 11.71 5.2 9.25l3.816-.72z"/>
-    <path fill="#4EDBC8" fill-rule="evenodd" d="M20 7.5 12 3 4 7.5v9l8 4.5 8-4.5zm-1 .545-7-3.96-7 3.96v7.905l7 3.96 7-3.96z" clip-rule="evenodd"/>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24" class="web3icons"><path fill="#DFF8DA" d="m12 3.895 7.205 4.05v8.11l-7.2 4.05-7.21-4.05v-8.11L12 3.9z"/><path fill="#3B896A" d="m6.49 12.745-2.15-2.46 3.816-.72z"/><path fill="#4ED9AB" d="M8 17.8v-5.665l4.185-7.455 3.55 6.95z"/><path fill="#3B896A" d="m16.795 17.916-4.69-2.63 3.79-2.89z"/><path fill="#4CDAC7" d="M16.045 11.345 14.6 8.52l4.28.915z"/><path fill="#4ED9AB" d="M7.35 11.71 5.2 9.25l3.816-.72z"/><path fill="#4EDBC8" fill-rule="evenodd" d="M20 7.5 12 3 4 7.5v9l8 4.5 8-4.5zm-1 .545-7-3.96-7 3.96v7.905l7 3.96 7-3.96z"/></svg>

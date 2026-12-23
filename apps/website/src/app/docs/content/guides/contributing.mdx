@@ -195,7 +195,11 @@ Use `bun add-metadata` to add entries that share existing icons.
 | `bun delete-icons`       | Remove icons and their metadata                  |
 | `bun check-missing`      | Find icons without metadata                      |
 | `bun validate-svgs`      | Validate SVG files                               |
-| `bun validate-filenames` | Check filename conventions                       |
+| `bun validate-filenames` | Find metadata without icons                      |
+| `bun check-types`        | Check the types of the packages                  |
+| `bun run test`           | Test the dynamic React components                |
+
+Every pull request runs the last five commands. Run `bun build:common` before `bun validate-filenames`.
 
 ## Build Commands
 

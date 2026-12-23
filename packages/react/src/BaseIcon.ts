@@ -19,6 +19,7 @@ export const BaseIcon = forwardRef<
         src: fallback,
         width: size,
         height: size,
+        ...(props as React.ImgHTMLAttributes<HTMLImageElement>),
       })
     }
     return createElement(Fragment, null, fallback)

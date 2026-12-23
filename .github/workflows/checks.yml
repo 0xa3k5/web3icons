@@ -1,0 +1,69 @@
+name: Checks
+
+on: pull_request
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  icons:
+    name: Icons and metadata
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Check out
+        uses: actions/checkout@v4
+
+      - name: Install Bun
+        uses: oven-sh/setup-bun@v2
+        with:
+          bun-version-file: package.json
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 24
+
+      - name: Install dependencies
+        run: bun install --frozen-lockfile
+
+      - name: Validate SVGs
+        run: bun validate-svgs
+
+      - name: Find SVGs without metadata
+        run: bun check-missing --ci
+
+      - name: Build metadata
+        run: bunx turbo build --filter=@web3icons/common
+
+      - name: Find metadata without SVGs
+        run: bun validate-filenames
+
+  packages:
+    name: Types and tests
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Check out
+        uses: actions/checkout@v4
+
+      - name: Install Bun
+        uses: oven-sh/setup-bun@v2
+        with:
+          bun-version-file: package.json
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 24
+
+      - name: Install dependencies
+        run: bun install --frozen-lockfile
+
+      # One command, because a second one would build the packages again.
+      - name: Check types and test
+        run: bunx turbo check-types test --filter='./packages/*' --continue=dependencies-successful
