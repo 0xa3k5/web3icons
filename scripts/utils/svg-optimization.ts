@@ -1,7 +1,7 @@
 import { optimize } from 'svgo'
 import * as cheerio from 'cheerio'
 import type { TVariant } from '@web3icons/common'
-import { toCamelCase } from './naming-conventions.ts'
+import { toCamelCase } from './naming-conventions'
 
 const VARIANT_LETTERS: Record<TVariant, string> = {
   branded: 'b',

@@ -11,13 +11,7 @@ import {
   SVG_EXCHANGES_OUT_DIR,
   SVG_EXCHANGES_SRC_DIR,
 } from '../../constants'
-import {
-  ensureDirectoryExists,
-  hashSvg,
-  loadReducedSvgs,
-  optimizeIcon,
-  reduceSvg,
-} from '../../utils'
+import { ensureDirectoryExists, optimizeIcon, reduceSvg } from '../../utils'
 import { TVariant } from '@web3icons/common'
 import {
   loadCache,
@@ -32,7 +26,6 @@ export async function optimizeSVGs() {
   const startTime = performance.now()
   const incrementalEnabled = isIncrementalEnabled()
   const cache = incrementalEnabled ? loadCache() : {}
-  const reducedSvgs = loadReducedSvgs()
 
   if (incrementalEnabled) {
     console.log('→ Incremental build enabled')
@@ -83,11 +76,7 @@ export async function optimizeSVGs() {
 
     const svgContent = await fs.promises.readFile(svgFilePath, 'utf-8')
     const icon = `${path.basename(sourceDir)}/${variant}/${baseName}`
-    const optimizedSVG = optimizeIcon(icon, svgContent)
-    const finalSVG =
-      reducedSvgs[icon] === hashSvg(svgContent)
-        ? reduceSvg(optimizedSVG)
-        : optimizedSVG
+    const finalSVG = reduceSvg(optimizeIcon(icon, svgContent))
     await fs.promises.writeFile(outputPath, finalSVG)
 
     if (incrementalEnabled) {
@@ -156,5 +145,3 @@ export async function optimizeSVGs() {
     `✓ SVG optimization completed in ${((endTime - startTime) / 1000).toFixed(2)}s`,
   )
 }
-
-if (import.meta.main) await optimizeSVGs()

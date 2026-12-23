@@ -1,22 +1,26 @@
-import { createHash } from 'node:crypto'
-import { readFileSync } from 'node:fs'
-import * as path from 'node:path'
-import { type CustomPlugin, optimize } from 'svgo'
+import { type CustomPlugin, optimize, type XastElement } from 'svgo'
 
-export const REDUCED_SVGS_PATH = path.join(
-  import.meta.dirname,
-  '../build-scripts/core/reduced-svgs.json',
-)
+const hasClipPath = (node: XastElement): boolean =>
+  node.name === 'clipPath' ||
+  node.children.some((child) => child.type === 'element' && hasClipPath(child))
 
-/** Only the outline of a clip path counts, and only there `clip-rule` does. */
+/**
+ * Only the outline of a clip path counts, and only there `clip-rule` does.
+ * Children inherit `clip-rule`, and `<use>` can draw a shape with an id both
+ * inside a clip path and outside it, so those elements keep their attributes.
+ */
 const cleanClipPaths: CustomPlugin = {
   name: 'cleanClipPaths',
   fn: () => ({
     element: {
-      enter: ({ attributes }, parent) => {
-        const inClipPath =
-          parent.type === 'element' && parent.name === 'clipPath'
-        delete attributes[inClipPath ? 'fill' : 'clip-rule']
+      enter: (node, parent) => {
+        const { attributes } = node
+        if (attributes.id && node.name !== 'clipPath') return
+        if (parent.type === 'element' && parent.name === 'clipPath') {
+          delete attributes.fill
+        } else if (!hasClipPath(node)) {
+          delete attributes['clip-rule']
+        }
       },
     },
   }),
@@ -66,13 +70,3 @@ export const reduceSvg = (svg: string) =>
       'removeUselessDefs',
     ],
   }).data
-
-export const hashSvg = (raw: string) =>
-  createHash('sha1').update(raw).digest('hex').slice(0, 8)
-
-/**
- * The icons that `bun shrink-svgs` compared, such as `tokens/branded/BTC`, with
- * a hash of the raw SVG. An icon with another raw SVG has to be compared again.
- */
-export const loadReducedSvgs = (): Record<string, string> =>
-  JSON.parse(readFileSync(REDUCED_SVGS_PATH, 'utf8'))

@@ -6,7 +6,7 @@
       "dependsOn": ["^build"],
       "inputs": [
         "src/**",
-        "raw-svgs/**",
+        "$TURBO_ROOT$/raw-svgs/**",
         "tsconfig.json",
         "tsup.config.ts",
         "package.json"

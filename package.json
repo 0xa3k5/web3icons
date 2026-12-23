@@ -23,7 +23,6 @@
     "cdn:sync": "bun ./scripts/sync-to-r2.ts",
     "verify": "bun install --cwd scripts/verify --frozen-lockfile --silent && node ./scripts/verify/index.ts",
     "verify:self-test": "bun install --cwd scripts/verify --frozen-lockfile --silent && node ./scripts/verify/self-test.ts",
-    "shrink-svgs": "bun install --cwd scripts/verify --frozen-lockfile --silent && node --no-warnings ./scripts/verify/shrink-svgs.ts && INCREMENTAL=false bun ./scripts/build-scripts/core/core-optimize-svgs.ts",
     "validate-svgs": "bun ./scripts/maintenance/validate-svgs.ts",
     "validate-filenames": "bun ./scripts/cli/validate-filenames.ts",
     "trace-to-svg": "bun ./scripts/cli/trace-png-to-svg.ts",

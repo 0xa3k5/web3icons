@@ -43,10 +43,7 @@ const compareImages = async (
   )
 }
 
-export const compareRenders = async (
-  browser: BrowserName,
-  jobs: RenderJob[],
-) => [
+const compareRenders = async (browser: BrowserName, jobs: RenderJob[]) => [
   ...(await compareImages(browser, jobs)),
   ...(await compareInline(browser, jobs)),
 ]

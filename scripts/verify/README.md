@@ -21,8 +21,6 @@ bun verify:self-test        # breaks a build on purpose and expects the checks t
 
 A failing check exits with code 1. It prints the first 20 differences and writes all of them to `scripts/verify/.build-cache/reports/`. `size` and `bundle` only measure, so they never fail.
 
-`bun shrink-svgs` uses the same pixel comparison to choose how the `core` build may shorten each icon. See "SVG Optimization Details" in the `CLAUDE.md` of the repo.
-
 ## Options
 
 - `--candidate <git ref>` checks a commit instead of the working tree.
