@@ -45,6 +45,7 @@
     "build": "bun run clean && bun run pre-build && rollup -c && bun format",
     "pre-build": "cd ../../scripts/build-scripts/core && bun core.pre-build.ts",
     "lint": "eslint ./src --ext .ts",
+    "check-types": "tsc --noEmit",
     "format": "prettier --write \"**/*.{ts,js,md,json}\" \"!dist\" --log-level error",
     "clean": "rm -rf dist"
   },

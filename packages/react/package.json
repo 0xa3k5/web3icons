@@ -55,6 +55,7 @@
     "build": "bun clean && (cd ../../scripts/build-scripts/react && bun react.pre-build.ts) && rollup -c && rollup -c rollup.dynamic.config.mjs && bun format",
     "dev": "bun run build -- --watch",
     "lint": "eslint ./src --ext .ts,.tsx",
+    "check-types": "tsc --noEmit",
     "test": "tsc -p test && bun test",
     "format": "prettier --write \"**/*.{ts,tsx,js,jsx,md,mdx,json}\" \"!dist\" \"!dynamicIconImports.js\" \"!src/icons\" --log-level error",
     "clean": "rm -rf dist"
