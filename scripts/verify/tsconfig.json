@@ -1,0 +1,17 @@
+{
+  "extends": "../../tsconfig.json",
+  "compilerOptions": {
+    "allowImportingTsExtensions": true,
+    "jsx": "react-jsx",
+    "noEmit": true,
+    "declaration": false,
+    "declarationMap": false,
+    "types": ["node"],
+    "paths": {
+      "reference": ["../../packages/react/src/dynamic/index.ts"],
+      "candidate": ["../../packages/react/src/dynamic/index.ts"]
+    }
+  },
+  "include": ["*.ts", "browser/*"],
+  "exclude": ["fixtures"]
+}

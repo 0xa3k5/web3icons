@@ -58,7 +58,7 @@ const getAvailableVariants = (
 }
 
 export function generateSvgModule() {
-  let fileContent = '/* Generated */\n'
+  let fileContent = '/* Generated */\ntype Svg = { readonly default: string }\n'
 
   // Store entries organized by metadata type and variant
   const entriesByType: Record<
@@ -141,7 +141,7 @@ export function generateSvgModule() {
     for (const variant of variants) {
       svgObjectContent += `    ${variant}: {\n`
       for (const entry of entriesByType[type][variant]) {
-        svgObjectContent += `      '${entry.key}': ${entry.importName},\n`
+        svgObjectContent += `      '${entry.key}': ${entry.importName} as Svg,\n`
       }
       svgObjectContent += `    },\n`
     }

@@ -29,16 +29,4 @@ const mainEntry = createESMConfig({
 mainEntry.plugins.push(preserveDirectivesPlugin);
 mainEntry.onwarn = onwarn;
 
-// Dynamic components entry point
-// Mark dynamicIconImports as external to avoid bundling all icons
-const dynamicEntry = createESMConfig({
-  input: 'src/dynamic/index.ts',
-  outputDir: 'dist',
-  external: [...external, '@web3icons/react/dynamicIconImports'],
-  generateDeclarations: false,
-});
-
-dynamicEntry.plugins.push(preserveDirectivesPlugin);
-dynamicEntry.onwarn = onwarn;
-
 export default [mainEntry];

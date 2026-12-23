@@ -1,15 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24" class="web3icons">
-    <g clip-path="url(#NFTB__a)">
-        <path fill="url(#NFTB__b)" d="M24 0H0v24h24z"/>
-        <path fill="#fff" d="M16.8 18.933V20H7.2v-1.067zM16.8 4v13.867H7.2V4zm-1.067 1.067H8.267V16.8h7.467z"/>
-    </g>
-    <defs>
-        <linearGradient id="NFTB__b" x1="10.597" x2="17.179" y1="4.715" y2="12.96" gradientUnits="userSpaceOnUse">
-            <stop stop-color="#18D3FD"/>
-            <stop offset="1" stop-color="#DE04FF"/>
-        </linearGradient>
-        <clipPath id="NFTB__a">
-            <path fill="#fff" d="M0 0h24v24H0z"/>
-        </clipPath>
-    </defs>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24" class="web3icons"><g clip-path="url(#tgNFTB__a)"><path fill="url(#tgNFTB__b)" d="M24 0H0v24h24z"/><path fill="#fff" d="M16.8 18.933V20H7.2v-1.067zM16.8 4v13.867H7.2V4zm-1.067 1.067H8.267V16.8h7.467z"/></g><defs><linearGradient id="tgNFTB__b" x1="10.597" x2="17.179" y1="4.715" y2="12.96" gradientUnits="userSpaceOnUse"><stop stop-color="#18D3FD"/><stop offset="1" stop-color="#DE04FF"/></linearGradient><clipPath id="tgNFTB__a"><path d="M0 0h24v24H0z"/></clipPath></defs></svg>

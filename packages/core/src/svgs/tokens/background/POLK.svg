@@ -1,14 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24" class="web3icons">
-    <g clip-path="url(#POLK__a)">
-        <path fill="#fff" d="M24 0H0v24h24z"/>
-        <path fill="#5751FB" d="M18.737 12 12 20l1.797-10.222z"/>
-        <path fill="#3033BE" d="m12 20-6.737-8 8.534-2.222z"/>
-        <path fill="#51A0FC" d="m18.737 12-4.94-2.222L12 4z"/>
-        <path fill="#5751FB" d="m12 4-6.737 8 8.535-2.222z"/>
-    </g>
-    <defs>
-        <clipPath id="POLK__a">
-            <path fill="#fff" d="M0 0h24v24H0z"/>
-        </clipPath>
-    </defs>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24" class="web3icons"><g clip-path="url(#tgPOLK__a)"><path fill="#fff" d="M24 0H0v24h24z"/><path fill="#5751FB" d="M18.737 12 12 20l1.797-10.222z"/><path fill="#3033BE" d="m12 20-6.737-8 8.534-2.222z"/><path fill="#51A0FC" d="m18.737 12-4.94-2.222L12 4z"/><path fill="#5751FB" d="m12 4-6.737 8 8.535-2.222z"/></g><defs><clipPath id="tgPOLK__a"><path d="M0 0h24v24H0z"/></clipPath></defs></svg>

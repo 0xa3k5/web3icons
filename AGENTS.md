@@ -64,13 +64,6 @@ bun validate-filenames
 bun generate-icons-md
 ```
 
-### Publishing
-
-```bash
-# Sync to CDN (R2)
-bun cdn:sync
-```
-
 ## Architecture
 
 ### Monorepo Structure
@@ -127,6 +120,9 @@ Pre-build steps (`scripts/build-scripts/react/react.pre-build.ts`):
    - Creates `Token{Symbol}`, `Network{Name}`, `Wallet{Name}`, `Exchange{Name}` components
    - Located in `packages/react/src/icons/`
 2. **Generate index.ts**: Exports all React components
+3. **Generate dynamicIconImports.js**: One `import()` per component, for users who import that file directly
+4. **Generate lookup tables**: What `TokenIcon`, `NetworkIcon`, `WalletIcon` and `ExchangeIcon` use to find an icon
+   - Located in `packages/react/src/dynamic/tables/`
 
 ### Icon Workflow
 
@@ -252,6 +248,7 @@ Metadata files are the source of truth stored as JSON in `packages/common/src/me
 - `scripts/build-scripts/core/core-optimize-svgs.ts`: SVG optimization with SVGO + incremental build caching
 - `scripts/build-scripts/core/core-generate-svgs-module.ts`: Generates svg-module.ts with all icon imports
 - `scripts/build-scripts/react/react-generate-components.ts`: Converts SVGs → React components using SVGR
+- `scripts/build-scripts/react/react-generate-lookup-tables.ts`: Generates the lookup tables of the dynamic components from the metadata
 - `scripts/maintenance/generate-icons-md.ts`: Generates docs/icons.md documentation table
 - `scripts/utils/svg-optimization.ts`: SVGO configuration and SVG processing utilities
 - `scripts/utils/build-cache.ts`: Incremental build cache system for faster rebuilds
@@ -325,11 +322,12 @@ import { TokenIcon } from '@web3icons/react/dynamic'
 />
 ```
 
-**Lookup logic** (`packages/react/src/utils/find-metadata.ts`):
+**Lookup logic** (`packages/react/src/dynamic/`):
 
 1. If `symbol` provided: Case-insensitive match on symbol field
-2. If `address` + `network`: Matches contract address in addresses object
-3. Returns `ITokenMetadata | undefined`
+2. If `address` + `network`: Exact match on both
+
+The components don't import the metadata. The build turns it into tables that lead from a key, such as a symbol, to the `import()` of the icon. Each table is split into parts of about 100 entries, and a hash of the key decides the part. So a component loads one part and one icon. Each icon has one `import()`, in the entry of its symbol or of its first id. Every other key, such as an address or a chain ID, holds the position of that entry, so it can take one more part. Don't give each key its own `import()`: `next dev` with webpack walks the whole package once per `import()` after every edit.
 
 #### NetworkIcon Component
 
@@ -374,7 +372,7 @@ SVG optimization is handled by `scripts/build-scripts/core/core-optimize-svgs.ts
 **Configuration** (`scripts/utils/svg-optimization.ts`):
 
 - `removeViewBox: false` - Preserves viewBox for proper scaling
-- `prefixIds: true` - Prefixes IDs with icon name to prevent conflicts
+- `prefixIds` - Prefixes IDs with a letter for the type, a letter for the variant (`b`, `m`, or `g` for background) and the file name, such as `tbBTC__a`, so every SVG has its own
 - `multipass: true` - Multiple optimization passes for better compression
 - `js2svg: { pretty: true }` - Pretty-printed output
 
@@ -385,6 +383,10 @@ SVG optimization is handled by `scripts/build-scripts/core/core-optimize-svgs.ts
 3. Merge paths where possible
 4. Prefix all IDs to avoid conflicts when multiple SVGs are on the same page
 5. Convert style strings to camelCase objects for JSX compatibility
+
+**Smaller icons with the same pixels** (`scripts/utils/svg-reduction.ts`):
+
+After SVGO, the build removes what has no effect from every icon: `clip-rule` outside clip paths, `fill` inside them, repeated gradients and line breaks. It needs no extra command for a new icon. After a change to this step, run `bun verify render --browsers chromium,firefox,webkit` to check that no pixel changes.
 
 **Incremental Build Cache**:
 
