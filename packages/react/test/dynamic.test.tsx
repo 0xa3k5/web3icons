@@ -122,7 +122,7 @@ describe('TokenIcon by address', () => {
     )
   })
 
-  test.each([137, '137'])('chain ID %p', (chainId) =>
+  test.each([137, '137', '0x89'])('chain ID %p', (chainId) =>
     expectIcon(
       <TokenIcon address={INCH_ON_POLYGON} chainId={chainId} />,
       <Token1INCH variant="mono" />,
@@ -159,7 +159,7 @@ describe('TokenIcon by address', () => {
 })
 
 describe('NetworkIcon by chain ID', () => {
-  test.each([137, '137'])('%p', (chainId) =>
+  test.each([137, '137', '0x89', '0X89'])('%p', (chainId) =>
     expectIcon(
       <NetworkIcon chainId={chainId} />,
       <NetworkPolygon variant="mono" />,
@@ -175,6 +175,9 @@ describe('NetworkIcon by chain ID', () => {
       <NetworkEos variant="mono" />,
     )
   })
+  test.each(['0x', '0x0', 'polygon'])('%p finds nothing', (chainId) =>
+    expectFallback(<NetworkIcon chainId={chainId} fallback={<b />} />),
+  )
 })
 
 describe('an icon that changes to an unknown one shows the fallback', () => {

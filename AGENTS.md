@@ -359,7 +359,7 @@ import { NetworkIcon } from '@web3icons/react/dynamic'
 **Lookup logic**:
 
 1. If `name`: Matches against `id` (kebab-case), `name`, or `shortName` (case-insensitive)
-2. If `chainId`: Exact match on chainId field, as a number or a string
+2. If `chainId`: Exact match on chainId field, as a number or as a string in decimal or hex
 3. If `caip2id`: Exact match on caip2id field
 4. If `id`: Matches id or name
 

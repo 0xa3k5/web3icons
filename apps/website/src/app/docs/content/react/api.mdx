@@ -79,7 +79,7 @@ interface TokenIconProps extends IconProps {
   symbol?: string // Token symbol (e.g., "BTC", "ETH")
   address?: string // Contract address, with a network or chainId
   network?: string // Network of the address (e.g., "ethereum")
-  chainId?: number | string // Chain ID of the address, instead of network
+  chainId?: number | string // Chain ID of the address (e.g., 137 or "0x89"), instead of network
   id?: string // Token ID (e.g., "bitcoin")
   name?: string // Token name (e.g., "Bitcoin")
   fallback?: React.ReactNode | string // Fallback for missing icons
@@ -95,7 +95,7 @@ Look up network icons by name, chain ID, CAIP-2 ID, or id. Pass one of them.
 ```tsx
 interface NetworkIconProps extends IconProps {
   name?: string // Network name, short name, or ID
-  chainId?: number | string // Chain ID
+  chainId?: number | string // Chain ID (e.g., 137 or "0x89")
   caip2id?: string // CAIP-2 ID (e.g., "eip155:1")
   id?: string // Network ID
   fallback?: React.ReactNode | string
