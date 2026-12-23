@@ -237,3 +237,34 @@ test.each([
   fireEvent.click(icon)
   expect(onClick).toHaveBeenCalledTimes(1)
 })
+
+test('an image fallback gets the props of the icon', () => {
+  const onClick = mock()
+  const { container } = render(
+    <TokenIcon
+      symbol="unknown"
+      fallback="/token.png"
+      size={32}
+      className="icon"
+      style={{ margin: 8 }}
+      role="img"
+      aria-label="Unknown token"
+      onClick={onClick}
+    />,
+  )
+  const image = container.querySelector('img')!
+  const attributes = Object.fromEntries(
+    [...image.attributes].map(({ name, value }) => [name, value]),
+  )
+  expect(attributes).toEqual({
+    src: '/token.png',
+    width: '32',
+    height: '32',
+    class: 'icon',
+    style: 'margin: 8px;',
+    role: 'img',
+    'aria-label': 'Unknown token',
+  })
+  fireEvent.click(image)
+  expect(onClick).toHaveBeenCalledTimes(1)
+})

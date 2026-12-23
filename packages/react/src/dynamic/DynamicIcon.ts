@@ -64,7 +64,7 @@ const DynamicIcon = forwardRef<SVGSVGElement, IDynamicIcon>(
       variant ?? (variants && !variants.mono ? 'branded' : 'mono')
 
     if (fallback && !variants?.[shownVariant]) {
-      return createElement(BaseIcon, { ref, size: props.size, fallback })
+      return createElement(BaseIcon, { ...props, ref, fallback })
     }
 
     return icon

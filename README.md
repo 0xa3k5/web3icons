@@ -209,7 +209,7 @@ All of the Dynamic Components are designed to provide ease of use, they accept v
 - **`className?`**: Adds a custom CSS class to the icon for additional styling.
 - **`fallback?`**: Fallback content to display if the icon cannot be found, or doesn't have the `variant` you ask for. Can be a string (URL) or a ReactNode.
 
-`aria-label`, `role`, `style`, `onClick` and other SVG props go to the icon, but not to the fallback.
+`className`, `style`, `role`, `aria-label`, `onClick` and other SVG props go to the icon, and to the image if the `fallback` is a URL. A ReactNode `fallback` doesn't get them.
 
 ## `<TokenIcon />`
 

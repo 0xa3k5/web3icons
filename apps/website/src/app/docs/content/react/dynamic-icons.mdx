@@ -99,7 +99,7 @@ Use the `background` variant when you don't know the color of the page, because 
 
 ## SVG Props
 
-All four components pass `aria-label`, `role`, `style`, `onClick` and other SVG props to the icon. The fallback doesn't get them.
+All four components pass `className`, `style`, `role`, `aria-label`, `onClick` and other SVG props to the icon. If the `fallback` is a URL, its image gets them too. A component fallback doesn't.
 
 ```tsx
 <TokenIcon symbol="BTC" role="img" aria-label="Bitcoin" />
