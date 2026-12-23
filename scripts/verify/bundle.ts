@@ -29,13 +29,24 @@ const CASES: Case[] = [
     name: 'One icon, core',
     entry: `export { TokenBrandedBTC as svg } from '@web3icons/core'`,
   },
-  ...Object.entries({
-    TokenIcon: { symbol: 'BTC' },
-    NetworkIcon: { name: 'ethereum' },
-    WalletIcon: { name: 'metamask', variant: 'branded' },
-    ExchangeIcon: { name: 'uniswap' },
-  }).map(([component, props]) => ({
-    name: component,
+  ...[
+    { component: 'TokenIcon', props: { symbol: 'BTC' } },
+    {
+      name: 'TokenIcon by address',
+      component: 'TokenIcon',
+      props: {
+        address: '0xdac17f958d2ee523a2206206994597c13d831ec7',
+        network: 'ethereum',
+      },
+    },
+    { component: 'NetworkIcon', props: { name: 'ethereum' } },
+    {
+      component: 'WalletIcon',
+      props: { name: 'metamask', variant: 'branded' },
+    },
+    { component: 'ExchangeIcon', props: { name: 'uniswap' } },
+  ].map(({ component, name = component, props }) => ({
+    name,
     entry: `export { ${component} as Icon } from '@web3icons/react/dynamic'`,
     props,
   })),

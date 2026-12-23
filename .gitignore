@@ -16,6 +16,7 @@ out/
 apps/figma-plugin/manifest.json
 packages/react/src/icons/**/*.ts
 packages/react/src/icons/**/*.tsx
+packages/react/src/dynamic/tables
 .claude/*
 !.claude/commands/
 server

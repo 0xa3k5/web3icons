@@ -127,6 +127,9 @@ Pre-build steps (`scripts/build-scripts/react/react.pre-build.ts`):
    - Creates `Token{Symbol}`, `Network{Name}`, `Wallet{Name}`, `Exchange{Name}` components
    - Located in `packages/react/src/icons/`
 2. **Generate index.ts**: Exports all React components
+3. **Generate dynamicIconImports.js**: One `import()` per component, for users who import that file directly
+4. **Generate lookup tables**: What `TokenIcon`, `NetworkIcon`, `WalletIcon` and `ExchangeIcon` use to find an icon
+   - Located in `packages/react/src/dynamic/tables/`
 
 ### Icon Workflow
 
@@ -252,6 +255,7 @@ Metadata files are the source of truth stored as JSON in `packages/common/src/me
 - `scripts/build-scripts/core/core-optimize-svgs.ts`: SVG optimization with SVGO + incremental build caching
 - `scripts/build-scripts/core/core-generate-svgs-module.ts`: Generates svg-module.ts with all icon imports
 - `scripts/build-scripts/react/react-generate-components.ts`: Converts SVGs → React components using SVGR
+- `scripts/build-scripts/react/react-generate-lookup-tables.ts`: Generates the lookup tables of the dynamic components from the metadata
 - `scripts/maintenance/generate-icons-md.ts`: Generates docs/icons.md documentation table
 - `scripts/utils/svg-optimization.ts`: SVGO configuration and SVG processing utilities
 - `scripts/utils/build-cache.ts`: Incremental build cache system for faster rebuilds
@@ -325,11 +329,12 @@ import { TokenIcon } from '@web3icons/react/dynamic'
 />
 ```
 
-**Lookup logic** (`packages/react/src/utils/find-metadata.ts`):
+**Lookup logic** (`packages/react/src/dynamic/`):
 
 1. If `symbol` provided: Case-insensitive match on symbol field
-2. If `address` + `network`: Matches contract address in addresses object
-3. Returns `ITokenMetadata | undefined`
+2. If `address` + `network`: Exact match on both
+
+The components don't import the metadata. The build turns it into tables that lead from a key, such as a symbol, to the `import()` of the icon. Each table is split into parts of about 100 entries, and a hash of the key decides the part. So a component loads one part and one icon.
 
 #### NetworkIcon Component
 

@@ -4,26 +4,19 @@ import {
   forwardRef,
   ReactElement,
   ReactNode,
-  useEffect,
+  useCallback,
   useState,
+  useSyncExternalStore,
 } from 'react'
-import {
-  IExchangeMetadata,
-  INetworkMetadata,
-  ITokenMetadata,
-  IWalletMetadata,
-  TType,
-  TVariant,
-} from '@web3icons/common'
+import type { TVariant } from '@web3icons/common'
 import { BaseIcon } from '../BaseIcon.js'
-import { loadIcon } from '../utils/loadIcon.js'
 import type { IconComponent } from '../types.js'
+import { getLoadedIcon, type IconQuery, loadIcon, queryId } from './lookup.js'
 
 /**
  * Interface for DynamicIcon component props.
  *
- * @property {IWalletMetadata | ITokenMetadata | INetworkMetadata | IExchangeMetadata | undefined} metadata - Metadata for the icon.
- * @property {TType} type - Type of the icon (token, network, or wallet).
+ * @property {IconQuery | undefined} query - Which icon to look up.
  * @property {React.ForwardedRef<SVGSVGElement>} ref - Forwarded ref for the icon.
  * @property {(string | number)} [size] - Size of the icon.
  * @property {string} [color] - Color of the icon.
@@ -32,13 +25,7 @@ import type { IconComponent } from '../types.js'
  * @property {(string | ReactNode)} [fallback] - Fallback content to display if the icon fails to load.
  */
 interface IDynamicIcon {
-  metadata:
-    | ITokenMetadata
-    | IWalletMetadata
-    | INetworkMetadata
-    | IExchangeMetadata
-    | undefined
-  type: TType
+  query: IconQuery | undefined
   ref?: React.ForwardedRef<SVGSVGElement>
   size?: string | number
   color?: string
@@ -48,7 +35,7 @@ interface IDynamicIcon {
 }
 
 /**
- * DynamicIcon component dynamically loads and renders icons based on the provided metadata and type.
+ * DynamicIcon component dynamically loads and renders the icon that a query finds.
  *
  * @param {IDynamicIcon} props
  * @param {React.ForwardedRef<SVGSVGElement>} ref
@@ -56,24 +43,29 @@ interface IDynamicIcon {
  */
 const DynamicIcon = forwardRef<SVGSVGElement, IDynamicIcon>(
   (
-    { size, color, className, variant, fallback, metadata, type }: IDynamicIcon,
+    { size, color, className, variant, fallback, query }: IDynamicIcon,
     ref,
   ): ReactElement | null => {
+    const id = query && queryId(query)
+    // `query` is a new object in every render, so the callback depends on its id.
+    const subscribe = useCallback(
+      (onLoad: () => void) => {
+        if (query) loadIcon(query).then(onLoad)
+        return () => {}
+      },
+      [id],
+    )
+    // An icon that was loaded before shows in the first render. While React
+    // hydrates, it has to match the server, which never has an icon.
+    const loaded = useSyncExternalStore(
+      subscribe,
+      () => query && getLoadedIcon(query),
+      () => undefined,
+    )
+
+    // Keeps the last icon while the next one loads.
     const [Icon, setIcon] = useState<IconComponent | null>(null)
-
-    useEffect(() => {
-      if (!metadata) {
-        return
-      }
-
-      loadIcon(type, metadata)
-        .then((loadedIcon) => {
-          setIcon(loadedIcon)
-        })
-        .catch(() => {
-          setIcon(null)
-        })
-    }, [type, metadata])
+    if (loaded !== undefined && loaded !== Icon) setIcon(loaded)
 
     // Show fallback for errors or missing icons
     if (!Icon && fallback) {

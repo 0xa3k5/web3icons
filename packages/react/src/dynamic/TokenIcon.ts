@@ -1,8 +1,21 @@
 'use client'
 import { createElement, forwardRef } from 'react'
 import type { TokenIconProps } from '../types.js'
-import { findToken } from '../utils/index.js'
 import DynamicIcon from './DynamicIcon.js'
+import addressTable from './tables/addresses/index.js'
+import tokenTable from './tables/tokens/index.js'
+import { findByKey, type IconQuery } from './lookup.js'
+
+const findToken = (
+  symbol?: string,
+  address?: string,
+  network?: string,
+): IconQuery | undefined => {
+  if (symbol) return findByKey('token', tokenTable, `${symbol}`.toLowerCase())
+  if (address && network) {
+    return findByKey('token', addressTable, `${network}:${address}`)
+  }
+}
 
 /**
  * @component @name TokenIcon
@@ -29,10 +42,9 @@ export const TokenIcon = forwardRef<SVGSVGElement, TokenIconProps>(
     },
     ref,
   ) => {
-    const metadata = findToken(symbol ? { symbol } : { address, network })
+    const query = findToken(symbol, address, network)
     return createElement(DynamicIcon, {
-      type: 'token',
-      metadata,
+      query,
       className,
       color,
       fallback,
