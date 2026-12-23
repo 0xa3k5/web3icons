@@ -10,7 +10,7 @@ Dynamic icon components load icons at runtime based on props. They're perfect fo
 
 #### When to Use Dynamic Icons
 
-> Dynamic components are client-only and include all icons in the bundle. For optimal bundle size, prefer individual imports when possible.
+> Dynamic components are client-only. Each icon loads when it renders, so your first bundle doesn't include it. For icons you know at build time, prefer individual imports, because they need no extra requests and render on the server.
 
 | Use Case                  | Recommendation                      |
 | ------------------------- | ----------------------------------- |

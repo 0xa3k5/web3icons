@@ -167,7 +167,7 @@ Dynamic icons accept a `symbol` (for tokens) or an identifier prop instead of be
 
 ### The trade-off
 
-Dynamic icons are more flexible, but they include the entire icon set in your bundle since the component can't know at build time which icons will be requested. The SVGs are optimized and compress well, so for most apps this is fine. If your app only ever shows 5 specific tokens, individual imports will produce a smaller bundle.
+Dynamic icons are more flexible, but the component can't know at build time which icons will be requested. It adds about 2 KB (gzipped) to your bundle and loads each icon when it renders, which takes a few small requests. If your app only ever shows 5 specific tokens, individual imports show them without those requests, and also render on the server.
 
 ## Understanding variants
 

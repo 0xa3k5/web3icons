@@ -66,7 +66,7 @@ interface IconProps extends React.SVGProps<SVGSVGElement> {
 
 Runtime icon loading based on props. Use when icons are determined at runtime.
 
-> Dynamic components are client-only (`'use client'`) and include all icons in the bundle.
+> Dynamic components are client-only (`'use client'`) and load each icon when it renders.
 
 Without a `variant`, a dynamic component shows `mono`, or `branded` if the icon has no `mono`. Use the `background` variant when you don't know the color of the page, because some brand marks are white or black.
 

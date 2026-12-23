@@ -108,7 +108,7 @@ function TokenRow({ symbol, network }: { symbol: string; network: string }) {
 }
 ```
 
-Dynamic icons look up the correct icon by symbol or ID at runtime. They're slightly less performant than direct imports (the full icon set is included in the bundle), but they're essential for data-driven UIs.
+Dynamic icons look up the correct icon by symbol or ID at runtime. They're slightly slower to appear than direct imports, because each icon loads when it renders, but they're essential for data-driven UIs.
 
 ## SVG vs. PNG: Why format matters
 
