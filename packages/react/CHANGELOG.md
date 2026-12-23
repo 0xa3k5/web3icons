@@ -1,5 +1,28 @@
 # @web3icons/react
 
+## 4.2.0
+
+### Minor Changes
+
+- 2556192: fix: show an icon in cases where the dynamic components rendered nothing
+  - `TokenIcon` finds tokens by `id` and `name`, and by `address` with a `chainId`.
+  - `TokenIcon` finds `0x` addresses in any letter case, and takes network ids such as `polygon` next to `polygon-pos`.
+  - `NetworkIcon` takes `chainId` as a string.
+  - Without a `variant`, an icon that has no `mono` shows `branded`. A missing variant that you ask for shows the `fallback`.
+  - All four components pass `aria-label`, `style`, `onClick` and other SVG props to the icon, and to the image if the `fallback` is a URL.
+
+- aa38cb5: `TokenIcon` and `NetworkIcon` take a `chainId` in hex, such as the `0x89` that wallets return from `eth_chainId`.
+- 5a0075e: Make the dynamic components load far less. An app that uses `TokenIcon` no longer ships all token metadata up front, and an icon that was loaded before shows in the first render.
+- 5a0075e: Make the packages smaller. The JavaScript is minified, source maps are gone, and the React icons no longer carry base64 previews in their comments.
+- 5a0075e: Make the SVGs smaller. Attributes, repeated gradients and line breaks that have no effect are gone, and every icon draws the same pixels as before.
+- 5a0075e: fix: give every icon variant its own SVG ids, so a page with several of them no longer draws one with the gradient or clip path of another
+
+### Patch Changes
+
+- c8964ea: fix: clear the last icon when a dynamic component changes to a token, network, wallet or exchange that has no icon. It shows the `fallback` now, or nothing without one.
+- Updated dependencies [5a0075e]
+  - @web3icons/common@0.12.0
+
 ## 4.1.28
 
 ### Patch Changes

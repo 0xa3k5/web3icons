@@ -1,5 +1,11 @@
 # @web3icons/common
 
+## 0.12.0
+
+### Minor Changes
+
+- 5a0075e: Make the packages smaller. The JavaScript is minified, source maps are gone, and the React icons no longer carry base64 previews in their comments.
+
 ## 0.11.57
 
 ### Patch Changes
