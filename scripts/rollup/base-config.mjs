@@ -2,6 +2,19 @@ import typescript from '@rollup/plugin-typescript';
 import resolve from '@rollup/plugin-node-resolve';
 import commonjs from '@rollup/plugin-commonjs';
 import dts from 'rollup-plugin-dts';
+import { transform } from 'esbuild';
+
+const minify = {
+  name: 'minify',
+  async renderChunk(code) {
+    const result = await transform(code, {
+      minify: true,
+      target: 'es2022',
+      charset: 'utf8',
+    });
+    return { code: result.code, map: null };
+  },
+};
 
 /**
  * Create base Rollup plugins for ES compilation
@@ -13,11 +26,11 @@ export function createPlugins({ tsconfig = 'tsconfig.json', generateDeclarations
     typescript({
       tsconfig,
       declaration: generateDeclarations, // Generate declarations inline with preserveModules
-      declarationMap: generateDeclarations,
       compilerOptions: {
         declarationDir: generateDeclarations ? undefined : undefined,
       },
     }),
+    minify,
   ];
 }
 
@@ -44,7 +57,6 @@ export function createESMConfig({
     output: {
       dir: outputDir,
       format: 'esm',
-      sourcemap: true,
       preserveModules: true,
       preserveModulesRoot,
       entryFileNames: '[name].js',

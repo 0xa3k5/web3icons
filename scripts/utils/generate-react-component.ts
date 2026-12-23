@@ -3,7 +3,6 @@ import path from 'path'
 import { kebabToPascalCase } from './naming-conventions'
 import { injectCurrentColor, readyForJSX } from './svg-optimization'
 import { TType, TVariant, TIconVariants } from '@web3icons/common'
-import { generateSVGDataURL } from './generate-dataurl-from-svg'
 import { svgToIconNode } from './svg-to-iconnode'
 import {
   SVG_TOKENS_OUT_DIR,
@@ -70,30 +69,18 @@ export const generateReactComponent = async (
     variantData[variant] = svgToIconNode(jsxReady)
   }
 
-  const variantDataURLs = generateVariantDataURLs(
-    variants,
-    svgOutDir,
-    svgFileName,
-  )
-
   // Generate component using factory pattern
   const componentContent = `import { createWeb3Icon } from '../../createWeb3Icon.js'
+import type { IconComponent } from '../../types.js'
 import type { TIconVariants } from '@web3icons/common'
 
 export const __iconNode: TIconVariants = ${JSON.stringify(variantData, null, 2)}
 
 /**
- * @component @name ${componentName}
- * @description Web3Icon for ${componentName}
- *
- * @preview (${variants.map((variant) => `${variant}`).join(', ')})
- * @preview ${variants.map((variant) => `![${variant}](${variantDataURLs[variant]})`).join(' ')}
+ * Variants: ${variants.join(', ')}
  * @see https://web3icons.io/${metadataSourceType}s/${metadataSourceType === 'token' ? baseName.toUpperCase() : baseName}
- * @param props - Web3Icon component props
- * @returns {JSX.Element} JSX Element
- * 
  */
-const ${componentName} = createWeb3Icon('${componentName}', __iconNode)
+const ${componentName}: IconComponent = createWeb3Icon('${componentName}', __iconNode)
 
 export default ${componentName}
 `
@@ -149,21 +136,3 @@ const loadSVG = (
   variant: TVariant,
 ): string =>
   fs.readFileSync(path.join(svgOutDir, variant, `${baseName}.svg`), 'utf-8')
-
-/**
- * Generate Data URL for each available variant.
- */
-const generateVariantDataURLs = (
-  variants: TVariant[],
-  svgOutDir: string,
-  baseName: string,
-): Record<string, string> => {
-  const variantDataURLs: Record<string, string> = {}
-
-  variants.forEach((variant) => {
-    const svgContent = loadSVG(svgOutDir, baseName, variant)
-    variantDataURLs[variant] = generateSVGDataURL(svgContent)
-  })
-
-  return variantDataURLs
-}

@@ -57,7 +57,7 @@
     "build": "bun run clean && bun run pre-build && rollup -c && bun format",
     "pre-build": "cd ../../scripts/build-scripts && bun generate-metadata.ts",
     "lint": "eslint ./src --ext .ts",
-    "format": "prettier --write \"**/*.{ts,js,md,json}\" --log-level error",
+    "format": "prettier --write \"**/*.{ts,js,md,json}\" \"!dist\" --log-level error",
     "clean": "rm -rf dist"
   },
   "devDependencies": {
