@@ -6,13 +6,12 @@
       "dependsOn": ["^build"],
       "inputs": [
         "src/**",
-        "raw-svgs/**",
+        "$TURBO_ROOT$/raw-svgs/**",
         "tsconfig.json",
         "tsup.config.ts",
         "package.json"
       ],
-      "outputs": [".next/**", "!.next/cache/**", "dist/**"],
-      "env": ["NEXT_PUBLIC_SHOW_PRODUCT_HUNT_BADGE"],
+      "outputs": [".next/**", "!.next/cache/**", "dist/**", "out/**"],
       "cache": true
     },
     "@web3icons/react#build": {
@@ -20,12 +19,21 @@
       "inputs": [
         "src/**",
         "../core/src/svgs/**",
+        "../../scripts/build-scripts/react/**",
         "tsconfig.json",
         "tsup.config.ts",
         "package.json"
       ],
       "outputs": ["dist/**"],
       "cache": true
+    },
+    "check-types": {
+      "dependsOn": ["build"],
+      "cache": false
+    },
+    "test": {
+      "dependsOn": ["build"],
+      "cache": false
     },
     "lint": {
       "dependsOn": ["^lint"],

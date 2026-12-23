@@ -64,16 +64,14 @@ export function generateDynamicImports(): void {
   const jsLines: string[] = [
     '// This file is auto-generated. Do not edit manually.',
     '',
-    'const dynamicIconImports = {',
+    'export default {',
   ]
 
   for (const entry of allEntries) {
-    jsLines.push(`  '${entry.key}': () => import('${entry.importPath}'),`)
+    jsLines.push(`${entry.key}:()=>import('${entry.importPath}'),`)
   }
 
-  jsLines.push('};')
-  jsLines.push('')
-  jsLines.push('export default dynamicIconImports;')
+  jsLines.push('}')
   jsLines.push('')
 
   fs.writeFileSync(DYNAMIC_IMPORTS_JS_PATH, jsLines.join('\n'))

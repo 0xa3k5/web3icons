@@ -11,7 +11,7 @@
     "svg crypto icons",
     "coin icons"
   ],
-  "version": "0.11.57",
+  "version": "0.12.0",
   "private": false,
   "author": "0xa3k5",
   "license": "MIT",
@@ -57,7 +57,8 @@
     "build": "bun run clean && bun run pre-build && rollup -c && bun format",
     "pre-build": "cd ../../scripts/build-scripts && bun generate-metadata.ts",
     "lint": "eslint ./src --ext .ts",
-    "format": "prettier --write \"**/*.{ts,js,md,json}\" --log-level error",
+    "check-types": "tsc --noEmit",
+    "format": "prettier --write \"**/*.{ts,js,md,json}\" \"!dist\" --log-level error",
     "clean": "rm -rf dist"
   },
   "devDependencies": {

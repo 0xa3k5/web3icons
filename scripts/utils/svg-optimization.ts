@@ -1,14 +1,22 @@
 import { optimize } from 'svgo'
 import * as cheerio from 'cheerio'
+import type { TVariant } from '@web3icons/common'
 import { toCamelCase } from './naming-conventions'
+
+const VARIANT_LETTERS: Record<TVariant, string> = {
+  branded: 'b',
+  mono: 'm',
+  background: 'g',
+}
+
 /**
  * Optimize SVG and return as string.
  *
  * @param {string} svg - The SVG content to be optimized.
- * @param {string} name - The name to be used as a prefix for IDs within the SVG.
+ * @param {string} idPrefix - Prefix for the IDs within the SVG. No other SVG may use the same one.
  * @returns {string} The optimized SVG data.
  */
-export const optimizeSvg = (svg: string, name: string) => {
+export const optimizeSvg = (svg: string, idPrefix: string) => {
   return optimize(svg, {
     plugins: [
       {
@@ -19,7 +27,7 @@ export const optimizeSvg = (svg: string, name: string) => {
           },
         },
       },
-      { name: 'prefixIds', params: { prefix: name } },
+      { name: 'prefixIds', params: { prefix: idPrefix } },
     ],
     multipass: true,
     js2svg: { pretty: true },
@@ -40,6 +48,15 @@ export const injectCurrentColor = (svgRaw: string) => {
     })
   })
   return $.xml()
+}
+
+/** Optimizes an icon such as `tokens/branded/BTC`. */
+export const optimizeIcon = (icon: string, rawSvg: string) => {
+  const [type, variant, name] = icon.split('/') as [string, TVariant, string]
+  // An id counts for the whole page, so icons that share a file name across
+  // types or variants need different ones. `tbBTC` is the branded token.
+  const idPrefix = `${type[0]}${VARIANT_LETTERS[variant]}${name}`
+  return addWeb3IconsClass(optimizeSvg(rawSvg, idPrefix))
 }
 
 export const styleStringToObject = (styleString: string) => {

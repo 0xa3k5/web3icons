@@ -2782,6 +2782,14 @@ export const networks: INetworkMetadata[] = [
     variants: ['branded', 'mono', 'background'],
   },
   {
+    id: 'nano',
+    filePath: 'token:XNO',
+    name: 'Nano',
+    shortName: 'xno',
+    nativeCoinId: 'nano',
+    variants: ['branded', 'mono', 'background'],
+  },
+  {
     id: 'elysium',
     filePath: 'network:elysium',
     chainId: 99901,

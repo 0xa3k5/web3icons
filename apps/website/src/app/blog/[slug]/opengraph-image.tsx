@@ -1,6 +1,7 @@
 import { ImageResponse } from '@vercel/og'
 import { getPostBySlug, getAllSlugs } from '../lib/blog'
 
+export const dynamic = 'force-static'
 export const size = {
   width: 1200,
   height: 630,

@@ -1,16 +1,7 @@
 'use client'
 import { use, useEffect, useState } from 'react'
 import { notFound } from 'next/navigation'
-import {
-  tokens,
-  networks,
-  wallets,
-  exchanges,
-  TMetadata,
-  TVariant,
-  ITokenMetadata,
-  TType,
-} from '@web3icons/common'
+import { TMetadata, TVariant, ITokenMetadata, TType } from '@web3icons/common'
 import {
   Web3Icon,
   CodeBlock,
@@ -22,6 +13,8 @@ import {
   generateTypeDescription,
   scaffoldComponent,
   fetchSvgContent,
+  findMetadata,
+  metadataMap,
 } from '../../../utils'
 import Link from 'next/link'
 
@@ -30,13 +23,6 @@ interface PageProps {
     type: `${TType}s`
     id: string
   }>
-}
-
-const metadataMap: Record<TType, TMetadata[]> = {
-  token: tokens,
-  network: networks,
-  wallet: wallets,
-  exchange: exchanges,
 }
 
 export default function IconPage({ params }: PageProps) {
@@ -53,18 +39,7 @@ export default function IconPage({ params }: PageProps) {
     dynamic: '',
   })
 
-  const metadataList = metadataMap[web3Type]
-
-  if (!metadataList) {
-    notFound()
-  }
-
-  const metadata = metadataList.find((item) => {
-    if (web3Type === 'token') {
-      return (item as ITokenMetadata).symbol?.toUpperCase() === id.toUpperCase()
-    }
-    return item.id === id.toLowerCase()
-  })
+  const metadata = findMetadata(web3Type, id)
 
   if (!metadata) {
     notFound()
@@ -227,11 +202,10 @@ export default function IconPage({ params }: PageProps) {
               metadata={item}
               type={web3Type}
               variant={variant}
-              forceFullPage
             />
           ))}
           <Link
-            href={type}
+            href={`/?type=${web3Type}`}
             className="hover:bg-gray relative flex  flex-col items-center justify-center gap-4 pb-4 pt-8 duration-150"
           >
             <div className="flex flex-col items-center justify-center gap-4 text-center text-white/40">

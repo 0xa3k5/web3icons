@@ -18,7 +18,7 @@ export interface BaseIconProps extends SVGProps<SVGSVGElement> {
 }
 
 /**
- * TokenIconProps type combines IconComponentProps with either symbol or address and network properties.
+ * TokenIconProps type combines IconComponentProps with a symbol, an address and its network or chain ID, an id, or a name.
  *
  * @property {'mono' | 'branded' | 'background'} [variant] - The variant of the icon.
  * @property {number | string} [size] - The size of the icon.
@@ -26,8 +26,11 @@ export interface BaseIconProps extends SVGProps<SVGSVGElement> {
  * @property {string} [className] - Additional CSS classes for the icon.
  * @property {(string | ReactNode)} [fallback] - The fallback content to display if the icon fails to load.
  * @property {string} [symbol] - The symbol of the token.
- * @property {string} [address] - The address of the token.
- * @property {string} [network] - The network of the token.
+ * @property {string} [address] - The contract address of the token.
+ * @property {string} [network] - The network of the address.
+ * @property {(number | string)} [chainId] - The chain ID of the address in decimal or hex, instead of its network.
+ * @property {string} [id] - The ID of the token.
+ * @property {string} [name] - The name of the token.
  */
 export type TokenIconProps = IconComponentProps &
   (
@@ -35,6 +38,7 @@ export type TokenIconProps = IconComponentProps &
         symbol: string
         address?: never
         network?: never
+        chainId?: never
         id?: never
         name?: never
       }
@@ -42,6 +46,15 @@ export type TokenIconProps = IconComponentProps &
         symbol?: never
         address: string
         network: string
+        chainId?: never
+        id?: never
+        name?: never
+      }
+    | {
+        symbol?: never
+        address: string
+        network?: never
+        chainId: number | string
         id?: never
         name?: never
       }
@@ -49,6 +62,7 @@ export type TokenIconProps = IconComponentProps &
         symbol?: never
         address?: never
         network?: never
+        chainId?: never
         id: string
         name?: never
       }
@@ -56,6 +70,7 @@ export type TokenIconProps = IconComponentProps &
         symbol?: never
         address?: never
         network?: never
+        chainId?: never
         id?: never
         name: string
       }
@@ -69,7 +84,7 @@ export type TokenIconProps = IconComponentProps &
  * @property {string} [color] - The color of the icon.
  * @property {string} [className] - Additional CSS classes for the icon.
  * @property {string} [name] - The name of the network.
- * @property {(number | string)} [chainId] - The chain ID of the network.
+ * @property {(number | string)} [chainId] - The chain ID of the network in decimal or hex.
  * @property {string} [caip2id] - The CAIP-2 ID of the network.
  * @property {string} [id] - The ID of the network.
  * @property {(string | ReactNode)} [fallback] - Fallback content to display if the icon fails to load.

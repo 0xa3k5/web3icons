@@ -1,18 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24" class="web3icons">
-    <path fill="url(#FRM__a)" d="m4.323 16.24.794.461.794-.466v-3.44L17.76 6.202l-1.588-1.07-10.26 5.522V8.432l8.671-4.363L12.995 3 4.323 7.394z"/>
-    <path fill="url(#FRM__b)" d="m16.5 8.198-9 5.082v2.41l9-5.348z"/>
-    <path fill="#CCA362" d="m8.56 18.899-1.589-1.07 9.53-5.882v2.145l-7.942 4.817z"/>
-    <path fill="#CCA362" d="m18.882 7.13.794.508v8.587L11.63 21l-1.588-1.07 8.047-4.775V7.66l.794-.535z"/>
-    <defs>
-        <linearGradient id="FRM__a" x1="3.537" x2="18.864" y1="16.055" y2="7.509" gradientUnits="userSpaceOnUse">
-            <stop offset=".05" stop-color="#C5C3C5"/>
-            <stop offset=".3" stop-color="#F2F2F2"/>
-            <stop offset=".9" stop-color="#BEBBBE"/>
-        </linearGradient>
-        <linearGradient id="FRM__b" x1="2.029" x2="25.758" y1="18.379" y2="10.902" gradientUnits="userSpaceOnUse">
-            <stop offset=".2" stop-color="#CAA467"/>
-            <stop offset=".62" stop-color="#ECC77C"/>
-            <stop offset=".92" stop-color="#CCA362"/>
-        </linearGradient>
-    </defs>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24" class="web3icons"><path fill="url(#tbFRM__a)" d="m4.323 16.24.794.461.794-.466v-3.44L17.76 6.202l-1.588-1.07-10.26 5.522V8.432l8.671-4.363L12.995 3 4.323 7.394z"/><path fill="url(#tbFRM__b)" d="m16.5 8.198-9 5.082v2.41l9-5.348z"/><path fill="#CCA362" d="m8.56 18.899-1.589-1.07 9.53-5.882v2.145l-7.942 4.817z"/><path fill="#CCA362" d="m18.882 7.13.794.508v8.587L11.63 21l-1.588-1.07 8.047-4.775V7.66l.794-.535z"/><defs><linearGradient id="tbFRM__a" x1="3.537" x2="18.864" y1="16.055" y2="7.509" gradientUnits="userSpaceOnUse"><stop offset=".05" stop-color="#C5C3C5"/><stop offset=".3" stop-color="#F2F2F2"/><stop offset=".9" stop-color="#BEBBBE"/></linearGradient><linearGradient id="tbFRM__b" x1="2.029" x2="25.758" y1="18.379" y2="10.902" gradientUnits="userSpaceOnUse"><stop offset=".2" stop-color="#CAA467"/><stop offset=".62" stop-color="#ECC77C"/><stop offset=".92" stop-color="#CCA362"/></linearGradient></defs></svg>

@@ -2,7 +2,6 @@ import '../globals.css'
 import { Inter } from 'next/font/google'
 import { Suspense } from 'react'
 import { AppContextProvider } from '../hooks'
-import { Analytics } from '@vercel/analytics/react'
 import { Header } from '../components/header'
 import { Footer } from '../components/footer'
 
@@ -41,10 +40,8 @@ export const metadata = {
 
 export default function RootLayout({
   children,
-  modal,
 }: {
   children: React.ReactNode
-  modal: React.ReactNode
 }) {
   return (
     <html lang="en">
@@ -53,8 +50,6 @@ export default function RootLayout({
           <AppContextProvider>
             <Header />
             <main className="container mx-auto flex-1">{children}</main>
-            {modal}
-            <Analytics />
             <Footer />
           </AppContextProvider>
         </Suspense>

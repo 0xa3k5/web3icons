@@ -10,7 +10,7 @@ Dynamic icon components load icons at runtime based on props. They're perfect fo
 
 #### When to Use Dynamic Icons
 
-> Dynamic components are client-only and include all icons in the bundle. For optimal bundle size, prefer individual imports when possible.
+> Dynamic components are client-only. Each icon loads when it renders, so your first bundle doesn't include it. For icons you know at build time, prefer individual imports, because they need no extra requests and render on the server.
 
 | Use Case                  | Recommendation                      |
 | ------------------------- | ----------------------------------- |
@@ -22,13 +22,37 @@ Dynamic icon components load icons at runtime based on props. They're perfect fo
 
 ## TokenIcon
 
-Looks up tokens by symbol or contract address.
+Looks up tokens by symbol, contract address, id, or name.
 
 <DynamicTokenLookup />
 
+An address needs the network it is on, as a `network` name or a `chainId`:
+
+```tsx
+<TokenIcon
+  address="0x9c2c5fd7b07e95ee044ddeba0e97a665f142394f"
+  network="polygon"
+/>
+<TokenIcon
+  address="0x9c2c5fd7b07e95ee044ddeba0e97a665f142394f"
+  chainId={137}
+/>
+```
+
+- `network` takes an `id` from [`networks.json`](https://github.com/0xa3k5/web3icons/blob/main/packages/common/src/metadata/networks.json), such as `polygon`, or the name that the token has in [`tokens.json`](https://github.com/0xa3k5/web3icons/blob/main/packages/common/src/metadata/tokens.json), such as `polygon-pos`.
+- `chainId` takes a number or a string, also in hex, such as the `'0x89'` that wallets return from `eth_chainId`.
+- Addresses that start with `0x` match in any letter case. Others, such as Solana addresses, have to match exactly.
+
+`id` and `name` are the ones in `tokens.json`, in any letter case:
+
+```tsx
+<TokenIcon id="shiba-inu" />
+<TokenIcon name="Shiba Inu" />
+```
+
 ## NetworkIcon
 
-Look up blockchain networks by name, chain ID, or CAIP-2 identifier.
+Look up blockchain networks by name, chain ID, or CAIP-2 identifier. `chainId` takes a number or a string, also in hex, such as the `'0x89'` that wallets return from `eth_chainId`.
 
 <DynamicNetworkLookup />
 
@@ -48,22 +72,45 @@ Display centralized (CEX) and decentralized (DEX) exchange icons.
 
 Dynamic components use consistent ID patterns for lookups:
 
-| Type     | ID Format        | Examples                          |
-| -------- | ---------------- | --------------------------------- |
-| Token    | Uppercase symbol | `BTC`, `ETH`, `USDC`              |
-| Network  | kebab-case       | `ethereum`, `binance-smart-chain` |
-| Wallet   | kebab-case       | `metamask`, `coinbase-wallet`     |
-| Exchange | kebab-case       | `uniswap`, `pancakeswap`          |
+| Type     | ID Format  | Examples                          |
+| -------- | ---------- | --------------------------------- |
+| Token    | kebab-case | `bitcoin`, `shiba-inu`            |
+| Network  | kebab-case | `ethereum`, `binance-smart-chain` |
+| Wallet   | kebab-case | `metamask`, `rainbow`             |
+| Exchange | kebab-case | `uniswap`, `pancake-swap`         |
+
+## Variants
+
+Without a `variant`, an icon shows `mono`, or `branded` if it has no `mono`. If you ask for a variant that an icon doesn't have, it shows the `fallback`.
+
+```tsx
+// SHIB has no mono variant, so this shows branded
+<TokenIcon symbol="SHIB" />
+
+// This shows the fallback
+<TokenIcon
+  symbol="SHIB"
+  variant="mono"
+  fallback={<PlaceholderIcon />}
+/>
+```
+
+Use the `background` variant when you don't know the color of the page, because some brand marks are white or black.
+
+## SVG Props
+
+All four components pass `className`, `style`, `role`, `aria-label`, `onClick` and other SVG props to the icon. If the `fallback` is a URL, its image gets them too. A component fallback doesn't.
+
+```tsx
+<TokenIcon symbol="BTC" role="img" aria-label="Bitcoin" />
+```
 
 ## Fallback Strategies
 
 Handle missing icons gracefully with the `fallback` prop.
 
 ```tsx
-// String fallback - renders as text
-<TokenIcon symbol="UNKNOWN" fallback="?" />
-
-// URL fallback - renders as <img>
+// String fallback - the URL of an <img>
 <TokenIcon symbol="CUSTOM" fallback="https://example.com/token.png" />
 
 // Component fallback - full control
@@ -89,7 +136,7 @@ Handle missing icons gracefully with the `fallback` prop.
 
 ### Multiple Tokens with Same Symbol
 
-Some tokens share symbols. Use contract address for precision:
+Some tokens share symbols or names. Use the contract address for precision:
 
 ```tsx
 // Could match multiple tokens
@@ -108,7 +155,8 @@ Networks support multiple lookup methods:
 
 ```tsx
 // All of these work for Binance Smart Chain
-<NetworkIcon network="binance-smart-chain" />
-<NetworkIcon network="bsc" />
+<NetworkIcon id="binance-smart-chain" />
+<NetworkIcon name="bsc" />
 <NetworkIcon chainId={56} />
+<NetworkIcon caip2id="eip155:56" />
 ```

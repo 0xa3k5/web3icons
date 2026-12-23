@@ -3,55 +3,23 @@ import { Drawer as _Drawer } from 'vaul'
 import { scaffoldComponent } from '../utils/jsx-scaffold'
 import { useAppContext } from '../hooks'
 import { PropsWithChildren, useEffect, useState } from 'react'
-import { useRouter, usePathname } from 'next/navigation'
-import { ITokenMetadata, TMetadata, TVariant } from '@web3icons/common'
+import { TMetadata, TType, TVariant } from '@web3icons/common'
 import { fetchSvgContent } from '../utils/fetch-svg-content'
 import { CodeBlock, DescriptionList, Web3Icon } from '.'
 import classNames from 'classnames'
 
 interface Props {
+  type: TType
   metadata: TMetadata
   isOpen: boolean
-  setIsOpen: (open: boolean) => void
+  onClose: () => void
 }
 
-export function Drawer({ metadata, isOpen, setIsOpen }: Props) {
-  const { type, variant, size, color } = useAppContext()
+export function Drawer({ type, metadata, isOpen, onClose }: Props) {
+  const { variant, size, color } = useAppContext()
   const [drawerVariant, setDrawerVariant] = useState<TVariant>(variant)
-  const router = useRouter()
-  const pathname = usePathname()
 
   const [tabContents, setTabContents] = useState<any>('')
-
-  useEffect(() => {
-    const pathParts = pathname.split('/').filter(Boolean)
-    const urlId = pathParts[1]
-
-    if (urlId) {
-      if (type === 'token') {
-        if (
-          urlId.toUpperCase() ===
-          (metadata as ITokenMetadata).symbol?.toUpperCase()
-        ) {
-          setIsOpen(true)
-        }
-      } else {
-        if (urlId.toLowerCase() === metadata.id.toLowerCase()) {
-          setIsOpen(true)
-        }
-      }
-    }
-  }, [pathname, metadata, type])
-
-  const handleOpen = () => {
-    const iconFileName =
-      type === 'token'
-        ? (metadata as ITokenMetadata).symbol?.toUpperCase() || metadata.id
-        : metadata.id.toLowerCase()
-
-    router.push(`/${type}s/${iconFileName}`)
-    setIsOpen(true)
-  }
 
   useEffect(() => {
     ;(async () => {
@@ -84,7 +52,7 @@ export function Drawer({ metadata, isOpen, setIsOpen }: Props) {
     <_Drawer.Root
       direction="right"
       open={isOpen}
-      onOpenChange={(open) => (open ? handleOpen() : setIsOpen(false))}
+      onOpenChange={(open) => !open && onClose()}
     >
       <_Drawer.Portal>
         <_Drawer.Overlay className="z-100 fixed inset-0 bg-black/50" />

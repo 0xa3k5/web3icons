@@ -11,8 +11,8 @@ export function DynamicIcons() {
     <main style={{ fontFamily: 'system-ui, sans-serif', padding: '2rem' }}>
       <h1>Dynamic Imports</h1>
       <p style={{ color: '#666', marginBottom: '1rem' }}>
-        Icons loaded at runtime by symbol, address, or chain ID. Includes all
-        icon metadata in bundle.
+        Icons loaded at runtime by symbol, address, or chain ID. Each icon loads
+        when it renders.
       </p>
       <p style={{ marginBottom: '2rem' }}>
         <Link to="/">← View Static Imports</Link>

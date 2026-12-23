@@ -1,16 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24" class="web3icons">
-    <path fill="#7E4778" d="m10.751 9.89-2.5-6.03 4 2.03z"/>
-    <path fill="#9B1B2E" d="M10.75 9.89v-3.5l1.5-.5z"/>
-    <path fill="#D3302D" d="m10.751 6.39-2.5-2.53 4 2.03z"/>
-    <path fill="#9B2026" d="M21 8.89h-4.25l2 3.5z"/>
-    <path fill="#BD282E" d="M16.75 8.89 13 10.39l5.75 2z"/>
-    <path fill="#DD2A2D" d="m14.707 5.39-1.707 5 3.75-1.5z"/>
-    <path fill="#BC2328" d="m19 4.64-2.25 4.25H21z"/>
-    <path fill="#EE4642" d="m14.707 5.39 2.044 3.5L19 4.64z"/>
-    <path fill="#D5302D" d="m13.251 19.64-2.75-7.75 6.75 2.5z"/>
-    <path fill="#9D1C21" d="M13.249 19.64v-5.25h4z"/>
-    <path fill="#BD2C33" d="m13.251 14.39-2.75-2.5 6.75 2.5z"/>
-    <path fill="#797CB3" d="M6 4.39 3 8.14l3 7 5.25 5z"/>
-    <path fill="#9A1C31" d="M8.5 11.89 6 15.14l5.25 5z"/>
-    <path fill="#7F4778" d="m6 10.14-3-2 3 7 2.5-3.25z"/>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24" class="web3icons"><path fill="#7E4778" d="m10.751 9.89-2.5-6.03 4 2.03z"/><path fill="#9B1B2E" d="M10.75 9.89v-3.5l1.5-.5z"/><path fill="#D3302D" d="m10.751 6.39-2.5-2.53 4 2.03z"/><path fill="#9B2026" d="M21 8.89h-4.25l2 3.5z"/><path fill="#BD282E" d="M16.75 8.89 13 10.39l5.75 2z"/><path fill="#DD2A2D" d="m14.707 5.39-1.707 5 3.75-1.5z"/><path fill="#BC2328" d="m19 4.64-2.25 4.25H21z"/><path fill="#EE4642" d="m14.707 5.39 2.044 3.5L19 4.64z"/><path fill="#D5302D" d="m13.251 19.64-2.75-7.75 6.75 2.5z"/><path fill="#9D1C21" d="M13.249 19.64v-5.25h4z"/><path fill="#BD2C33" d="m13.251 14.39-2.75-2.5 6.75 2.5z"/><path fill="#797CB3" d="M6 4.39 3 8.14l3 7 5.25 5z"/><path fill="#9A1C31" d="M8.5 11.89 6 15.14l5.25 5z"/><path fill="#7F4778" d="m6 10.14-3-2 3 7 2.5-3.25z"/></svg>

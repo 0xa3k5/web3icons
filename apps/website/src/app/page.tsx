@@ -10,16 +10,16 @@ import {
 } from '@web3icons/common'
 import {
   IconCard,
+  Drawer,
   CodeBlock,
   Tabs,
   SegmentedControl,
   SearchInput,
   Tag,
   UsedBy,
-  ProductHuntBadge,
 } from '../components'
 import { Button } from '../components/button'
-import { useAppContext } from '../hooks'
+import { useAppContext, useIconDrawer } from '../hooks'
 import { Slider } from '../components/slider'
 import { ColorSlider } from '../components/color-slider'
 
@@ -39,6 +39,7 @@ export default function Home() {
     color,
     setColor,
   } = useAppContext()
+  const drawer = useIconDrawer()
 
   const handleTabChange = useCallback(
     (value: string) => {
@@ -56,42 +57,39 @@ export default function Home() {
 
   return (
     <div className="flex min-h-full w-full flex-col gap-4 py-8 font-mono max-sm:px-4 sm:py-16 md:gap-16">
-      <div className="flex flex-col gap-8 md:flex-row md:items-start md:justify-between">
-        <div className="flex max-w-2xl flex-col gap-4">
-          <h1 className="max-w-40 text-4xl tracking-widest">web3 icons</h1>
-          <span className="text-white/40">
-            Web3 Icons is the most comprehensive and up-to-date source for
-            tokens, coins, networks and wallet logos as icon format. More than
-            2,500 icons are ready as optimized SVGs as well as React components.
-          </span>
-          <CodeBlock
-            lineNumbers={false}
-            tabs={[
-              {
-                label: 'npm',
-                content: 'npm i @web3icons/react',
-                language: 'bash',
-              },
-              {
-                label: 'yarn',
-                content: 'yarn add @web3icons/react',
-                language: 'bash',
-              },
-              {
-                label: 'bun',
-                content: 'bun add @web3icons/react',
-                language: 'bash',
-              },
-              {
-                label: 'pnpm',
-                content: 'pnpm add @web3icons/react',
-                language: 'bash',
-              },
-            ]}
-            classNames="max-h-32"
-          />
-        </div>
-        <ProductHuntBadge className="shrink-0" />
+      <div className="flex max-w-2xl flex-col gap-4">
+        <h1 className="max-w-40 text-4xl tracking-widest">web3 icons</h1>
+        <span className="text-white/40">
+          Web3 Icons is the most comprehensive and up-to-date source for tokens,
+          coins, networks and wallet logos as icon format. More than 2,500 icons
+          are ready as optimized SVGs as well as React components.
+        </span>
+        <CodeBlock
+          lineNumbers={false}
+          tabs={[
+            {
+              label: 'npm',
+              content: 'npm i @web3icons/react',
+              language: 'bash',
+            },
+            {
+              label: 'yarn',
+              content: 'yarn add @web3icons/react',
+              language: 'bash',
+            },
+            {
+              label: 'bun',
+              content: 'bun add @web3icons/react',
+              language: 'bash',
+            },
+            {
+              label: 'pnpm',
+              content: 'pnpm add @web3icons/react',
+              language: 'bash',
+            },
+          ]}
+          classNames="max-h-32"
+        />
       </div>
       <UsedBy />
       <Tabs
@@ -160,6 +158,7 @@ export default function Home() {
             <IconCard
               key={icon.id}
               metadata={icon}
+              onOpen={drawer.open}
               className="border-gray-lightest col-span-1 border"
             />
           )
@@ -175,6 +174,15 @@ export default function Home() {
             load more
           </Button>
         </div>
+      )}
+      {drawer.icon && (
+        <Drawer
+          key={drawer.icon.metadata.id}
+          type={drawer.icon.type}
+          metadata={drawer.icon.metadata}
+          isOpen={drawer.isOpen}
+          onClose={drawer.close}
+        />
       )}
     </div>
   )

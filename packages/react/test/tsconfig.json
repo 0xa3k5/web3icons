@@ -1,0 +1,12 @@
+{
+  "extends": "../tsconfig.json",
+  "include": ["."],
+  "exclude": [],
+  "compilerOptions": {
+    "rootDir": "..",
+    "declaration": false,
+    "declarationDir": null,
+    "noEmit": true,
+    "types": ["bun-types"]
+  }
+}
