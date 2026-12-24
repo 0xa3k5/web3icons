@@ -1,0 +1,31 @@
+# Web3 Icons
+
+> More than 2,500 crypto token, network, wallet and exchange logos as SVG files and React components. MIT licensed.
+
+## Plain SVG files
+
+Every icon is a file on jsDelivr:
+
+https://cdn.jsdelivr.net/npm/@web3icons/core@4/dist/svgs/{type}/{variant}/{name}.svg
+
+Example: https://cdn.jsdelivr.net/npm/@web3icons/core@4/dist/svgs/tokens/branded/BTC.svg
+
+- type: tokens, networks, wallets, exchanges
+- variant: branded (brand colours), mono (white, for dark backgrounds), background (the mark on a filled square)
+- name is case-sensitive. Tokens use the uppercase ticker: BTC.svg, ARB.svg, USDC.svg. Networks, wallets and exchanges use kebab-case: arbitrum-one.svg, metamask.svg, uniswap.svg.
+- For a chain's logo, such as Arbitrum or Ethereum, use the network file (networks/branded/arbitrum-one.svg). The token file is the coin's logo.
+
+## Which icons exist
+
+Each JSON file lists every icon with its id, name and variants. The file name is the part of filePath after the colon ("token:ARB" is tokens/{variant}/ARB.svg).
+
+- [tokens.json](https://raw.githubusercontent.com/0xa3k5/web3icons/main/packages/common/src/metadata/tokens.json)
+- [networks.json](https://raw.githubusercontent.com/0xa3k5/web3icons/main/packages/common/src/metadata/networks.json)
+- [wallets.json](https://raw.githubusercontent.com/0xa3k5/web3icons/main/packages/common/src/metadata/wallets.json)
+- [exchanges.json](https://raw.githubusercontent.com/0xa3k5/web3icons/main/packages/common/src/metadata/exchanges.json)
+
+## Packages
+
+- [@web3icons/core](https://github.com/0xa3k5/web3icons/tree/main/packages/core): the SVG files and SVG strings for any framework
+- [@web3icons/react](https://github.com/0xa3k5/web3icons/tree/main/packages/react): React components, such as TokenIcon symbol="BTC"
+- [@web3icons/common](https://github.com/0xa3k5/web3icons/tree/main/packages/common): the metadata and types
