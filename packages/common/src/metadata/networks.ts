@@ -2799,4 +2799,22 @@ export const networks: INetworkMetadata[] = [
     nativeCoinId: 'HYPE',
     variants: ['background', 'branded', 'mono'],
   },
+  {
+    id: 'aere',
+    filePath: 'network:aere',
+    chainId: 2800,
+    caip2id: 'eip155:2800',
+    name: 'Aere Network',
+    shortName: 'Aere',
+    variants: ['branded', 'mono', 'background'],
+  },
+  {
+    id: 'aere-testnet',
+    filePath: 'network:aere',
+    chainId: 28001,
+    caip2id: 'eip155:28001',
+    name: 'Aere Network Testnet',
+    shortName: 'Aere Testnet',
+    variants: ['branded', 'mono', 'background'],
+  },
 ]
