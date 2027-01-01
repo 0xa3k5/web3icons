@@ -6051,6 +6051,12 @@ import * as NBackgroundNano from './svgs/tokens/background/XNO.svg'
 import * as NBrandedElysium from './svgs/networks/branded/elysium.svg'
 import * as NMonoElysium from './svgs/networks/mono/elysium.svg'
 import * as NBackgroundElysium from './svgs/networks/background/elysium.svg'
+import * as NBrandedAere from './svgs/networks/branded/aere.svg'
+import * as NMonoAere from './svgs/networks/mono/aere.svg'
+import * as NBackgroundAere from './svgs/networks/background/aere.svg'
+import * as NBrandedAereTestnet from './svgs/networks/branded/aere.svg'
+import * as NMonoAereTestnet from './svgs/networks/mono/aere.svg'
+import * as NBackgroundAereTestnet from './svgs/networks/background/aere.svg'
 import * as WBrandedAlbedo from './svgs/wallets/branded/albedo.svg'
 import * as WMonoAlbedo from './svgs/wallets/mono/albedo.svg'
 import * as WBackgroundAlbedo from './svgs/wallets/background/albedo.svg'
@@ -11804,6 +11810,8 @@ export const svgs = {
       numbers: NBrandedNumbers as Svg,
       nano: NBrandedNano as Svg,
       elysium: NBrandedElysium as Svg,
+      aere: NBrandedAere as Svg,
+      'aere-testnet': NBrandedAereTestnet as Svg,
     },
     mono: {
       zksync: NMonoZksync as Svg,
@@ -12091,6 +12099,8 @@ export const svgs = {
       numbers: NMonoNumbers as Svg,
       nano: NMonoNano as Svg,
       elysium: NMonoElysium as Svg,
+      aere: NMonoAere as Svg,
+      'aere-testnet': NMonoAereTestnet as Svg,
     },
     background: {
       zksync: NBackgroundZksync as Svg,
@@ -12386,6 +12396,8 @@ export const svgs = {
       numbers: NBackgroundNumbers as Svg,
       nano: NBackgroundNano as Svg,
       elysium: NBackgroundElysium as Svg,
+      aere: NBackgroundAere as Svg,
+      'aere-testnet': NBackgroundAereTestnet as Svg,
     },
   },
   wallets: {

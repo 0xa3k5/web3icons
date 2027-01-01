@@ -1,7 +1,7 @@
 jump to section:
 
 - [wallets (59)](#wallets)
-- [networks (293)](#networks)
+- [networks (295)](#networks)
 - [exchanges (32)](#exchanges)
 - [tokens (1853)](#tokens)
 
@@ -366,6 +366,8 @@ jump to section:
 | numbers                     | Numbers Mainnet                 | ✅      | ✅   | ✅         |
 | nano                        | Nano                            | ✅      | ✅   | ✅         |
 | elysium                     | Elysium                         | ✅      | ✅   | ✅         |
+| aere                        | Aere Network                    | ✅      | ✅   | ✅         |
+| aere-testnet                | Aere Network Testnet            | ✅      | ✅   | ✅         |
 
 ### Exchanges
 
